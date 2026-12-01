@@ -1,6 +1,6 @@
 {
   "KOPne4zl0": {
-    "updtDtText": "2026.08.12",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPne4zl0",
       "lang_code_id": "ko",
@@ -21,7 +21,7 @@
       "schdul_info_endde": "2026.08.30",
       "place": "고속터미널역 고투몰 G2 출구 앞 광장 (원베일리 공공보행로)",
       "creat_dt_text": "2026.08.10",
-      "updt_dt_text": "2026.08.12",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "반포한강공원",
         "피카소벽화",
@@ -49,7 +49,7 @@
     }
   },
   "KOPjm3hw1": {
-    "updtDtText": "2026.08.12",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPjm3hw1",
       "lang_code_id": "ko",
@@ -70,7 +70,7 @@
       "schdul_info_endde": "2026.11.29",
       "place": "서울 전역의 실내외 공연장, 한강공원 일대, 서울문화재단 대학로센터 등",
       "creat_dt_text": "2026.08.10",
-      "updt_dt_text": "2026.08.12",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "서울어텀페스타",
         "순수공연예술축제",
@@ -103,7 +103,7 @@
     }
   },
   "KOPqn2nrl": {
-    "updtDtText": "2026.07.21",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPqn2nrl",
       "lang_code_id": "ko",
@@ -111,6 +111,32 @@
       "cate_depth": " 축제/공연/행사",
       "multi_lang_list": "ko:KOPqn2nrl,en:ENPqn2nrl,ja:JPPqn2nrl,zh-CN:CNPqn2nrl,zh-TW:TCPqn2nrl,ru:RUPqn2nrl",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80911&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80911&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80913&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80914&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80915&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80916&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80917&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80913&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80914&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -124,24 +150,24 @@
       "schdul_info_endde": "2026.08.02",
       "place": "DDP 어울림광장",
       "creat_dt_text": "2026.07.16",
-      "updt_dt_text": "2026.07.21",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "어린이디자인페스티벌",
         "DDP",
-        "동대문디자인플라자",
         "여름",
-        "축제",
         "행사",
-        "뮤직페스티벌",
         "여름휴가",
         "맥주",
         "페스티벌",
-        "서울",
-        "서울행사",
         "서울근교",
         "나들이",
         "서울갈만한곳",
-        "서울핫플"
+        "서울핫플",
+        "동대문디자인플라자",
+        "축제",
+        "뮤직페스티벌",
+        "서울",
+        "서울행사"
       ],
       "extra": {
         "cmmn_telno": "02-2096-0109",
@@ -169,7 +195,7 @@
     }
   },
   "KOPz4etr5": {
-    "updtDtText": "2026.07.08",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPz4etr5",
       "lang_code_id": "ko",
@@ -177,6 +203,32 @@
       "cate_depth": " 축제/공연/행사",
       "multi_lang_list": "ko:KOPz4etr5,en:ENPz4etr5,ja:JPPz4etr5,zh-CN:CNPz4etr5,zh-TW:TCPz4etr5,ru:RUPz4etr5",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80858&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80858&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80860&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80861&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80862&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80863&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80864&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80860&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80861&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -190,15 +242,15 @@
       "schdul_info_endde": "2026.08.09",
       "place": "광화문광장&세종로공원",
       "creat_dt_text": "2026.07.07",
-      "updt_dt_text": "2026.07.08",
+      "updt_dt_text": "2026.11.30",
       "tag": [
+        "서울수영장",
         "광화문광장",
         "서울관광재단",
         "여름축제",
         "서울축제",
         "무료축제",
-        "서울썸머비치",
-        "서울수영장"
+        "서울썸머비치"
       ],
       "extra": {
         "cmmn_telno": "02-6941-0645",
@@ -305,7 +357,7 @@
     }
   },
   "KOPu7606j": {
-    "updtDtText": "2026.07.03",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPu7606j",
       "lang_code_id": "ko",
@@ -313,6 +365,32 @@
       "cate_depth": " 축제/공연/행사 > 공연",
       "multi_lang_list": "ko:KOPu7606j,en:ENPu7606j,ja:JPPu7606j,zh-CN:CNPu7606j,zh-TW:TCPu7606j,ru:RUPu7606j,ms:MLPu7606j",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80714&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80714&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80715&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80716&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80717&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80718&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80719&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80715&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80716&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -323,17 +401,17 @@
       "post_sj": "용산아트홀",
       "sumry": "대규모 공연이 가능한 문화예술공간으로 다채로운 문화 향유의 기회 제공",
       "creat_dt_text": "2026.07.02",
-      "updt_dt_text": "2026.07.03",
+      "updt_dt_text": "2026.12.01",
       "tag": [
+        "문화예술",
+        "용산공연",
+        "용산전시",
+        "주말데이트",
         "용산아트홀",
         "용산구공연장",
         "미르극장",
         "가람극장",
-        "용산구청",
-        "문화예술",
-        "용산공연",
-        "용산전시",
-        "주말데이트"
+        "용산구청"
       ],
       "extra": {
         "cmmn_telno": "02-794-2740 ",
@@ -343,8 +421,8 @@
         "cmmn_important": "공연/전시 관람 시간에 따라 상이 (보통 1시간 ~ 2시간 반 소요)\r\n용산구청 종합행정타운 내에 위치하고 있어 구청 주차장을 함께 이용할 수 있으나, 대형 공연이 있는 날에는 주차 공간이 혼잡할 수 있으므로 가급적 대중교통(지하철) 이용을 권장합니다.",
         "trrsrt_use_chrge": "C",
         "disabled_facility": [
-          "장애인화장실",
           "장애인 전용 주차장",
+          "장애인화장실",
           "접근가능",
           "엘리베이터"
         ],
@@ -364,7 +442,7 @@
     }
   },
   "KOPocnv9w": {
-    "updtDtText": "2026.06.16",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPocnv9w",
       "lang_code_id": "ko",
@@ -382,7 +460,7 @@
       "schdul_info_endde": "2026.07.25",
       "place": "국립극장 하늘, 달오름",
       "creat_dt_text": "2026.06.15",
-      "updt_dt_text": "2026.06.16",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "국립극장",
         "공연추천",
@@ -420,7 +498,7 @@
     }
   },
   "KOP4p11lw": {
-    "updtDtText": "2026.06.12",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOP4p11lw",
       "lang_code_id": "ko",
@@ -428,6 +506,28 @@
       "cate_depth": " 축제/공연/행사",
       "multi_lang_list": "ko:KOP4p11lw,en:ENP4p11lw,ja:JPP4p11lw,zh-CN:CNP4p11lw,zh-TW:TCP4p11lw,ru:RUP4p11lw",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80327&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80327&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80329&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80330&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80331&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80332&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80329&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80330&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -440,7 +540,7 @@
       "schdul_info_endde": "2026.06.20",
       "place": "지역관광 안테나숍 옥상(서울 중구 세종대로 119)",
       "creat_dt_text": "2026.06.09",
-      "updt_dt_text": "2026.06.12",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "안테나숍",
         "지역관광",
@@ -469,7 +569,7 @@
     }
   },
   "KOPhhpmd3": {
-    "updtDtText": "2026.06.10",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPhhpmd3",
       "lang_code_id": "ko",
@@ -489,7 +589,7 @@
       "schdul_info_endde": "2026.06.27",
       "place": "남산공원 일대(백범광장, 남산 남·북측순환로, 팔각광장, 한국숲정원)",
       "creat_dt_text": "2026.06.08",
-      "updt_dt_text": "2026.06.10",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "남산",
         "남산서머페스티벌",
@@ -505,9 +605,9 @@
         "cmmn_use_time": "09:00 ~ 21:00(프로그램별 상이)",
         "trrsrt_use_chrge": "C",
         "disabled_facility": [
+          "장애인화장실",
           "장애인 전용 주차장",
-          "접근가능",
-          "장애인화장실"
+          "접근가능"
         ],
         "usage_fee": "Fun & Walk - 5,000원 / Summer Garden 및 Summer Night - 무료"
       },
@@ -523,7 +623,7 @@
     }
   },
   "KOPzqncck": {
-    "updtDtText": "2026.06.10",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPzqncck",
       "lang_code_id": "ko",
@@ -531,6 +631,20 @@
       "cate_depth": " 축제/공연/행사",
       "multi_lang_list": "ko:KOPzqncck,en:ENPzqncck,ja:JPPzqncck,zh-CN:CNPzqncck,zh-TW:TCPzqncck,ru:RUPzqncck",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80046&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80046&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80048&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80049&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80048&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80049&fileTy=MEDIA&fileNo=1&thumbTy=M"
@@ -541,7 +655,7 @@
       "schdul_info_endde": "2026.06.07",
       "place": "서울돈화문국악당 국악마당 및 공연장",
       "creat_dt_text": "2026.05.29",
-      "updt_dt_text": "2026.06.10",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "서울돈화문국악당",
         "국악",
@@ -582,7 +696,7 @@
     }
   },
   "KOP9byb55": {
-    "updtDtText": "2026.05.27",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOP9byb55",
       "lang_code_id": "ko",
@@ -590,6 +704,20 @@
       "cate_depth": " 축제/공연/행사",
       "multi_lang_list": "ko:KOP9byb55,en:ENP9byb55",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79929&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79929&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79931&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79932&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79931&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79932&fileTy=MEDIA&fileNo=1&thumbTy=M"
@@ -600,12 +728,12 @@
       "schdul_info_endde": "2026.05.28",
       "place": "섬유센터빌딩 2,3층, 서울 삼성역",
       "creat_dt_text": "2026.05.27",
-      "updt_dt_text": "2026.05.27",
+      "updt_dt_text": "2026.11.30",
       "tag": [
-        "게임",
         "B2B",
         "게임 오디오",
-        "Aicon"
+        "Aicon",
+        "게임"
       ],
       "extra": {
         "cmmn_telno": "02-6215-0237",
@@ -628,7 +756,7 @@
     }
   },
   "KOPif3oia": {
-    "updtDtText": "2026.05.26",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPif3oia",
       "lang_code_id": "ko",
@@ -649,15 +777,15 @@
       "schdul_info_endde": "2026.05.30",
       "place": "한강 잠수교 및 반포 한강공원 일대",
       "creat_dt_text": "2026.05.22",
-      "updt_dt_text": "2026.05.26",
+      "updt_dt_text": "2026.11.30",
       "tag": [
-        "음식",
         " 미식",
+        " 한강",
+        "음식",
         " 서울미식관광",
         " 맛집",
-        " 잠수교",
         " 푸드트럭",
-        " 한강",
+        " 잠수교",
         "K푸드"
       ],
       "extra": {
@@ -687,7 +815,7 @@
     }
   },
   "KOP8s9qmk": {
-    "updtDtText": "2026.05.27",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOP8s9qmk",
       "lang_code_id": "ko",
@@ -695,6 +823,32 @@
       "cate_depth": " 축제/공연/행사",
       "multi_lang_list": "ko:KOP8s9qmk,en:ENP8s9qmk,ja:JPP8s9qmk,zh-CN:CNP8s9qmk,zh-TW:TCP8s9qmk,ru:RUP8s9qmk",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79833&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79833&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79835&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79836&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79837&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79838&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79839&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79835&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79836&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -708,14 +862,14 @@
       "schdul_info_endde": "2026.07.11",
       "place": "집결지: 백범광장  도착지 N서울타워 팔각정광장 ",
       "creat_dt_text": "2026.05.21",
-      "updt_dt_text": "2026.05.27",
+      "updt_dt_text": "2026.11.30",
       "tag": [
+        "GlobalNightWalk",
         "NAMSAN",
         "NSEOULTOWER",
         "NAMSANTOWER",
         "namsannightmarket",
-        "SEOULTRIP",
-        "GlobalNightWalk"
+        "SEOULTRIP"
       ],
       "extra": {
         "cmmn_telno": "02-3455-9277",
@@ -744,7 +898,7 @@
     }
   },
   "KOPd5mmfg": {
-    "updtDtText": "2026.05.21",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPd5mmfg",
       "lang_code_id": "ko",
@@ -752,6 +906,32 @@
       "cate_depth": " 축제/공연/행사",
       "multi_lang_list": "ko:KOPd5mmfg,en:ENPd5mmfg,ja:JPPd5mmfg,zh-CN:CNPd5mmfg,zh-TW:TCPd5mmfg,ru:RUPd5mmfg",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79648&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79648&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79650&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79651&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79652&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79653&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79654&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79650&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79651&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -765,7 +945,7 @@
       "schdul_info_endde": "2026.10.18",
       "place": "남산골한옥마을 및 DDP",
       "creat_dt_text": "2026.05.19",
-      "updt_dt_text": "2026.05.21",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "공연",
         "태권도",
@@ -799,7 +979,7 @@
     }
   },
   "KOPgldnt3": {
-    "updtDtText": "2026.05.21",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPgldnt3",
       "lang_code_id": "ko",
@@ -816,7 +996,7 @@
       "schdul_info_endde": "2026.05.23",
       "place": "중랑장미공원(목동교~겸재교 중랑천 일원)",
       "creat_dt_text": "2026.05.15",
-      "updt_dt_text": "2026.05.21",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "서울장미축제",
         "중랑장미주간",
@@ -898,7 +1078,7 @@
     }
   },
   "KOPtliyds": {
-    "updtDtText": "2026.05.15",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPtliyds",
       "lang_code_id": "ko",
@@ -919,7 +1099,7 @@
       "schdul_info_endde": "2026.05.17",
       "place": "서울광장",
       "creat_dt_text": "2026.05.12",
-      "updt_dt_text": "2026.05.15",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "서울축제",
         "봄축제",
@@ -1010,7 +1190,7 @@
     }
   },
   "KOP21bumo": {
-    "updtDtText": "2026.05.04",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOP21bumo",
       "lang_code_id": "ko",
@@ -1027,7 +1207,7 @@
       "schdul_info_endde": "2026.05.05",
       "place": "뚝섬 자벌레 '한강플플'",
       "creat_dt_text": "2026.04.30",
-      "updt_dt_text": "2026.05.04",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "어린이날",
         "5월",
@@ -1066,7 +1246,7 @@
     }
   },
   "KOP3odb31": {
-    "updtDtText": "2026.05.11",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOP3odb31",
       "lang_code_id": "ko",
@@ -1074,6 +1254,32 @@
       "cate_depth": " 축제/공연/행사",
       "multi_lang_list": "ko:KOP3odb31,en:ENP3odb31,ja:JPP3odb31,zh-CN:CNP3odb31,zh-TW:TCP3odb31,ru:RUP3odb31",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79218&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79218&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79220&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79221&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79222&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79223&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79224&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79220&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79221&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -1087,7 +1293,7 @@
       "schdul_info_endde": "2026.05.10",
       "place": "가락몰 3층 하늘공원",
       "creat_dt_text": "2026.04.30",
-      "updt_dt_text": "2026.05.11",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "가락몰",
         "하늘공원",
@@ -1103,8 +1309,8 @@
         "cmmn_use_time": "11:00 ~ 18:00",
         "trrsrt_use_chrge": "F",
         "disabled_facility": [
-          "장애인 전용 주차장",
           "장애인화장실",
+          "장애인 전용 주차장",
           "접근가능",
           "엘리베이터"
         ]
@@ -1172,7 +1378,7 @@
     }
   },
   "KOP47mbp7": {
-    "updtDtText": "2026.04.30",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOP47mbp7",
       "lang_code_id": "ko",
@@ -1193,17 +1399,17 @@
       "schdul_info_endde": "2026.10.27",
       "place": "서울숲 일대 & 매헌시민의숲",
       "creat_dt_text": "2026.04.29",
-      "updt_dt_text": "2026.04.30",
+      "updt_dt_text": "2026.11.30",
       "tag": [
-        "seoulinternationalgardenshow",
-        "서울국제정원박람회",
-        "서울숲",
-        "SIGS2026",
         "매헌시민의숲",
         "자연",
         "식물",
         "정원",
-        "힐링"
+        "힐링",
+        "seoulinternationalgardenshow",
+        "서울국제정원박람회",
+        "서울숲",
+        "SIGS2026"
       ],
       "extra": {
         "cmmn_hmpg_url": "https://www.seoul.go.kr/festa/garden/y2026",
@@ -1224,7 +1430,7 @@
     }
   },
   "KOPvro3vg": {
-    "updtDtText": "2026.04.28",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPvro3vg",
       "lang_code_id": "ko",
@@ -1232,6 +1438,32 @@
       "cate_depth": " 축제/공연/행사",
       "multi_lang_list": "ko:KOPvro3vg,en:ENPvro3vg,ja:JPPvro3vg,zh-CN:CNPvro3vg,zh-TW:TCPvro3vg,ru:RUPvro3vg",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79250&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79250&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79252&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79253&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79254&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79255&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79256&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79252&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79253&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -1245,7 +1477,7 @@
       "schdul_info_endde": "2026.11.01",
       "place": "서울광장, 광화문광장, 청계천(모전교~광통교)",
       "creat_dt_text": "2026.04.27",
-      "updt_dt_text": "2026.04.28",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "도서관",
         "청계천",
@@ -1277,7 +1509,7 @@
     }
   },
   "KOPw5jg9e": {
-    "updtDtText": "2026.04.30",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPw5jg9e",
       "lang_code_id": "ko",
@@ -1285,6 +1517,32 @@
       "cate_depth": " 축제/공연/행사",
       "multi_lang_list": "ko:KOPw5jg9e,en:ENPw5jg9e,ja:JPPw5jg9e,zh-CN:CNPw5jg9e,zh-TW:TCPw5jg9e,ru:RUPw5jg9e",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79243&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79243&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79245&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79246&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79247&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79248&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79249&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79245&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79246&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -1298,7 +1556,7 @@
       "schdul_info_endde": "2026.10.25",
       "place": "남산골한옥마을 전통가옥 프로그램별 상이",
       "creat_dt_text": "2026.04.27",
-      "updt_dt_text": "2026.04.30",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "2026남산골전통체험",
         "예술가의시간",
@@ -1333,7 +1591,7 @@
     }
   },
   "KOPo2z8p6": {
-    "updtDtText": "2026.05.06",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPo2z8p6",
       "lang_code_id": "ko",
@@ -1341,6 +1599,32 @@
       "cate_depth": " 축제/공연/행사",
       "multi_lang_list": "ko:KOPo2z8p6,en:ENPo2z8p6,ja:JPPo2z8p6,zh-CN:CNPo2z8p6,zh-TW:TCPo2z8p6,ru:RUPo2z8p6",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79208&fileTy=MEDIA&fileNo=2&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79208&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79210&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79214&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79215&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79216&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79217&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79210&fileTy=MEDIA&fileNo=2&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79214&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -1354,7 +1638,7 @@
       "schdul_info_endde": "2026.05.05",
       "place": "DDP 어울림광장, 팔거리, 잔디언덕",
       "creat_dt_text": "2026.04.24",
-      "updt_dt_text": "2026.05.06",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "어린이디자인페스티벌",
         "DDP",
@@ -1398,7 +1682,7 @@
     }
   },
   "KOPdbivac": {
-    "updtDtText": "2026.04.17",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPdbivac",
       "lang_code_id": "ko",
@@ -1415,11 +1699,11 @@
       "schdul_info_endde": "2026.06.07",
       "place": "뚝섬한강공원 일대",
       "creat_dt_text": "2026.04.10",
-      "updt_dt_text": "2026.04.17",
+      "updt_dt_text": "2026.11.30",
       "tag": [
+        "쉬엄쉬엄 한강",
         "제3회 쉬엄쉬엄 한강 3종 축제",
-        "쉬엄쉬엄",
-        "쉬엄쉬엄 한강"
+        "쉬엄쉬엄"
       ],
       "extra": {
         "cmmn_telno": "1544-5340",
@@ -1429,9 +1713,9 @@
         "cmmn_important": "안전한 축제 운영 및 경기운영을 위해 사전 신청한 날짜에 맞춰 참여 부탁드립니다.",
         "trrsrt_use_chrge": "C",
         "disabled_facility": [
+          "장애인화장실",
           "장애인 전용 주차장",
-          "장애인 안내(휠체어 대여 및 기타)",
-          "장애인화장실"
+          "장애인 안내(휠체어 대여 및 기타)"
         ],
         "usage_fee": "쉬엄쉬엄 한강 3종 축제 경기 참가비 3만원 / 해치맥 2인 20,000원, 4인 30,000원 /\r\n해치 아일랜드 5,000원 / 해치!어디있치?! 1,000원"
       },
@@ -1447,7 +1731,7 @@
     }
   },
   "KOPziwyow": {
-    "updtDtText": "2026.04.24",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPziwyow",
       "lang_code_id": "ko",
@@ -1466,7 +1750,7 @@
       "schdul_info_endde": "2026.05.10",
       "place": "서울동대문디자인플라자(DDP) ",
       "creat_dt_text": "2026.04.09",
-      "updt_dt_text": "2026.04.24",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "서울세계도시문화축제",
         "DDP",
@@ -1489,8 +1773,8 @@
         "cmmn_important": "세계 음식존, 해외 초청 공연, 세계 전통의상 체험, 세계도시시네마(야간)",
         "trrsrt_use_chrge": "C",
         "disabled_facility": [
-          "장애인 안내(휠체어 대여 및 기타)",
-          "장애인화장실"
+          "장애인화장실",
+          "장애인 안내(휠체어 대여 및 기타)"
         ],
         "usage_fee": "무료 방문"
       },
@@ -1559,7 +1843,7 @@
     }
   },
   "KOPuh1x78": {
-    "updtDtText": "2026.03.16",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPuh1x78",
       "lang_code_id": "ko",
@@ -1576,8 +1860,16 @@
       "schdul_info_endde": "2026.05.05",
       "place": "한강공원 일원",
       "creat_dt_text": "2026.03.16",
-      "updt_dt_text": "2026.03.16",
+      "updt_dt_text": "2026.11.30",
       "tag": [
+        "한강",
+        "서울축제",
+        "HANGANG",
+        "한강공원",
+        "KoreaTravel ",
+        "Seoul",
+        "서울스프링페스티벌",
+        "SeoulSpringFestival",
         "서울스프링페스티벌2026",
         "봄축제",
         "서울여행",
@@ -1585,18 +1877,10 @@
         "서울봄",
         "봄여행",
         "서울이벤트",
-        "한강",
-        "HANGANG",
-        "서울축제",
-        "한강공원",
         "한강데이트",
         "K컬처",
         "Kculture",
-        "VisitSeoul",
-        "KoreaTravel ",
-        "Seoul",
-        "서울스프링페스티벌",
-        "SeoulSpringFestival"
+        "VisitSeoul"
       ],
       "extra": {
         "cmmn_telno": "070-4693-6707 / 070-4693-6702(평일 09:00~18:00)",
@@ -1626,7 +1910,7 @@
     }
   },
   "KOPcfxsrm": {
-    "updtDtText": "2026.03.09",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPcfxsrm",
       "lang_code_id": "ko",
@@ -1643,11 +1927,11 @@
       "schdul_info_endde": "2026.03.29",
       "place": "마포대교-여의대로",
       "creat_dt_text": "2026.03.09",
-      "updt_dt_text": "2026.03.09",
+      "updt_dt_text": "2026.11.30",
       "tag": [
-        " 건강",
-        " 쉬엄쉬엄",
+        "건강",
         "2026 쉬엄쉬엄모닝",
+        " 쉬엄쉬엄",
         " 쉬엄쉬엄모닝",
         " 여의대",
         " 러닝",
@@ -59840,7 +60124,7 @@
     }
   },
   "KOPfxnbtp": {
-    "updtDtText": "2026.08.12",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPfxnbtp",
       "lang_code_id": "ko",
@@ -59848,6 +60132,32 @@
       "cate_depth": " 문화관광  > 레저스포츠시설",
       "multi_lang_list": "ko:KOPfxnbtp,en:ENPfxnbtp,ja:JPPfxnbtp,zh-CN:CNPfxnbtp,zh-TW:TCPfxnbtp,ru:RUPfxnbtp,ms:MLPfxnbtp",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81460&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81460&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81461&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81462&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81463&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81464&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81465&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81461&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81462&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -59858,7 +60168,7 @@
       "post_sj": "여의도 인라인스케이트장",
       "sumry": "인라인스케이트 전용 트랙으로 즐기는 여의도 한강공원 인라인스케이스장",
       "creat_dt_text": "2026.08.11",
-      "updt_dt_text": "2026.08.12",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "여의도한강공원",
         "인라인스케이트장",
@@ -60235,7 +60545,7 @@
     }
   },
   "KOP5pejiz": {
-    "updtDtText": "2026.08.03",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOP5pejiz",
       "lang_code_id": "ko",
@@ -60253,7 +60563,7 @@
       "post_sj": "63 스카이피크닉",
       "sumry": "하늘이 배경이 되고, 당신이 작품이 되는 곳",
       "creat_dt_text": "2026.07.30",
-      "updt_dt_text": "2026.08.03",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "63빌딩",
         "서울전망대",
@@ -60470,7 +60780,7 @@
     }
   },
   "KOPrxkd9g": {
-    "updtDtText": "2026.07.24",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPrxkd9g",
       "lang_code_id": "ko",
@@ -60488,7 +60798,7 @@
       "post_sj": "GALLERY J. ONE",
       "sumry": "고요한 골목의 정취 속에서 한국 현대미술의 감각을 만날 수 있는 전시 공간",
       "creat_dt_text": "2026.07.21",
-      "updt_dt_text": "2026.07.24",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "갤러리제이원",
         "갤러리제이원서울",
@@ -60882,7 +61192,7 @@
     }
   },
   "KOPwd3ohy": {
-    "updtDtText": "2026.07.06",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPwd3ohy",
       "lang_code_id": "ko",
@@ -60897,7 +61207,7 @@
       "post_sj": "아뜰리에 광화",
       "sumry": "세종문화회관 외벽에 조성된 미디어갤러리",
       "creat_dt_text": "2026.07.02",
-      "updt_dt_text": "2026.07.06",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "세종문화회관",
         "광화문",
@@ -60930,7 +61240,7 @@
     }
   },
   "KOPj1ro8q": {
-    "updtDtText": "2026.07.06",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPj1ro8q",
       "lang_code_id": "ko",
@@ -60946,7 +61256,7 @@
       "post_sj": "광화문광장 해치마당 (Haechi Madang)",
       "sumry": "광화문역과 광화문광장을 연결하고, 휴식과 만남의 장소가 되는 곳",
       "creat_dt_text": "2026.07.02",
-      "updt_dt_text": "2026.07.06",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "광화문",
         "광화문역",
@@ -60979,7 +61289,7 @@
     }
   },
   "KOP4u05qa": {
-    "updtDtText": "2026.08.28",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOP4u05qa",
       "lang_code_id": "ko",
@@ -60996,7 +61306,7 @@
       "post_sj": "성북예술창작터",
       "sumry": "창작의 다양한 지형에서 실험을 이어가는 살아있는 창작의 공간",
       "creat_dt_text": "2026.07.02",
-      "updt_dt_text": "2026.08.28",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "성북구미술관",
         "미술관",
@@ -61221,7 +61531,7 @@
     }
   },
   "KOP0e0w4k": {
-    "updtDtText": "2026.07.02",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOP0e0w4k",
       "lang_code_id": "ko",
@@ -61238,7 +61548,7 @@
       "post_sj": "삼일로창고극장",
       "sumry": "서울미래유산이자, 공연·전시·청년 예술가 인큐베이팅을 지향하는 소극장 기반의 복합문화공간",
       "creat_dt_text": "2026.06.26",
-      "updt_dt_text": "2026.07.02",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "명동",
         "연극",
@@ -61635,7 +61945,7 @@
     }
   },
   "KOP52w7m1": {
-    "updtDtText": "2026.06.11",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOP52w7m1",
       "lang_code_id": "ko",
@@ -61653,7 +61963,7 @@
       "post_sj": "드로잉룸",
       "sumry": "현대미술의 친숙한 경험을 전달하기 위한 상업 전시 공간",
       "creat_dt_text": "2026.06.08",
-      "updt_dt_text": "2026.06.11",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "드로잉룸",
         "dR",
@@ -62109,7 +62419,7 @@
     }
   },
   "KOPxe6hpp": {
-    "updtDtText": "2026.06.11",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPxe6hpp",
       "lang_code_id": "ko",
@@ -62117,6 +62427,32 @@
       "cate_depth": " 문화관광  > 랜드마크관광",
       "multi_lang_list": "ko:KOPxe6hpp,en:ENPxe6hpp,ja:JPPxe6hpp,zh-CN:CNPxe6hpp,zh-TW:TCPxe6hpp,ru:RUPxe6hpp,ms:MLPxe6hpp",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80182&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80182&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80183&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80184&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80185&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80186&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80187&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80183&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80184&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -62127,7 +62463,7 @@
       "post_sj": "서강대학교",
       "sumry": "경의선 숲길 끝자락, 계절마다 풍경이 멋진 캠퍼스",
       "creat_dt_text": "2026.06.05",
-      "updt_dt_text": "2026.06.11",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "서강대학교",
         "경의선숲길",
@@ -62344,7 +62680,7 @@
     }
   },
   "KOPe4d3g1": {
-    "updtDtText": "2026.06.11",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPe4d3g1",
       "lang_code_id": "ko",
@@ -62352,6 +62688,24 @@
       "cate_depth": " 문화관광  > 전시시설 > 박물관",
       "multi_lang_list": "ko:KOPe4d3g1,en:ENPe4d3g1,ja:JPPe4d3g1,zh-CN:CNPe4d3g1,zh-TW:TCPe4d3g1,ru:RUPe4d3g1,ms:MLPe4d3g1",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80058&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80058&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80059&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80060&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80061&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80059&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80060&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -62360,7 +62714,7 @@
       "post_sj": "동대문운동장기념관",
       "sumry": "일제강점기 경성운동장으로 문을 열어 2007년 철거된 동대문운동장의 역사를 추억해 볼 수 있는 박물관",
       "creat_dt_text": "2026.05.29",
-      "updt_dt_text": "2026.06.11",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "동대문디자인플라자",
         "DDP",
@@ -62379,8 +62733,8 @@
         "cmmn_use_time": "화~일요일 10:00~18:00(입장마감: 17:30) \r\n※점심시간(12:00~13:00) 휴관\r\n※자세한 사항은 누리집을 참고해 주세요.",
         "trrsrt_use_chrge": "F",
         "disabled_facility": [
-          "접근가능",
-          "장애인 전용 주차장"
+          "장애인 전용 주차장",
+          "접근가능"
         ],
         "business_days": "화-일",
         "closed_days": "매주 일요일, 1월 1일, 설날 및 추석 당일 휴관"
@@ -62401,7 +62755,7 @@
     }
   },
   "KOPipn2pj": {
-    "updtDtText": "2026.06.11",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPipn2pj",
       "lang_code_id": "ko",
@@ -62417,15 +62771,15 @@
       "post_sj": "동대문역사관",
       "sumry": "옛 동대문운동장 부지의 역사를 되짚어보는 박물관",
       "creat_dt_text": "2026.05.29",
-      "updt_dt_text": "2026.06.11",
+      "updt_dt_text": "2026.12.01",
       "tag": [
-        "동대문",
         "동대문역사문화공원",
         "동대문디자인플라자",
         "DDP",
         "서울",
         "역사",
-        "박물관"
+        "박물관",
+        "동대문"
       ],
       "extra": {
         "cmmn_telno": "02-2153-0200",
@@ -62434,8 +62788,8 @@
         "cmmn_use_time": "화~일요일 10:00~18:00(입장마감: 17:30) \r\n※점심시간(12:00~13:00) 휴관\r\n※자세한 사항은 누리집을 참고해 주세요.",
         "trrsrt_use_chrge": "F",
         "disabled_facility": [
-          "장애인 전용 주차장",
           "장애인화장실",
+          "장애인 전용 주차장",
           "접근가능",
           "엘리베이터"
         ],
@@ -62458,7 +62812,7 @@
     }
   },
   "KOPmvjbam": {
-    "updtDtText": "2026.06.09",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPmvjbam",
       "lang_code_id": "ko",
@@ -62466,6 +62820,24 @@
       "cate_depth": " 문화관광  > 전시시설 > 박물관",
       "multi_lang_list": "ko:KOPmvjbam,en:ENPmvjbam,ja:JPPmvjbam,zh-CN:CNPmvjbam,zh-TW:TCPmvjbam,ru:RUPmvjbam,ms:MLPmvjbam",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80050&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80050&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80051&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80052&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80053&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80051&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80052&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -62474,7 +62846,7 @@
       "post_sj": "한양도성박물관",
       "sumry": "조선시대 수도 한양의 권위를 드러내며 외부의 침입을 방어하기 위하여 축조된 한양도성의 역사와 가치를 알리는 박물관",
       "creat_dt_text": "2026.05.29",
-      "updt_dt_text": "2026.06.09",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "한양도성",
         "수도성곽",
@@ -62571,7 +62943,7 @@
     }
   },
   "KOP8r0zj2": {
-    "updtDtText": "2026.06.05",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOP8r0zj2",
       "lang_code_id": "ko",
@@ -62579,6 +62951,32 @@
       "cate_depth": " 문화관광  > 전시시설 > 기타전시시설",
       "multi_lang_list": "ko:KOP8r0zj2,en:ENP8r0zj2,ja:JPP8r0zj2,zh-CN:CNP8r0zj2,zh-TW:TCP8r0zj2,ru:RUP8r0zj2,ms:MLP8r0zj2",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80099&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80099&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80100&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80101&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80102&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80103&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80104&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80100&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80101&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -62589,12 +62987,12 @@
       "post_sj": "이회영 기념관",
       "sumry": "독립운동가 우당 이회영 6형제와 그의 동지들을 기리는 공간",
       "creat_dt_text": "2026.05.28",
-      "updt_dt_text": "2026.06.05",
+      "updt_dt_text": "2026.12.01",
       "tag": [
+        "이회영기념관",
         "독립운동가",
         "이회영",
-        "현충시설",
-        "이회영기념관"
+        "현충시설"
       ],
       "extra": {
         "cmmn_telno": "02-755-0610",
@@ -62840,7 +63238,7 @@
     }
   },
   "KOPhax5cj": {
-    "updtDtText": "2026.06.09",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPhax5cj",
       "lang_code_id": "ko",
@@ -62858,12 +63256,12 @@
       "post_sj": "아트큐브 2R2",
       "sumry": "온라인에서 생성된 디지털 아트를 오프라인 전시 경험으로 확장하고 연결하는 전시 플랫폼",
       "creat_dt_text": "2026.05.22",
-      "updt_dt_text": "2026.06.09",
+      "updt_dt_text": "2026.12.01",
       "tag": [
-        "전시",
-        "갤러리",
         "컬렉팅",
         "회화",
+        "전시",
+        "갤러리",
         "사진",
         "미디어아트",
         "nft",
@@ -63308,7 +63706,7 @@
     }
   },
   "KOP5uw5dz": {
-    "updtDtText": "2026.08.26",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOP5uw5dz",
       "lang_code_id": "ko",
@@ -63322,7 +63720,7 @@
       "post_sj": "마이아트뮤지엄 원그로브점",
       "sumry": "일상과 예술이 만나는 미술관",
       "creat_dt_text": "2026.05.19",
-      "updt_dt_text": "2026.08.26",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "서울전시",
         "마곡전시",
@@ -63338,8 +63736,8 @@
         "cmmn_important": "무료 도슨트 진행\r\n어린이 전시연계 프로그램 - 키즈 아트클래스 운영 ",
         "trrsrt_use_chrge": "C",
         "disabled_facility": [
-          "장애인 전용 주차장",
           "장애인화장실",
+          "장애인 전용 주차장",
           "접근가능",
           "엘리베이터",
           "장애인 안내(휠체어 대여 및 기타)"
@@ -63363,7 +63761,7 @@
     }
   },
   "KOPxrmedb": {
-    "updtDtText": "2026.05.28",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPxrmedb",
       "lang_code_id": "ko",
@@ -63381,7 +63779,7 @@
       "sumry": "서울시청 신청사 건립 과정에서 발굴된 조선시대 군기시 유적과 출토유물을 전시",
       "place": "서울특별시 중구 세종대로 110 서울시청 지하 1층",
       "creat_dt_text": "2026.05.19",
-      "updt_dt_text": "2026.05.28",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "유적",
         "화약무기",
@@ -63397,10 +63795,10 @@
         "cmmn_important": "서울시청사 '통통투어' 코스",
         "trrsrt_use_chrge": "F",
         "disabled_facility": [
+          "장애인화장실",
           "장애인 전용 주차장",
           "접근가능",
-          "엘리베이터",
-          "장애인화장실"
+          "엘리베이터"
         ],
         "closed_days": "매주 일요일, 1월 1일, 설날·추석 당일"
       },
@@ -64337,7 +64735,7 @@
     }
   },
   "KOPjhzbgg": {
-    "updtDtText": "2026.04.10",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPjhzbgg",
       "lang_code_id": "ko",
@@ -64345,6 +64743,28 @@
       "cate_depth": " 문화관광  > 전시시설",
       "multi_lang_list": "ko:KOPjhzbgg,en:ENPjhzbgg,ja:JPPjhzbgg,zh-CN:CNPjhzbgg,zh-TW:TCPjhzbgg",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79016&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79016&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79017&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79018&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79019&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79020&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79017&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79018&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -64357,7 +64777,7 @@
       "schdul_info_endde": "2026.04.16",
       "place": "세종문화회관 대극장",
       "creat_dt_text": "2026.04.06",
-      "updt_dt_text": "2026.04.10",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "전통음악",
         "대한민국",
@@ -64366,8 +64786,8 @@
         "세종문화회관",
         "경복궁",
         "관광명소",
-        "오케스트라",
-        "케이팝"
+        "케이팝",
+        "오케스트라"
       ],
       "extra": {
         "cmmn_telno": "02-399-1000",
@@ -102086,7 +102506,7 @@
     }
   },
   "KOPuuvdzi": {
-    "updtDtText": "2026.08.07",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPuuvdzi",
       "lang_code_id": "ko",
@@ -102104,7 +102524,7 @@
       "post_sj": "아르테파인 용산(모터사이클 렌탈샵) / Artefine Yongsan(Motorcycle Rental shop)",
       "sumry": "한국의 도심을 자유 라이딩으로 볼 수 있는 액티비티 관광",
       "creat_dt_text": "2026.07.31",
-      "updt_dt_text": "2026.08.07",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "오토바이",
         "오토바이대여",
@@ -102148,7 +102568,7 @@
     }
   },
   "KOPuz5pe1": {
-    "updtDtText": "2026.07.24",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPuz5pe1",
       "lang_code_id": "ko",
@@ -102156,6 +102576,32 @@
       "cate_depth": " 체험관광 > 기타체험",
       "multi_lang_list": "ko:KOPuz5pe1,en:ENPuz5pe1,ja:JPPuz5pe1,zh-CN:CNPuz5pe1,zh-TW:TCPuz5pe1,ru:RUPuz5pe1,ms:MLPuz5pe1",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81012&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81012&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81013&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81014&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81015&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81016&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81017&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81013&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81014&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -102166,9 +102612,8 @@
       "post_sj": "한강유람선 이랜드크루즈",
       "sumry": "한강 위에서 서울의 야경과 낭만을 즐길 수 있는 특별한 유람선 체험",
       "creat_dt_text": "2026.07.23",
-      "updt_dt_text": "2026.07.24",
+      "updt_dt_text": "2026.11.30",
       "tag": [
-        "이랜드크루즈애슐리",
         "한강유람선",
         "여의도",
         "여의나루역",
@@ -102179,7 +102624,8 @@
         "이랜드크루즈",
         "런닝맨",
         "한강이랜드크루즈",
-        "진성나루"
+        "진성나루",
+        "이랜드크루즈애슐리"
       ],
       "extra": {
         "cmmn_telno": "02-6291-6900",
@@ -102208,7 +102654,7 @@
     }
   },
   "KOP7q4h12": {
-    "updtDtText": "2026.07.10",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOP7q4h12",
       "lang_code_id": "ko",
@@ -102226,7 +102672,7 @@
       "post_sj": "노원기차마을",
       "sumry": "  스위스와 이탈리아를 단독테마로 하며 10분간격으로 낮과 밤이 바뀌는 서울 내 최대 규모 미니어처 전시장",
       "creat_dt_text": "2026.07.07",
-      "updt_dt_text": "2026.07.10",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "기차모형",
         "미니어처",
@@ -102265,7 +102711,7 @@
     }
   },
   "KOP98vqxc": {
-    "updtDtText": "2026.07.10",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOP98vqxc",
       "lang_code_id": "ko",
@@ -102273,6 +102719,32 @@
       "cate_depth": " 체험관광 > 기타체험",
       "multi_lang_list": "ko:KOP98vqxc,en:ENP98vqxc,ja:JPP98vqxc,zh-CN:CNP98vqxc,zh-TW:TCP98vqxc,ru:RUP98vqxc,ms:MLP98vqxc",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80826&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80826&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80827&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80828&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80829&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80830&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80831&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80827&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80828&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -102283,13 +102755,13 @@
       "post_sj": "Color Signal (컬러시그널)",
       "sumry": "서울 강남에서 즐기는 K-뷰티 체험! 퍼스널 컬러 진단을 통해 찾는 나에게 가장 잘 어울리는 컬러와 메이크업, 헤어, 패션 스타일",
       "creat_dt_text": "2026.07.06",
-      "updt_dt_text": "2026.07.10",
+      "updt_dt_text": "2026.12.01",
       "tag": [
+        "Personal color",
         "서울퍼스널컬러",
         "퍼스널컬러",
         "K뷰티",
         "강남 퍼스널컬러",
-        "Personal color",
         "메이크업"
       ],
       "extra": {
@@ -102320,7 +102792,7 @@
     }
   },
   "KOPh6ancr": {
-    "updtDtText": "2026.07.03",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPh6ancr",
       "lang_code_id": "ko",
@@ -102328,6 +102800,32 @@
       "cate_depth": " 체험관광 > 기타체험",
       "multi_lang_list": "ko:KOPh6ancr,en:ENPh6ancr,ja:JPPh6ancr,zh-CN:CNPh6ancr,zh-TW:TCPh6ancr,ru:RUPh6ancr,ms:MLPh6ancr",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80652&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80652&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80653&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80654&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80655&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80656&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80657&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80653&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80654&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -102338,7 +102836,7 @@
       "post_sj": "한국패션심리연구원 (Korea Fashion Psychology Institute)",
       "sumry": "럭셔리 브랜드·명품 하우스가 신뢰한 청담동 퍼스널컬러 살롱",
       "creat_dt_text": "2026.07.02",
-      "updt_dt_text": "2026.07.03",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "압구정",
         "압구정로데오역",
@@ -102382,7 +102880,7 @@
     }
   },
   "KOPaijkqu": {
-    "updtDtText": "2026.06.22",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPaijkqu",
       "lang_code_id": "ko",
@@ -102390,6 +102888,28 @@
       "cate_depth": " 체험관광 > 웰니스관광",
       "multi_lang_list": "ko:KOPaijkqu,en:ENPaijkqu,ja:JPPaijkqu,zh-CN:CNPaijkqu,zh-TW:TCPaijkqu,ru:RUPaijkqu,ms:MLPaijkqu",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80379&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80379&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80380&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80381&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80382&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80383&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80380&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80381&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -102399,15 +102919,15 @@
       "post_sj": "명동 퍼스널컬러& 메이크업 컬러홀릭",
       "sumry": "한국의 퍼스널 컬러 진단, 체형분석, K뷰티 메이크업을 직접 체험할 수 있는 전문 컨설팅 공간",
       "creat_dt_text": "2026.06.16",
-      "updt_dt_text": "2026.06.22",
+      "updt_dt_text": "2026.12.01",
       "tag": [
-        "메이크업",
         "퍼스널컬러",
         "K뷰티",
         "골격진단",
         "Personal Color Analysis",
         "Body Type Analysis",
-        "K-Beauty"
+        "K-Beauty",
+        "메이크업"
       ],
       "extra": {
         "cmmn_telno": "010-2662-2628",
@@ -102437,7 +102957,7 @@
     }
   },
   "KOPhd6ywx": {
-    "updtDtText": "2026.06.22",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPhd6ywx",
       "lang_code_id": "ko",
@@ -102455,7 +102975,7 @@
       "post_sj": "아델라인 주얼리 스튜디오 (Adellain Jewelry Studio)",
       "sumry": "전통과 현대가 어우러진 서울 종로에서 세상에 하나뿐인 실버 주얼리를 만들어 볼 수 있는 체험형 전통 한국 공예 기반 워크숍",
       "creat_dt_text": "2026.06.16",
-      "updt_dt_text": "2026.06.22",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "전통문화",
         "공예",
@@ -102496,7 +103016,7 @@
     }
   },
   "KOPsbsko1": {
-    "updtDtText": "2026.07.30",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPsbsko1",
       "lang_code_id": "ko",
@@ -102513,12 +103033,12 @@
       "post_sj": "A:muu Hair (명동 에이뮤 헤어)",
       "sumry": "명동에 위치한 프리미엄 헤어살롱으로 28년 이상 경력의 대표원장이 운영하는 헤어 전문 살롱",
       "creat_dt_text": "2026.06.16",
-      "updt_dt_text": "2026.07.30",
+      "updt_dt_text": "2026.12.01",
       "tag": [
+        "명동헤어샵",
         "서울헤어살롱",
         "명동미용실",
         "K-뷰티",
-        "명동헤어샵",
         "레이어드컷",
         "히피펌",
         "볼륨펌",
@@ -102556,7 +103076,7 @@
     }
   },
   "KOPf78gji": {
-    "updtDtText": "2026.06.12",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPf78gji",
       "lang_code_id": "ko",
@@ -102564,6 +103084,32 @@
       "cate_depth": " 체험관광 > 기타체험",
       "multi_lang_list": "ko:KOPf78gji,en:ENPf78gji,ja:JPPf78gji,zh-CN:CNPf78gji,zh-TW:TCPf78gji,ru:RUPf78gji,ms:MLPf78gji",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80333&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80333&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80335&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80336&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80337&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80338&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80339&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80335&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80336&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -102574,7 +103120,7 @@
       "post_sj": "런닝맨 체험관 인사동점",
       "sumry": "인기 예능 프로그램 <런닝맨>포맷을 그대로 오프라인에 옮겨 직접 런닝맨 멤버가 되어보는 역동적인 체험형 어트랙션 ",
       "creat_dt_text": "2026.06.11",
-      "updt_dt_text": "2026.06.12",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "인사동놀거리",
         "인사동가볼만한곳",
@@ -102667,7 +103213,7 @@
     }
   },
   "KOPg992ys": {
-    "updtDtText": "2026.10.02",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPg992ys",
       "lang_code_id": "ko",
@@ -102685,7 +103231,7 @@
       "post_sj": "내 친구 서울 서울갤러리 (Seoul Gallery)",
       "sumry": "서울의 미래와 현재를 체험할 수 있는 복합문화공간",
       "creat_dt_text": "2026.04.09",
-      "updt_dt_text": "2026.10.02",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "내친구서울서울갤러리",
         "서울갤러리",
@@ -102726,7 +103272,7 @@
     }
   },
   "KOPcztazx": {
-    "updtDtText": "2026.04.10",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPcztazx",
       "lang_code_id": "ko",
@@ -102734,6 +103280,32 @@
       "cate_depth": " 체험관광 > 기타체험",
       "multi_lang_list": "ko:KOPcztazx,en:ENPcztazx,ja:JPPcztazx,zh-CN:CNPcztazx,zh-TW:TCPcztazx",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79028&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79028&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79029&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79030&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79031&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79032&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79033&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79029&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79030&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -102744,7 +103316,7 @@
       "post_sj": "루이 비통 비저너리 저니 서울",
       "sumry": "루이 비통의 매장, 전시, 레스토랑, 카페가 한 곳에 어우러진 복합문화공간",
       "creat_dt_text": "2026.04.06",
-      "updt_dt_text": "2026.04.10",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "루이비통",
         "비저너리저니서울",
@@ -103601,7 +104173,7 @@
     }
   },
   "KOPgu3ezw": {
-    "updtDtText": "2026.11.06",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPgu3ezw",
       "lang_code_id": "ko",
@@ -103618,7 +104190,7 @@
       "post_sj": "강풀 만화 거리 투어",
       "sumry": "  강풀 만화거리 벽화 투어와 만화 캐릭터 그리는 방법 배우는 프로그램",
       "creat_dt_text": "2025.08.05",
-      "updt_dt_text": "2026.11.06",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "웹툰",
         "벽화",
@@ -103636,14 +104208,14 @@
         "cmmn_hmpg_url": "https://gangdong.go.kr/web/culture/contents/gdc010_020_010",
         "cmmn_hmpg_lang": "한국어",
         "cmmn_use_time": "화·목요일 10:00~12:00 / 토요일 10:00~12:00, 14:00~16:00 / 일요일 14:00~16:00",
-        "cmmn_important": "영어와 한국어로 설명하고, 사전 예약시에 일본어도 가능",
+        "cmmn_important": "한국어로 설명하고, 사전 예약시 영어 가능",
         "trrsrt_use_chrge": "F",
         "disabled_facility": []
       },
       "traffic": {
         "adres": "서울 강동구 성내동 285-8",
         "new_zip_code": "05387",
-        "new_adres": "서울시 강동구 풍성로 37가길 6-2, B02호",
+        "new_adres": "서울시 강동구 천호대로 168가길 65-29(성내동)",
         "map_position_x": "127.126552611535",
         "map_position_y": "37.53324550739",
         "subway_info": "지하철 5호선 강동역 4번출구 (호스트와 함께 도보 이동)"
@@ -103652,7 +104224,7 @@
         "guidance_service": "ul",
         "safe_mng": "ul"
       },
-      "post_desc": "OTT 플랫폼 히트작인'무빙', '조명가게','마녀' 등의 원작작가인 강풀의 '강풀만화거리'기 강동구에 위치하고 있어서 외국인 관광객들에게 벽화투어를 진행하고, 강풀 작가의 대표작품인 바보의 주인공 승룡이를 모티브로 한 '승룡이네' 카페에 가서 초보자들이 쉽게 따라 그릴 수 있는 만화 캐릭터 작법에 대해 가르쳐 주고 스스로 그림을 그려보는 시간을 갖는 체험 프로그램입니다."
+      "post_desc": "OTT 플랫폼 히트작인'무빙', '조명가게','마녀' 등의 원작작가인 강풀의 '강풀만화거리'가 강동구에 위치하고 있어서 외국인 관광객들에게 벽화투어를 진행하고, 강풀 작가의 대표작품인 바보의 주인공 승룡이를 모티브로 한 '승룡이네' 카페에 가서 초보자들이 쉽게 따라 그릴 수 있는 만화 캐릭터 작법에 대해 가르쳐 주고 스스로 그림을 그려보는 시간을 갖는 체험 프로그램입니다."
     }
   },
   "KOP0jakmu": {
@@ -108905,7 +109477,7 @@
     }
   },
   "KOP92zc2g": {
-    "updtDtText": "2026.08.04",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOP92zc2g",
       "lang_code_id": "ko",
@@ -108923,7 +109495,7 @@
       "post_sj": "서울 흥천사",
       "sumry": "조선을 건국한 태조 이성계가 신덕왕후의 명복을 기원하기 위해 1396년 창건한 왕실 사찰로, 600여 년의 역사를 간직한 서울의 대표적인 전통사찰",
       "creat_dt_text": "2026.07.31",
-      "updt_dt_text": "2026.08.04",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "신덕왕후",
         "정릉",
@@ -108940,11 +109512,11 @@
         "cmmn_important": "외국어 해설 가능",
         "trrsrt_use_chrge": "F",
         "disabled_facility": [
+          "장애인화장실",
           "장애인 전용 주차장",
           "접근가능",
           "엘리베이터",
-          "장애인 안내(휠체어 대여 및 기타)",
-          "장애인화장실"
+          "장애인 안내(휠체어 대여 및 기타)"
         ],
         "business_days": "매일",
         "usage_fee": "염화미소 카페(무료)"
@@ -108965,7 +109537,7 @@
     }
   },
   "KOPw9eym0": {
-    "updtDtText": "2026.06.11",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPw9eym0",
       "lang_code_id": "ko",
@@ -108973,6 +109545,32 @@
       "cate_depth": " 역사관광 > 종교성지",
       "multi_lang_list": "ko:KOPw9eym0,en:ENPw9eym0,ja:JPPw9eym0,zh-CN:CNPw9eym0,zh-TW:TCPw9eym0,ru:RUPw9eym0,ms:MLPw9eym0",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80205&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80205&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80206&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80207&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80208&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80209&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80210&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80206&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=80207&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -108983,7 +109581,7 @@
       "post_sj": "달마사",
       "sumry": "서달산이 감싸고 있는 동작구 지역 유일의 전통사찰",
       "creat_dt_text": "2026.06.08",
-      "updt_dt_text": "2026.06.11",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "흑석동",
         "서달산",
@@ -109066,7 +109664,7 @@
     }
   },
   "KOPv4bofj": {
-    "updtDtText": "2026.11.09",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPv4bofj",
       "lang_code_id": "ko",
@@ -109074,6 +109672,32 @@
       "cate_depth": " 역사관광",
       "multi_lang_list": "ko:KOPv4bofj,en:ENPv4bofj",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79923&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79923&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79924&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79925&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79926&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79927&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79928&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79924&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=79925&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -109084,13 +109708,13 @@
       "post_sj": "감사의 정원",
       "sumry": "감사의 정원은 6 ·25 전쟁 참전용사에 대한 감사와 대한민국의 성과와 번영을 되새기는 공간",
       "creat_dt_text": "2026.05.26",
-      "updt_dt_text": "2026.11.09",
+      "updt_dt_text": "2026.12.01",
       "tag": [
-        "광화문광장",
         "전시 해설",
         "감사의 정원",
         "감사의 빛 23",
-        "프리덤 홀"
+        "프리덤 홀",
+        "광화문광장"
       ],
       "extra": {
         "cmmn_telno": "02-120",
@@ -113892,7 +114516,7 @@
     }
   },
   "KOPtr2tsi": {
-    "updtDtText": "2026.06.11",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPtr2tsi",
       "lang_code_id": "ko",
@@ -113909,7 +114533,7 @@
       "post_sj": "서달산",
       "sumry": "현충원을 품고 있는 산으로 초보 등산 코스로 추천",
       "creat_dt_text": "2026.06.08",
-      "updt_dt_text": "2026.06.11",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "서달산",
         "흑석동",
@@ -117893,7 +118517,7 @@
     }
   },
   "KOPd2rqmc": {
-    "updtDtText": "2026.08.24",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPd2rqmc",
       "lang_code_id": "ko",
@@ -117910,7 +118534,7 @@
       "schdul_info_endde": "2026.08.23",
       "place": "DDP 디자인랩 3층",
       "creat_dt_text": "2026.08.20",
-      "updt_dt_text": "2026.08.24",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "DDP",
         "디자인북페어",
@@ -117950,7 +118574,7 @@
     }
   },
   "KOP6t7xg8": {
-    "updtDtText": "2026.08.21",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOP6t7xg8",
       "lang_code_id": "ko",
@@ -117958,6 +118582,28 @@
       "cate_depth": " 축제/공연/행사",
       "multi_lang_list": "ko:KOP6t7xg8,en:ENP6t7xg8,ja:JPP6t7xg8,zh-CN:CNP6t7xg8,zh-TW:TCP6t7xg8,ru:RUP6t7xg8",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81507&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81507&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81509&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81510&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81511&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81512&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81509&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81510&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -117970,7 +118616,7 @@
       "schdul_info_endde": "2026.08.25",
       "place": "DDP 일대",
       "creat_dt_text": "2026.08.14",
-      "updt_dt_text": "2026.08.21",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "뷰티풀라이프인서울",
         "BLS",
@@ -118060,7 +118706,7 @@
     }
   },
   "KOPmv93re": {
-    "updtDtText": "2026.08.24",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPmv93re",
       "lang_code_id": "ko",
@@ -118068,6 +118714,20 @@
       "cate_depth": " 문화관광  > 전시시설 > 기타전시시설",
       "multi_lang_list": "ko:KOPmv93re,en:ENPmv93re,ja:JPPmv93re,zh-CN:CNPmv93re,zh-TW:TCPmv93re,ru:RUPmv93re,ms:MLPmv93re",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81568&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81568&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81569&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81570&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81569&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81570&fileTy=MEDIA&fileNo=1&thumbTy=M"
@@ -118075,7 +118735,7 @@
       "post_sj": "디뮤지엄 (D MUSEUM)",
       "sumry": "영감을 디자인하는 복합문화예술센터",
       "creat_dt_text": "2026.08.20",
-      "updt_dt_text": "2026.08.24",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "대림미술관",
         "디뮤지엄",
@@ -118163,7 +118823,7 @@
     }
   },
   "KOPsdmz8m": {
-    "updtDtText": "2026.08.24",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPsdmz8m",
       "lang_code_id": "ko",
@@ -118171,6 +118831,32 @@
       "cate_depth": " 체험관광 > 기타체험",
       "multi_lang_list": "ko:KOPsdmz8m,en:ENPsdmz8m,ja:JPPsdmz8m,zh-CN:CNPsdmz8m,zh-TW:TCPsdmz8m,ru:RUPsdmz8m,ms:MLPsdmz8m",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81557&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81557&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81558&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81559&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81560&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81561&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81562&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81558&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81559&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -118181,7 +118867,7 @@
       "post_sj": "한강레져스포츠",
       "sumry": "도심 속 한강에서 만나는 수상레저 체험 공간",
       "creat_dt_text": "2026.08.20",
-      "updt_dt_text": "2026.08.24",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "레져스포츠",
         "제트스키",
@@ -118219,7 +118905,7 @@
     }
   },
   "KOPtte3ed": {
-    "updtDtText": "2026.10.06",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPtte3ed",
       "lang_code_id": "ko",
@@ -118227,6 +118913,28 @@
       "cate_depth": " 자연관광 > 자연공원",
       "multi_lang_list": "ko:KOPtte3ed,en:ENPtte3ed,ja:JPPtte3ed,zh-CN:CNPtte3ed,zh-TW:TCPtte3ed,ru:RUPtte3ed,ms:MLPtte3ed",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81571&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81571&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81572&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81573&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81574&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81575&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81572&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81573&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -118236,7 +118944,7 @@
       "post_sj": "용왕산 스카이워크",
       "sumry": "숲 위를 걸으며 도심과 한강을 한눈에 조망할 수 있는 곳",
       "creat_dt_text": "2026.08.20",
-      "updt_dt_text": "2026.10.06",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "용왕산",
         "서울야경",
@@ -118267,7 +118975,7 @@
     }
   },
   "KOP3pm9nc": {
-    "updtDtText": "2026.08.24",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOP3pm9nc",
       "lang_code_id": "ko",
@@ -118284,7 +118992,7 @@
       "post_sj": "북한산 체험형 숲속쉼터",
       "sumry": "도심 속 휴양·치유 공간으로 조성된 강북구를 대표하는 로컬 명소",
       "creat_dt_text": "2026.08.20",
-      "updt_dt_text": "2026.08.24",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "숲속쉼터",
         "강북구명소",
@@ -118315,7 +119023,7 @@
     }
   },
   "KOPun82v3": {
-    "updtDtText": "2026.08.26",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPun82v3",
       "lang_code_id": "ko",
@@ -118323,6 +119031,24 @@
       "cate_depth": " 축제/공연/행사",
       "multi_lang_list": "ko:KOPun82v3,en:ENPun82v3,ja:JPPun82v3,zh-CN:CNPun82v3,zh-TW:TCPun82v3,ru:RUPun82v3",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81789&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81789&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81791&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81792&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81793&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81791&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81792&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -118334,7 +119060,7 @@
       "schdul_info_endde": "2026.09.05",
       "place": "여의도 한강공원 일대",
       "creat_dt_text": "2026.08.20",
-      "updt_dt_text": "2026.08.26",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "2026서울세계불꽃축제",
         "여의도한강공원",
@@ -118416,7 +119142,7 @@
     }
   },
   "KOPwqkvqs": {
-    "updtDtText": "2026.08.27",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPwqkvqs",
       "lang_code_id": "ko",
@@ -118433,7 +119159,7 @@
       "schdul_info_endde": "2026.09.16",
       "place": "아라아트센터",
       "creat_dt_text": "2026.08.20",
-      "updt_dt_text": "2026.08.27",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "서울국제작가축제",
         "SIWF",
@@ -118469,7 +119195,7 @@
     }
   },
   "KOPbr2z6a": {
-    "updtDtText": "2026.08.27",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPbr2z6a",
       "lang_code_id": "ko",
@@ -118477,6 +119203,24 @@
       "cate_depth": " 축제/공연/행사",
       "multi_lang_list": "ko:KOPbr2z6a,en:ENPbr2z6a,ja:JPPbr2z6a,zh-CN:CNPbr2z6a,zh-TW:TCPbr2z6a,ru:RUPbr2z6a",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81695&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81695&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81697&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81698&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81699&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81697&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81698&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -118488,7 +119232,7 @@
       "schdul_info_endde": "2026.09.06",
       "place": "동대문디자인플라자(DDP) 디자인랩 1층 SHOWROOM",
       "creat_dt_text": "2026.08.20",
-      "updt_dt_text": "2026.08.27",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "DDP",
         "서울디자인재단",
@@ -118629,7 +119373,7 @@
     }
   },
   "KOPfo3uv0": {
-    "updtDtText": "2026.08.28",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPfo3uv0",
       "lang_code_id": "ko",
@@ -118637,17 +119381,43 @@
       "cate_depth": " 문화관광  > 레저스포츠시설",
       "multi_lang_list": "ko:KOPfo3uv0,en:ENPfo3uv0,ja:JPPfo3uv0,zh-CN:CNPfo3uv0,zh-TW:TCPfo3uv0,ru:RUPfo3uv0,ms:MLPfo3uv0",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81836&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81836&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81837&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81838&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81839&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81840&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81841&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
-        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81837&fileTy=MEDIA&fileNo=1&thumbTy=M",
-        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81838&fileTy=MEDIA&fileNo=1&thumbTy=M",
-        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81839&fileTy=MEDIA&fileNo=1&thumbTy=M",
-        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81840&fileTy=MEDIA&fileNo=1&thumbTy=M",
-        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81841&fileTy=MEDIA&fileNo=1&thumbTy=M"
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81837&fileTy=MEDIA&fileNo=2&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81838&fileTy=MEDIA&fileNo=2&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81839&fileTy=MEDIA&fileNo=2&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81840&fileTy=MEDIA&fileNo=2&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81841&fileTy=MEDIA&fileNo=2&thumbTy=M"
       ],
       "post_sj": "광나루한강공원 모두의놀이터",
       "sumry": "나이와 장애에 관계없이 모든 어린이가 함께 즐길 수 있는 6,000㎡ 규모의 창의 놀이공간",
       "creat_dt_text": "2026.08.24",
-      "updt_dt_text": "2026.08.28",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "무장애",
         "놀이공간",
@@ -118684,7 +119454,7 @@
     }
   },
   "KOP3s1wvi": {
-    "updtDtText": "2026.08.28",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOP3s1wvi",
       "lang_code_id": "ko",
@@ -118692,21 +119462,44 @@
       "cate_depth": " 문화관광  > 전시시설 > 미술관/화랑",
       "multi_lang_list": "ko:KOP3s1wvi,en:ENP3s1wvi,ja:JPP3s1wvi,zh-CN:CNP3s1wvi,zh-TW:TCP3s1wvi,ru:RUP3s1wvi,ms:MLP3s1wvi",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81827&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81827&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81828&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81829&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81830&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81831&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
-        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81828&fileTy=MEDIA&fileNo=1&thumbTy=M",
-        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81829&fileTy=MEDIA&fileNo=1&thumbTy=M",
-        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81830&fileTy=MEDIA&fileNo=1&thumbTy=M",
-        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81831&fileTy=MEDIA&fileNo=1&thumbTy=M"
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81828&fileTy=MEDIA&fileNo=2&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81829&fileTy=MEDIA&fileNo=2&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81830&fileTy=MEDIA&fileNo=2&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81831&fileTy=MEDIA&fileNo=2&thumbTy=M"
       ],
       "post_sj": "퐁피두센터 한화",
       "sumry": "세계적인 근현대미술 작품을 서울에서 만나볼 수 있는 여의도 63빌딩의 새로운 문화예술 공간",
       "creat_dt_text": "2026.08.24",
-      "updt_dt_text": "2026.08.28",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "한화",
         "파리",
         "퐁피두센터",
         "한화문화재단",
+        "퐁피두센터",
         "여의도",
         "63빌딩",
         "근현대미술",
@@ -118714,8 +119507,7 @@
         "기획",
         "전시",
         "문화예술",
-        "공간",
-        "퐁피두센터"
+        "공간"
       ],
       "extra": {
         "cmmn_telno": "02-789-5550",
@@ -118749,7 +119541,7 @@
     }
   },
   "KOPylc4hg": {
-    "updtDtText": "2026.08.28",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPylc4hg",
       "lang_code_id": "ko",
@@ -118757,17 +119549,43 @@
       "cate_depth": " 자연관광 > 자연공원",
       "multi_lang_list": "ko:KOPylc4hg,en:ENPylc4hg,ja:JPPylc4hg,zh-CN:CNPylc4hg,zh-TW:TCPylc4hg,ru:RUPylc4hg,ms:MLPylc4hg",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81842&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81842&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81843&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81844&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81845&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81846&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81847&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
-        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81843&fileTy=MEDIA&fileNo=1&thumbTy=M",
-        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81844&fileTy=MEDIA&fileNo=1&thumbTy=M",
-        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81845&fileTy=MEDIA&fileNo=1&thumbTy=M",
-        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81846&fileTy=MEDIA&fileNo=1&thumbTy=M",
-        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81847&fileTy=MEDIA&fileNo=1&thumbTy=M"
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81843&fileTy=MEDIA&fileNo=2&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81844&fileTy=MEDIA&fileNo=2&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81845&fileTy=MEDIA&fileNo=2&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81846&fileTy=MEDIA&fileNo=2&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81847&fileTy=MEDIA&fileNo=2&thumbTy=M"
       ],
       "post_sj": "초안산수국동산",
       "sumry": "약 1만 그루의 다채로운 수국과 산책로, 생태연못이 어우러진 도심 속 생태정원",
       "creat_dt_text": "2026.08.24",
-      "updt_dt_text": "2026.08.28",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "초안산수국동산",
         "노원구",
@@ -118781,10 +119599,10 @@
         "생태연못",
         "작은",
         "폭포",
-        "야간",
+        "속",
         "경관조명",
         "도심",
-        "속",
+        "야간",
         "힐링",
         "공간"
       ],
@@ -118810,7 +119628,7 @@
     }
   },
   "KOPex1iie": {
-    "updtDtText": "2026.09.02",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPex1iie",
       "lang_code_id": "ko",
@@ -118818,6 +119636,28 @@
       "cate_depth": " 문화관광  > 전시시설",
       "multi_lang_list": "ko:KOPex1iie,en:ENPex1iie,ja:JPPex1iie,zh-CN:CNPex1iie,zh-TW:TCPex1iie,ru:RUPex1iie,ms:MLPex1iie",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81726&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81726&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81727&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81728&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81729&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81730&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81727&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81728&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -118827,7 +119667,7 @@
       "post_sj": "파메서울",
       "sumry": "복잡한 도심 위, 온전한 여유 속에서 휴식과 대화가 오가는 라운지",
       "creat_dt_text": "2026.08.25",
-      "updt_dt_text": "2026.09.02",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "갤러리",
         "서울전시",
@@ -118859,7 +119699,7 @@
     }
   },
   "KOPw0625e": {
-    "updtDtText": "2026.09.02",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPw0625e",
       "lang_code_id": "ko",
@@ -118867,6 +119707,32 @@
       "cate_depth": " 체험관광 > 공예체험",
       "multi_lang_list": "ko:KOPw0625e,en:ENPw0625e,ja:JPPw0625e,zh-CN:CNPw0625e,zh-TW:TCPw0625e,ru:RUPw0625e,ms:MLPw0625e",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81714&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81714&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81715&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81716&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81717&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81718&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81719&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81715&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81716&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -118877,7 +119743,7 @@
       "post_sj": "포터림",
       "sumry": "도심 속에서 흙을 만지며 무언가를 만드는 즐거움과 여유를 느낄 수 있는 도자기 공방",
       "creat_dt_text": "2026.08.25",
-      "updt_dt_text": "2026.09.02",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "도예",
         "용산공방",
@@ -119189,7 +120055,7 @@
     }
   },
   "KOP8m1ey6": {
-    "updtDtText": "2026.09.04",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOP8m1ey6",
       "lang_code_id": "ko",
@@ -119197,6 +120063,32 @@
       "cate_depth": " 축제/공연/행사",
       "multi_lang_list": "ko:KOP8m1ey6,en:ENP8m1ey6,ja:JPP8m1ey6,zh-CN:CNP8m1ey6,zh-TW:TCP8m1ey6,ru:RUP8m1ey6",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82088&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82088&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82090&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82091&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82092&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82093&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82094&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82090&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82091&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -119210,7 +120102,7 @@
       "schdul_info_endde": "2026.09.13",
       "place": "DDP",
       "creat_dt_text": "2026.09.04",
-      "updt_dt_text": "2026.09.04",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "미디어아트",
         "백남준",
@@ -119325,7 +120217,7 @@
     }
   },
   "KOPnkdu41": {
-    "updtDtText": "2026.09.04",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPnkdu41",
       "lang_code_id": "ko",
@@ -119346,7 +120238,7 @@
       "schdul_info_endde": "2026.09.13",
       "place": "한국관광공사 서울센터 1층 하이커그라운드 야외마당",
       "creat_dt_text": "2026.09.04",
-      "updt_dt_text": "2026.09.04",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "무빙브루어리",
         "movingbrewery",
@@ -119377,7 +120269,7 @@
     }
   },
   "KOPaecwqv": {
-    "updtDtText": "2026.09.04",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPaecwqv",
       "lang_code_id": "ko",
@@ -119394,7 +120286,7 @@
       "schdul_info_endde": "2026.09.20",
       "place": "더현대 서울",
       "creat_dt_text": "2026.09.03",
-      "updt_dt_text": "2026.09.04",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "더현대 서울",
         "여의도",
@@ -119841,7 +120733,7 @@
     }
   },
   "KOPbdvixl": {
-    "updtDtText": "2026.10.20",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPbdvixl",
       "lang_code_id": "ko",
@@ -119849,6 +120741,32 @@
       "cate_depth": " 축제/공연/행사",
       "multi_lang_list": "ko:KOPbdvixl,en:ENPbdvixl,ja:JPPbdvixl,zh-CN:CNPbdvixl,zh-TW:TCPbdvixl,ru:RUPbdvixl",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82299&fileTy=MEDIA&fileNo=2&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82299&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82301&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82302&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82303&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82304&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82305&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82301&fileTy=MEDIA&fileNo=2&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82302&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -119862,7 +120780,7 @@
       "schdul_info_endde": "2026.10.29",
       "place": "DDP 및 서울 전역",
       "creat_dt_text": "2026.09.17",
-      "updt_dt_text": "2026.10.20",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "서울미식주간",
         "서울",
@@ -119890,7 +120808,7 @@
     }
   },
   "KOPjeyrgm": {
-    "updtDtText": "2026.09.23",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPjeyrgm",
       "lang_code_id": "ko",
@@ -119898,6 +120816,16 @@
       "cate_depth": " 축제/공연/행사",
       "multi_lang_list": "ko:KOPjeyrgm,en:ENPjeyrgm,ja:JPPjeyrgm,zh-CN:CNPjeyrgm,zh-TW:TCPjeyrgm,ru:RUPjeyrgm",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82267&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82267&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82269&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82269&fileTy=MEDIA&fileNo=1&thumbTy=M"
       ],
@@ -119907,7 +120835,7 @@
       "schdul_info_endde": "2026.09.15",
       "place": "이화여자대학교 삼성홀",
       "creat_dt_text": "2026.09.14",
-      "updt_dt_text": "2026.09.23",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "인도문화축제",
         "인도전통무용"
@@ -120043,7 +120971,7 @@
     }
   },
   "KOPt2kzbo": {
-    "updtDtText": "2026.09.28",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPt2kzbo",
       "lang_code_id": "ko",
@@ -120051,6 +120979,24 @@
       "cate_depth": " 체험관광 > 웰니스관광",
       "multi_lang_list": "ko:KOPt2kzbo,en:ENPt2kzbo,ja:JPPt2kzbo,zh-CN:CNPt2kzbo,zh-TW:TCPt2kzbo,ru:RUPt2kzbo,ms:MLPt2kzbo",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82295&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82295&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82296&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82297&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82298&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82296&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82297&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -120059,7 +121005,7 @@
       "post_sj": "이글필라테스 EAGLE PILATES",
       "sumry": "외국인 방문객을 위한 1:1 필라테스 체험 레슨이 가능한 개인레슨 전문센터",
       "creat_dt_text": "2026.09.17",
-      "updt_dt_text": "2026.09.28",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "필라테스",
         "명동필라테스",
@@ -120095,7 +121041,7 @@
     }
   },
   "KOPpvlkiw": {
-    "updtDtText": "2026.10.13",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPpvlkiw",
       "lang_code_id": "ko",
@@ -120112,7 +121058,7 @@
       "schdul_info_endde": "2026.10.05",
       "place": "도산대로 일대(서울시 강남구 도산대로), 봉은사, 마루공원 등 강남구 전역",
       "creat_dt_text": "2026.09.28",
-      "updt_dt_text": "2026.10.13",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "HEYGANGNAM",
         "도산대로",
@@ -120146,7 +121092,7 @@
     }
   },
   "KOPjfg1i9": {
-    "updtDtText": "2026.10.13",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPjfg1i9",
       "lang_code_id": "ko",
@@ -120166,7 +121112,7 @@
       "schdul_info_endde": "2026.10.11",
       "place": "노들섬",
       "creat_dt_text": "2026.09.28",
-      "updt_dt_text": "2026.10.13",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "서울축제",
         "한강빛섬축제",
@@ -120539,7 +121485,7 @@
     }
   },
   "KOPqiem16": {
-    "updtDtText": "2026.10.13",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPqiem16",
       "lang_code_id": "ko",
@@ -120560,12 +121506,12 @@
       "schdul_info_endde": "2026.10.08",
       "place": "코엑스(서울시 강남구 영동대로 513)",
       "creat_dt_text": "2026.10.01",
-      "updt_dt_text": "2026.10.13",
+      "updt_dt_text": "2026.11.30",
       "tag": [
-        "AI",
-        "휴머노이드",
         "전시",
         "박람회",
+        "AI",
+        "휴머노이드",
         "피지컬AI"
       ],
       "extra": {
@@ -120594,7 +121540,7 @@
     }
   },
   "KOPe92tv3": {
-    "updtDtText": "2026.10.02",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPe92tv3",
       "lang_code_id": "ko",
@@ -120614,7 +121560,7 @@
       "schdul_info_endde": "2026.10.25",
       "place": "난지캠핑장",
       "creat_dt_text": "2026.09.28",
-      "updt_dt_text": "2026.10.02",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "페스티벌",
         "난지캠핑장",
@@ -121000,7 +121946,7 @@
     }
   },
   "KOPb6opgy": {
-    "updtDtText": "2026.10.13",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPb6opgy",
       "lang_code_id": "ko",
@@ -121020,12 +121966,12 @@
       "schdul_info_endde": "2026.10.11",
       "place": "서울시청 지하1층 서울갤러리",
       "creat_dt_text": "2026.10.01",
-      "updt_dt_text": "2026.10.13",
+      "updt_dt_text": "2026.11.30",
       "tag": [
-        "서울갤러리",
         "서울시청",
         "추석",
-        "이벤트"
+        "이벤트",
+        "서울갤러리"
       ],
       "extra": {
         "cmmn_telno": "02-6324-1400",
@@ -121413,7 +122359,7 @@
     }
   },
   "KOP28aw8e": {
-    "updtDtText": "2026.10.20",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOP28aw8e",
       "lang_code_id": "ko",
@@ -121428,7 +122374,7 @@
       "post_sj": "서울시립 미술아카이브",
       "sumry": "기록과 예술이 함께하는 국내 최초의 국공립 아카이브 전문 미술관",
       "creat_dt_text": "2026.09.28",
-      "updt_dt_text": "2026.10.20",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "미술아카이브",
         "문화예술",
@@ -121467,7 +122413,7 @@
     }
   },
   "KOP4kdda0": {
-    "updtDtText": "2026.10.13",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOP4kdda0",
       "lang_code_id": "ko",
@@ -121485,7 +122431,7 @@
       "post_sj": "AIRE SPA & AESTHETIC (아이레스파&에스테틱)",
       "sumry": "1인, 2인이 이용 가능하며 프라이빗하고 편리하게 관리 받을 수 있는 예약제 웰니스 스파&에스테틱",
       "creat_dt_text": "2026.10.01",
-      "updt_dt_text": "2026.10.13",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "강남 스파",
         "프라이빗 스파",
@@ -121525,7 +122471,7 @@
     }
   },
   "KOP44okgp": {
-    "updtDtText": "2026.10.13",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOP44okgp",
       "lang_code_id": "ko",
@@ -121546,7 +122492,7 @@
       "schdul_info_endde": "2026.10.11",
       "place": "성수동 5개 베뉴(펍지성수/영화104/카타오모이/요캇타네/미니프린트",
       "creat_dt_text": "2026.10.13",
-      "updt_dt_text": "2026.10.13",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "더브릿지2026",
         " 더브릿지페스티벌",
@@ -121577,7 +122523,7 @@
     }
   },
   "KOPfrksdp": {
-    "updtDtText": "2026.10.15",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPfrksdp",
       "lang_code_id": "ko",
@@ -121585,6 +122531,32 @@
       "cate_depth": " 축제/공연/행사",
       "multi_lang_list": "ko:KOPfrksdp,en:ENPfrksdp,ja:JPPfrksdp,zh-CN:CNPfrksdp,zh-TW:TCPfrksdp,ru:RUPfrksdp",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82949&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82949&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82950&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82951&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82952&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82953&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82954&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82950&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82951&fileTy=MEDIA&fileNo=2&thumbTy=M",
@@ -121598,7 +122570,7 @@
       "schdul_info_endde": "2026.10.25",
       "place": "지역관광 안테나숍 옥상(서울 중구 세종대로 119)",
       "creat_dt_text": "2026.10.12",
-      "updt_dt_text": "2026.10.15",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "지역관광",
         "안테나숍",
@@ -121625,7 +122597,7 @@
     }
   },
   "KOP3kw4cn": {
-    "updtDtText": "2026.10.15",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOP3kw4cn",
       "lang_code_id": "ko",
@@ -121646,7 +122618,7 @@
       "schdul_info_endde": "2026.10.31",
       "place": "서울시 중구 정동길 일대",
       "creat_dt_text": "2026.10.12",
-      "updt_dt_text": "2026.10.15",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "정동야행",
         "서울축제",
@@ -121678,7 +122650,7 @@
     }
   },
   "KOPvjwgdh": {
-    "updtDtText": "2026.10.15",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPvjwgdh",
       "lang_code_id": "ko",
@@ -121686,6 +122658,32 @@
       "cate_depth": " 축제/공연/행사",
       "multi_lang_list": "ko:KOPvjwgdh,en:ENPvjwgdh,ja:JPPvjwgdh,zh-CN:CNPvjwgdh,zh-TW:TCPvjwgdh,ru:RUPvjwgdh",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82796&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82796&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82798&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82799&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82800&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82801&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82802&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82798&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82799&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -121699,7 +122697,7 @@
       "schdul_info_endde": "2026.10.18",
       "place": "가락몰 3층 하늘공원",
       "creat_dt_text": "2026.10.08",
-      "updt_dt_text": "2026.10.15",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "제3회가락옥토버페스트",
         "가락몰",
@@ -121864,7 +122862,7 @@
     }
   },
   "KOP3uv61j": {
-    "updtDtText": "2026.10.23",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOP3uv61j",
       "lang_code_id": "ko",
@@ -121872,6 +122870,28 @@
       "cate_depth": " 문화관광  > 공연시설",
       "multi_lang_list": "ko:KOP3uv61j,en:ENP3uv61j,ja:JPP3uv61j,zh-CN:CNP3uv61j,zh-TW:TCP3uv61j,ru:RUP3uv61j,ms:MLP3uv61j",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81854&fileTy=MEDIA&fileNo=2&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81854&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81855&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81856&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81857&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81858&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81855&fileTy=MEDIA&fileNo=2&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=81856&fileTy=MEDIA&fileNo=2&thumbTy=M",
@@ -121881,7 +122901,7 @@
       "post_sj": "대학로극장 쿼드",
       "sumry": "무대와 객석이라는 형식이나 장르에 갇히지 않고 다양하고 새로운 예술적 실험을 시도하는 블랙박스 극장",
       "creat_dt_text": "2026.09.04",
-      "updt_dt_text": "2026.10.23",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "대학로",
         "공연장",
@@ -121924,7 +122944,7 @@
     }
   },
   "KOPzy2tqe": {
-    "updtDtText": "2026.11.11",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPzy2tqe",
       "lang_code_id": "ko",
@@ -121963,7 +122983,7 @@
       "post_sj": "클로버베이킹 홍대 (Clover Baking Hongdae)",
       "sumry": "한국에서 유행하는 디저트를 초보자도 쉽고 재미있게 만들어 보는 홍대 실내 체험. 친구·연인과 함께 즐기는 예약제 소규모 디저트 클래스",
       "creat_dt_text": "2026.10.12",
-      "updt_dt_text": "2026.11.11",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "홍대 실내 체험",
         "상수",
@@ -122001,7 +123021,7 @@
     }
   },
   "KOPlwiwxv": {
-    "updtDtText": "2026.10.23",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPlwiwxv",
       "lang_code_id": "ko",
@@ -122009,6 +123029,32 @@
       "cate_depth": " 체험관광 > 전통체험",
       "multi_lang_list": "ko:KOPlwiwxv,en:ENPlwiwxv,ja:JPPlwiwxv,zh-CN:CNPlwiwxv,zh-TW:TCPlwiwxv,ru:RUPlwiwxv,ms:MLPlwiwxv",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82881&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82881&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82882&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82883&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82884&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82885&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82886&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82882&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82883&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -122019,13 +123065,13 @@
       "post_sj": "전통주갤러리",
       "sumry": "한국 전통주의 맛과 멋을 체험할 수 있는 전통주 소통 공간",
       "creat_dt_text": "2026.10.12",
-      "updt_dt_text": "2026.10.23",
+      "updt_dt_text": "2026.12.01",
       "tag": [
+        "전통주",
         "북촌",
         "전통주시음",
         "전통주전시",
-        "이색전시회",
-        "전통주"
+        "이색전시회"
       ],
       "extra": {
         "cmmn_telno": "0507-1406-6220",
@@ -122054,7 +123100,7 @@
     }
   },
   "KOP3iwfai": {
-    "updtDtText": "2026.10.21",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOP3iwfai",
       "lang_code_id": "ko",
@@ -122070,7 +123116,7 @@
       "post_sj": "비나이다 익선점",
       "sumry": "익선동에서 즐기는 전통과 최신 AI 기술의 문화 체험",
       "creat_dt_text": "2026.10.08",
-      "updt_dt_text": "2026.10.21",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "AI운세",
         "이색체험",
@@ -122104,7 +123150,7 @@
     }
   },
   "KOP9rb5w8": {
-    "updtDtText": "2026.10.21",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOP9rb5w8",
       "lang_code_id": "ko",
@@ -122112,6 +123158,28 @@
       "cate_depth": " 역사관광",
       "multi_lang_list": "ko:KOP9rb5w8,en:ENP9rb5w8,ja:JPP9rb5w8,zh-CN:CNP9rb5w8,zh-TW:TCP9rb5w8,ru:RUP9rb5w8,ms:MLP9rb5w8",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82727&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82727&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82728&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82729&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82730&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82731&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82728&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82729&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -122121,7 +123189,7 @@
       "post_sj": "후암동 108계단",
       "sumry": "아픈 역사와 긴 세월 주민들의 흔적을 품어온 계단",
       "creat_dt_text": "2026.10.08",
-      "updt_dt_text": "2026.10.21",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "후암동108계단",
         "해방촌",
@@ -122149,7 +123217,7 @@
     }
   },
   "KOPsambbq": {
-    "updtDtText": "2026.10.23",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPsambbq",
       "lang_code_id": "ko",
@@ -122166,11 +123234,11 @@
       "schdul_info_endde": "2026.11.01",
       "place": "낙원악기상가 전층",
       "creat_dt_text": "2026.10.13",
-      "updt_dt_text": "2026.10.23",
+      "updt_dt_text": "2026.11.30",
       "tag": [
+        "기타쇼낙원2026",
         "낙원악기상가",
         "낙원상가",
-        "기타쇼낙원2026",
         "종로구",
         "서울행사",
         "서울축제",
@@ -122214,7 +123282,7 @@
     }
   },
   "KOP3rjagy": {
-    "updtDtText": "2026.10.23",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOP3rjagy",
       "lang_code_id": "ko",
@@ -122222,6 +123290,28 @@
       "cate_depth": " 축제/공연/행사",
       "multi_lang_list": "ko:KOP3rjagy,en:ENP3rjagy,ja:JPP3rjagy,zh-CN:CNP3rjagy,zh-TW:TCP3rjagy,ru:RUP3rjagy",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82929&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82929&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82930&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82931&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82932&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82933&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82930&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82931&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -122234,7 +123324,7 @@
       "schdul_info_endde": "2026.11.14",
       "place": "남산공원 일대",
       "creat_dt_text": "2026.10.13",
-      "updt_dt_text": "2026.10.23",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "남산나이트페스티벌",
         "서울축제",
@@ -122264,7 +123354,7 @@
     }
   },
   "KOPm6ixio": {
-    "updtDtText": "2026.10.23",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPm6ixio",
       "lang_code_id": "ko",
@@ -122272,6 +123362,16 @@
       "cate_depth": " 축제/공연/행사",
       "multi_lang_list": "ko:KOPm6ixio,en:ENPm6ixio,ja:JPPm6ixio,zh-CN:CNPm6ixio,zh-TW:TCPm6ixio,ru:RUPm6ixio",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82941&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82941&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82942&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=82942&fileTy=MEDIA&fileNo=1&thumbTy=M"
       ],
@@ -122281,7 +123381,7 @@
       "schdul_info_endde": "2026.11.01",
       "place": "서울올림픽공원 테니스장",
       "creat_dt_text": "2026.10.12",
-      "updt_dt_text": "2026.10.23",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "서울",
         "올림픽공원",
@@ -122479,14 +123579,40 @@
     }
   },
   "KOPp93yfa": {
-    "updtDtText": "2026.10.15",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPp93yfa",
       "lang_code_id": "ko",
       "com_ctgry_sn": "Cl8f8q1",
       "cate_depth": " 체험관광 > 기타체험",
-      "multi_lang_list": "ko:KOPp93yfa,en:ENPp93yfa",
+      "multi_lang_list": "ko:KOPp93yfa,en:ENPp93yfa,ja:JPPp93yfa,zh-CN:CNPp93yfa,zh-TW:TCPp93yfa,ru:RUPp93yfa,ms:MLPp93yfa",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83189&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83189&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83190&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83191&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83192&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83193&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83194&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83190&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83191&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -122497,7 +123623,7 @@
       "post_sj": "홈즈앤루팡 보드게임카페 종로점",
       "sumry": "익선동 한옥거리 가까이에 있는 프라이빗 룸형 보드게임카페",
       "creat_dt_text": "2026.10.15",
-      "updt_dt_text": "2026.10.15",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "보드게임카페",
         "종로3가",
@@ -122542,7 +123668,7 @@
     }
   },
   "KOPe5whhh": {
-    "updtDtText": "2026.10.23",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPe5whhh",
       "lang_code_id": "ko",
@@ -122559,7 +123685,7 @@
       "schdul_info_endde": "2026.10.17",
       "place": "풍납전통시장 일대",
       "creat_dt_text": "2026.10.15",
-      "updt_dt_text": "2026.10.23",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "풍납시장",
         "풍납시장야시장",
@@ -122592,7 +123718,7 @@
     }
   },
   "KOPp62hf5": {
-    "updtDtText": "2026.10.23",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPp62hf5",
       "lang_code_id": "ko",
@@ -122609,7 +123735,7 @@
       "schdul_info_endde": "2026.10.18",
       "place": "석촌시장 일대",
       "creat_dt_text": "2026.10.15",
-      "updt_dt_text": "2026.10.23",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "석촌시장",
         "수제맥주",
@@ -122641,7 +123767,7 @@
     }
   },
   "KOPvnc8g3": {
-    "updtDtText": "2026.10.23",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPvnc8g3",
       "lang_code_id": "ko",
@@ -122658,7 +123784,7 @@
       "schdul_info_endde": "2026.10.18",
       "place": "서울 암사동 유적 일대",
       "creat_dt_text": "2026.10.15",
-      "updt_dt_text": "2026.10.23",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "야간빛축제",
         "강동선사문화축제",
@@ -123076,7 +124202,7 @@
     }
   },
   "KOPaf3k2n": {
-    "updtDtText": "2026.10.23",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPaf3k2n",
       "lang_code_id": "ko",
@@ -123097,7 +124223,7 @@
       "schdul_info_endde": "2026.11.08",
       "place": "서울시립 북서울미술관",
       "creat_dt_text": "2026.10.21",
-      "updt_dt_text": "2026.10.23",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "서울시립미술관",
         "북서울미술관",
@@ -123142,7 +124268,7 @@
     }
   },
   "KOP4a39dr": {
-    "updtDtText": "2026.10.23",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOP4a39dr",
       "lang_code_id": "ko",
@@ -123160,7 +124286,7 @@
       "schdul_info_endde": "2026.11.07",
       "place": "한국영상자료원",
       "creat_dt_text": "2026.10.20",
-      "updt_dt_text": "2026.10.23",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "인도영화",
         "인도영화제"
@@ -123185,7 +124311,7 @@
     }
   },
   "KOPzgviuw": {
-    "updtDtText": "2026.10.23",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPzgviuw",
       "lang_code_id": "ko",
@@ -123202,7 +124328,7 @@
       "schdul_info_endde": "2026.11.04",
       "place": "봉은사 및 필경재 등 강남구 일대",
       "creat_dt_text": "2026.10.20",
-      "updt_dt_text": "2026.10.23",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "서울웰니스트래블위크",
         "SWTW",
@@ -123472,7 +124598,7 @@
     }
   },
   "KOPmeox0m": {
-    "updtDtText": "2026.10.30",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPmeox0m",
       "lang_code_id": "ko",
@@ -123480,6 +124606,16 @@
       "cate_depth": " 축제/공연/행사",
       "multi_lang_list": "ko:KOPmeox0m,en:ENPmeox0m,ja:JPPmeox0m,zh-CN:CNPmeox0m,zh-TW:TCPmeox0m,ru:RUPmeox0m",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83463&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83463&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83465&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83465&fileTy=MEDIA&fileNo=1&thumbTy=M"
       ],
@@ -123489,15 +124625,15 @@
       "schdul_info_endde": "2026.10.31",
       "place": "SVC Seoul, 1층",
       "creat_dt_text": "2026.10.26",
-      "updt_dt_text": "2026.10.30",
+      "updt_dt_text": "2026.11.30",
       "tag": [
+        "뷰티",
         "푸드",
         "라이프",
         "패션",
         "중소기업",
         "브랜드",
-        "숨은브랜드",
-        "뷰티"
+        "숨은브랜드"
       ],
       "extra": {
         "cmmn_hmpg_url": "https://www.instagram.com/k_strategy_product/",
@@ -123708,7 +124844,7 @@
     }
   },
   "KOPifucgz": {
-    "updtDtText": "2026.10.30",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPifucgz",
       "lang_code_id": "ko",
@@ -123716,6 +124852,32 @@
       "cate_depth": " 문화관광  > 전시시설 > 박물관",
       "multi_lang_list": "ko:KOPifucgz,en:ENPifucgz,ja:JPPifucgz,zh-CN:CNPifucgz,zh-TW:TCPifucgz,ru:RUPifucgz,ms:MLPifucgz",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83341&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83341&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83342&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83343&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83344&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83345&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83346&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83342&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83343&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -123726,7 +124888,7 @@
       "post_sj": "서울우리소리박물관",
       "sumry": "국내 첫 민요 전문 박물관, 서울우리소리박물관은 ‘민요의 땅’ 대한민국의 우리소리를 누구나 편안하게 즐길 수 있는 휴식공간",
       "creat_dt_text": "2026.10.26",
-      "updt_dt_text": "2026.10.30",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "민요",
         "박물관",
@@ -123937,7 +125099,7 @@
     }
   },
   "KOP9i4l1b": {
-    "updtDtText": "2026.10.30",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOP9i4l1b",
       "lang_code_id": "ko",
@@ -123953,7 +125115,7 @@
       "post_sj": "ANA DANCE(아나 댄스) — 홍대 K-pop 댄스 원데이 클래스",
       "sumry": "홍대에서 외국인 여행객을 위해 영어로 진행하는 90분 K-pop 댄스 원데이 클래스",
       "creat_dt_text": "2026.10.26",
-      "updt_dt_text": "2026.10.30",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "K-pop 댄스",
         "케이팝 댄스 클래스",
@@ -123992,7 +125154,7 @@
     }
   },
   "KOPgcq5pt": {
-    "updtDtText": "2026.11.02",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPgcq5pt",
       "lang_code_id": "ko",
@@ -124010,7 +125172,7 @@
       "post_sj": "써저리",
       "sumry": "시기마다 국내외 작가의 기획전이 열리는 청담동의 무료 현대미술 전시 공간",
       "creat_dt_text": "2026.10.27",
-      "updt_dt_text": "2026.11.02",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "써저리",
         "SURGERY",
@@ -124046,7 +125208,7 @@
     }
   },
   "KOPhpotfh": {
-    "updtDtText": "2026.11.02",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPhpotfh",
       "lang_code_id": "ko",
@@ -124064,7 +125226,7 @@
       "post_sj": "박서보미술관",
       "sumry": "단색화 거장 박서보의 자택 겸 작업실 곁에 문을 연 연희동 골목 속 미술관",
       "creat_dt_text": "2026.10.27",
-      "updt_dt_text": "2026.11.02",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "박서보미술관",
         "박서보",
@@ -124106,7 +125268,7 @@
     }
   },
   "KOPl3n834": {
-    "updtDtText": "2026.11.02",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPl3n834",
       "lang_code_id": "ko",
@@ -124114,6 +125276,32 @@
       "cate_depth": " 체험관광 > 공예체험",
       "multi_lang_list": "ko:KOPl3n834,en:ENPl3n834,ja:JPPl3n834,zh-CN:CNPl3n834,zh-TW:TCPl3n834,ru:RUPl3n834,ms:MLPl3n834",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83426&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83426&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83427&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83428&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83429&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83430&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83431&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83427&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83428&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -124124,7 +125312,7 @@
       "post_sj": "역(Yeok)",
       "sumry": "버려질 뻔한 자투리 천으로 옷과 소품을 만드는 부암동 업사이클링 봉제 공방",
       "creat_dt_text": "2026.10.27",
-      "updt_dt_text": "2026.11.02",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "역",
         "Yeok",
@@ -124161,7 +125349,7 @@
     }
   },
   "KOPk7wokj": {
-    "updtDtText": "2026.11.02",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPk7wokj",
       "lang_code_id": "ko",
@@ -124169,6 +125357,32 @@
       "cate_depth": " 체험관광 > 기타체험",
       "multi_lang_list": "ko:KOPk7wokj,en:ENPk7wokj,ja:JPPk7wokj,zh-CN:CNPk7wokj,zh-TW:TCPk7wokj,ru:RUPk7wokj,ms:MLPk7wokj",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83420&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83420&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83421&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83422&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83423&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83424&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83425&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83421&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83422&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -124179,7 +125393,7 @@
       "post_sj": "식물작업실 송하",
       "sumry": "60년 된 건물 속에서 분재와 식물을 만나고 직접 배워 보는 부암동 식물작업실",
       "creat_dt_text": "2026.10.27",
-      "updt_dt_text": "2026.11.02",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "식물작업실송하",
         "송하",
@@ -124217,7 +125431,7 @@
     }
   },
   "KOPu0f2tx": {
-    "updtDtText": "2026.11.02",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPu0f2tx",
       "lang_code_id": "ko",
@@ -124225,6 +125439,32 @@
       "cate_depth": " 체험관광 > 웰니스관광",
       "multi_lang_list": "ko:KOPu0f2tx,en:ENPu0f2tx,ja:JPPu0f2tx,zh-CN:CNPu0f2tx,ru:RUPu0f2tx,ms:MLPu0f2tx",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83414&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83414&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83415&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83416&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83417&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83418&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83419&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83415&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83416&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -124235,7 +125475,7 @@
       "post_sj": "넋 에스테틱",
       "sumry": "한옥의 정취를 담은 개별 룸에서 한국식 힐링 케어를 받는 신논현역 앞 에스테틱",
       "creat_dt_text": "2026.10.27",
-      "updt_dt_text": "2026.11.02",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "강남헤드스파",
         "강남마사지",
@@ -124275,7 +125515,7 @@
     }
   },
   "KOPiwgzz3": {
-    "updtDtText": "2026.11.02",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPiwgzz3",
       "lang_code_id": "ko",
@@ -124293,7 +125533,7 @@
       "post_sj": "라일라 스튜디오",
       "sumry": "연두색 타일 건물 2층, 이웃집 정원이 내려다보이는 연희동의 취미 미술 화실",
       "creat_dt_text": "2026.10.27",
-      "updt_dt_text": "2026.11.02",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "연희동화실",
         "취미미술",
@@ -124331,7 +125571,7 @@
     }
   },
   "KOP485v7h": {
-    "updtDtText": "2026.11.06",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOP485v7h",
       "lang_code_id": "ko",
@@ -124348,7 +125588,7 @@
       "post_sj": "서울시립 서서울미술관",
       "sumry": "뉴미디어 전시와 미래 예술 교육을 중심으로 하는 서울 서남권의 시립미술관",
       "creat_dt_text": "2026.10.29",
-      "updt_dt_text": "2026.11.06",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "서서울미술관",
         "서울시립미술관",
@@ -124394,7 +125634,7 @@
     }
   },
   "KOP2vf8eo": {
-    "updtDtText": "2026.11.06",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOP2vf8eo",
       "lang_code_id": "ko",
@@ -124402,6 +125642,20 @@
       "cate_depth": " 축제/공연/행사",
       "multi_lang_list": "ko:KOP2vf8eo,en:ENP2vf8eo,ja:JPP2vf8eo,zh-CN:CNP2vf8eo,zh-TW:TCP2vf8eo,ru:RUP2vf8eo",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83813&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83813&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83814&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83815&fileTy=MEDIA&fileNo=2&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83814&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83815&fileTy=MEDIA&fileNo=2&thumbTy=M"
@@ -124412,7 +125666,7 @@
       "schdul_info_endde": "2026.11.20",
       "place": "DDP 어울림광장 등 5개 장소 ",
       "creat_dt_text": "2026.11.03",
-      "updt_dt_text": "2026.11.06",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "한류관광",
         "K콘텐츠",
@@ -124442,7 +125696,7 @@
     }
   },
   "KOPi0rhml": {
-    "updtDtText": "2026.11.06",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPi0rhml",
       "lang_code_id": "ko",
@@ -124450,6 +125704,32 @@
       "cate_depth": " 축제/공연/행사",
       "multi_lang_list": "ko:KOPi0rhml,en:ENPi0rhml,ja:JPPi0rhml,zh-CN:CNPi0rhml,zh-TW:TCPi0rhml,ru:RUPi0rhml",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83799&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83799&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83800&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83801&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83802&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83803&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83804&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83800&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83801&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -124463,7 +125743,7 @@
       "schdul_info_endde": "2027.01.31",
       "place": "청계천(청계광장 ~ 삼일교)",
       "creat_dt_text": "2026.11.03",
-      "updt_dt_text": "2026.11.06",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "겨울축제",
         "서울빛축제",
@@ -124497,7 +125777,7 @@
     }
   },
   "KOP0rc1ic": {
-    "updtDtText": "2026.11.06",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOP0rc1ic",
       "lang_code_id": "ko",
@@ -124505,6 +125785,32 @@
       "cate_depth": " 축제/공연/행사",
       "multi_lang_list": "ko:KOP0rc1ic,en:ENP0rc1ic,ja:JPP0rc1ic,zh-CN:CNP0rc1ic,zh-TW:TCP0rc1ic,ru:RUP0rc1ic",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83806&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83806&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83807&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83808&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83809&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83810&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83811&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83807&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83808&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -124518,7 +125824,7 @@
       "schdul_info_endde": "2027.01.10",
       "place": "광화문광장 및 세종로공원 일대",
       "creat_dt_text": "2026.11.03",
-      "updt_dt_text": "2026.11.06",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "광화문크리스마스마켓",
         "마켓",
@@ -124535,8 +125841,8 @@
         "cmmn_use_time": "(일~목) 17:30 ~ 22:00, (금,토) 17:30 ~ 22:30",
         "trrsrt_use_chrge": "F",
         "disabled_facility": [
-          "장애인 안내(휠체어 대여 및 기타)",
-          "접근가능"
+          "접근가능",
+          "장애인 안내(휠체어 대여 및 기타)"
         ]
       },
       "traffic": {
@@ -124664,7 +125970,7 @@
     }
   },
   "KOP45qiyz": {
-    "updtDtText": "2026.11.12",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOP45qiyz",
       "lang_code_id": "ko",
@@ -124708,7 +126014,7 @@
       "post_sj": "런포트 마포 (RUNPORT Mapo)",
       "sumry": "러닝과 리커버리를 한 건물에서 경험하는 국내 최초 액티브 웰니스 빌딩",
       "creat_dt_text": "2026.11.03",
-      "updt_dt_text": "2026.11.12",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "한강",
         "러닝",
@@ -124920,13 +126226,13 @@
     }
   },
   "KOPfq5ffd": {
-    "updtDtText": "2026.11.12",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPfq5ffd",
       "lang_code_id": "ko",
       "com_ctgry_sn": "Cv7s8m5",
       "cate_depth": " 축제/공연/행사",
-      "multi_lang_list": "ko:KOPfq5ffd,en:ENPfq5ffd,zh-CN:CNPfq5ffd,zh-TW:TCPfq5ffd,ru:RUPfq5ffd",
+      "multi_lang_list": "ko:KOPfq5ffd,en:ENPfq5ffd,ja:JPPfq5ffd,zh-CN:CNPfq5ffd,zh-TW:TCPfq5ffd,ru:RUPfq5ffd",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83965&fileTy=MEDIA&fileNo=1&thumbTy=M",
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83966&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -124939,7 +126245,7 @@
       "schdul_info_endde": "2026.11.21",
       "place": "명동스퀘어 일원 / 메인무대: 명동 Y광장 야외 행사장(롯데 영플라자 맞은편)",
       "creat_dt_text": "2026.11.09",
-      "updt_dt_text": "2026.11.12",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "명동스퀘어",
         "미션페스타",
@@ -125093,24 +126399,14 @@
     }
   },
   "KOPqjti55": {
-    "updtDtText": "2026.11.12",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPqjti55",
       "lang_code_id": "ko",
       "com_ctgry_sn": "Cv7s8m5",
       "cate_depth": " 축제/공연/행사",
-      "multi_lang_list": "ko:KOPqjti55",
+      "multi_lang_list": "ko:KOPqjti55,en:ENPqjti55,ja:JPPqjti55,zh-CN:CNPqjti55,zh-TW:TCPqjti55,ru:RUPqjti55",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84231&fileTy=MEDIA&fileNo=1&thumbTy=M",
-      "image_message": [
-        {
-          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84231&fileTy=MEDIA&fileNo=1&thumbTy=M",
-          "message": "내 단체만 사용가능"
-        },
-        {
-          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84233&fileTy=MEDIA&fileNo=1&thumbTy=M",
-          "message": "내 단체만 사용가능"
-        }
-      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84233&fileTy=MEDIA&fileNo=1&thumbTy=M"
       ],
@@ -125120,11 +126416,11 @@
       "schdul_info_endde": "2026.12.31",
       "place": "서울광장, 덕수궁·정동길 일대",
       "creat_dt_text": "2026.11.11",
-      "updt_dt_text": "2026.11.12",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "대한민국성탄축제",
-        "성탄트리",
         "서울광장",
+        "성탄트리",
         "크리스마스트리",
         "점등식",
         "정동길",
@@ -125545,7 +126841,7 @@
     }
   },
   "KOPqrrqzc": {
-    "updtDtText": "2026.11.13",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPqrrqzc",
       "lang_code_id": "ko",
@@ -125563,7 +126859,7 @@
       "post_sj": "배봉산 미디어파사드",
       "sumry": "채석장이었던 배봉산 숲속폭포 절벽을 스크린 삼아 빛의 이야기를 펼치는 서울 첫 상설 미디어파사드",
       "creat_dt_text": "2026.11.10",
-      "updt_dt_text": "2026.11.13",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "배봉산미디어파사드",
         "배봉산",
@@ -125598,7 +126894,7 @@
     }
   },
   "KOPu56s31": {
-    "updtDtText": "2026.11.19",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPu56s31",
       "lang_code_id": "ko",
@@ -125606,6 +126902,32 @@
       "cate_depth": " 문화관광  > 전시시설 > 기타전시시설",
       "multi_lang_list": "ko:KOPu56s31,en:ENPu56s31,ja:JPPu56s31,zh-CN:CNPu56s31,zh-TW:TCPu56s31,ru:RUPu56s31,ms:MLPu56s31",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84064&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84064&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84065&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84066&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84067&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84068&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84069&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84065&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84066&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -125616,7 +126938,7 @@
       "post_sj": "송파의 명물, 더 스피어",
       "sumry": "석촌호수 서호에 자리한 지름 7m 구형 LED 미디어아트 조형물",
       "creat_dt_text": "2026.11.10",
-      "updt_dt_text": "2026.11.19",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "더스피어",
         "석촌호수",
@@ -125653,7 +126975,7 @@
     }
   },
   "KOPsk589r": {
-    "updtDtText": "2026.11.13",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPsk589r",
       "lang_code_id": "ko",
@@ -125661,6 +126983,28 @@
       "cate_depth": " 문화관광  > 레저스포츠시설",
       "multi_lang_list": "ko:KOPsk589r,en:ENPsk589r,ja:JPPsk589r,zh-CN:CNPsk589r,zh-TW:TCPsk589r,ru:RUPsk589r,ms:MLPsk589r",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84070&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84070&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84071&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84072&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84073&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84074&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84071&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84072&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -125670,7 +127014,7 @@
       "post_sj": "장충체육관",
       "sumry": "1963년 문을 연 국내 최초의 실내체육관이자 프로배구·공연이 열리는 복합 문화체육공간",
       "creat_dt_text": "2026.11.10",
-      "updt_dt_text": "2026.11.13",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "실내체육관",
         "프로배구",
@@ -125708,7 +127052,7 @@
     }
   },
   "KOPmylity": {
-    "updtDtText": "2026.11.13",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPmylity",
       "lang_code_id": "ko",
@@ -125725,7 +127069,7 @@
       "post_sj": "서울로 미디어캔버스",
       "sumry": "서울로7017 만리동광장 건물 외벽을 밤마다 미디어아트로 물들이는 대형 야외 스크린",
       "creat_dt_text": "2026.11.10",
-      "updt_dt_text": "2026.11.13",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "서울로미디어캔버스",
         "미디어아트",
@@ -125762,7 +127106,7 @@
     }
   },
   "KOP4mdfio": {
-    "updtDtText": "2026.11.13",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOP4mdfio",
       "lang_code_id": "ko",
@@ -125806,16 +127150,16 @@
       "post_sj": "G밸리산업박물관",
       "sumry": "구로공단에서 G밸리까지 이어진 서울 산업의 역사를 담은 국내 첫 산업박물관",
       "creat_dt_text": "2026.11.10",
-      "updt_dt_text": "2026.11.13",
+      "updt_dt_text": "2026.11.30",
       "tag": [
+        "G밸리산업박물관",
         "구로공단",
         "구로디지털단지",
         "산업박물관",
         "무료전시",
         "서울시립박물관",
         "아이와가볼만한곳",
-        "구로가볼만한곳",
-        "G밸리산업박물관"
+        "구로가볼만한곳"
       ],
       "extra": {
         "cmmn_telno": "02-6734-6900",
@@ -125847,7 +127191,7 @@
     }
   },
   "KOPd5s54q": {
-    "updtDtText": "2026.11.13",
+    "updtDtText": "2026.12.01",
     "detail": {
       "cid": "KOPd5s54q",
       "lang_code_id": "ko",
@@ -125891,7 +127235,7 @@
       "post_sj": "까사델아구아 (CASA DEL AGUA – Retreat Space & Tea House)",
       "sumry": "스페인어로 '물의 집'. 요가·명상·티 클래스로 도시의 속도를 잠시 내려놓아 볼 수 있는 한남동 FEZH 맨 위층의 작은 리트릿 공간",
       "creat_dt_text": "2026.11.11",
-      "updt_dt_text": "2026.11.13",
+      "updt_dt_text": "2026.12.01",
       "tag": [
         "서울명상",
         "한남동요가",
@@ -125928,7 +127272,7 @@
     }
   },
   "KOPxjv1zw": {
-    "updtDtText": "2026.11.13",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPxjv1zw",
       "lang_code_id": "ko",
@@ -125967,7 +127311,7 @@
       "post_sj": "서울 석촌동 고분군",
       "sumry": "근초고왕릉으로 추정되는 거대한 돌무지무덤이 남아 있는 한성백제 왕실 무덤군",
       "creat_dt_text": "2026.11.10",
-      "updt_dt_text": "2026.11.13",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "석촌동고분군",
         "한성백제",
@@ -126005,7 +127349,7 @@
     }
   },
   "KOPzqpv74": {
-    "updtDtText": "2026.11.13",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPzqpv74",
       "lang_code_id": "ko",
@@ -126044,7 +127388,7 @@
       "post_sj": "난지거울분수",
       "sumry": "분수를 멈추면 하늘을 비추는 거울 연못이 되는 난지한강공원의 대형 바닥분수",
       "creat_dt_text": "2026.11.10",
-      "updt_dt_text": "2026.11.13",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "난지한강공원",
         "한강분수",
@@ -126122,7 +127466,7 @@
     }
   },
   "KOPm1s2m9": {
-    "updtDtText": "2026.11.24",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPm1s2m9",
       "lang_code_id": "ko",
@@ -126169,7 +127513,7 @@
       "schdul_info_endde": "2026.12.27",
       "place": "삼성역 5번 출구 무역센터 디지털 미디어 일대 광장",
       "creat_dt_text": "2026.11.18",
-      "updt_dt_text": "2026.11.24",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "gangnameyes",
         "강남축제",
@@ -126505,7 +127849,7 @@
     }
   },
   "KOPgc0sr3": {
-    "updtDtText": "2026.11.26",
+    "updtDtText": "2026.11.30",
     "detail": {
       "cid": "KOPgc0sr3",
       "lang_code_id": "ko",
@@ -126549,7 +127893,7 @@
       "post_sj": "앰배서더박물관 의종관",
       "sumry": "앰배서더 호텔 창업주 가족이 살던 집을 고쳐 우리나라 최초의 민영 호텔 '금수장'부터 이어진 호텔의 역사를 보여 주는 무료 박물관",
       "creat_dt_text": "2026.11.24",
-      "updt_dt_text": "2026.11.26",
+      "updt_dt_text": "2026.11.30",
       "tag": [
         "장충동가볼만한곳",
         "앰배서더박물관",
@@ -126839,6 +128183,359 @@
         "safe_mng": "ul"
       },
       "post_desc": "1989년 창립 이래 37주년을 맞은 서울특별시 사진 동호회가 정기 사진전 《머무른 시간, 흘러가는 시선》을 엽니다. 이번 전시는 전·현직 공무원들이 지난 1년간 체계적인 이론 교육과 야외 출사를 병행하며 담아낸 결실을 시민 및 국내외 관광객과 나누기 위해 마련됐습니다. 특히 개막에 앞서 13일 열린 사전 오프닝에서 만장일치로 추대된 김용암 신임 회장이 전시 총괄기획을 맡아 의미를 더했습니다. 현직 공직자의 생동감 있는 시선과 선배들의 깊이 있는 시선이 한 공간에 어우러지며, 전문가의 지도와 섬세한 보정·인화 작업을 거쳐 작품의 완성도를 높였습니다. 전시는 일일 최대 1,600여 명이 찾는 시청 본관 9층 전망대와 연결된 8층 하늘광장 갤러리에서 진행됩니다. 도심 산책길에 잠시 발걸음을 멈추고, 사진 속에 담긴 특별한 순간을 만나 일상에 작은 감동과 여유를 더해 보길 바랍니다."
+    }
+  },
+  "KOPv8fibt": {
+    "updtDtText": "2026.11.30",
+    "detail": {
+      "cid": "KOPv8fibt",
+      "lang_code_id": "ko",
+      "com_ctgry_sn": "Cg1x6l1",
+      "cate_depth": " 문화관광  > 전시시설",
+      "multi_lang_list": "ko:KOPv8fibt,en:ENPv8fibt",
+      "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84569&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "relate_img": [
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84570&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84571&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84572&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84573&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84574&fileTy=MEDIA&fileNo=1&thumbTy=M"
+      ],
+      "post_sj": "국립국악원 토요명품",
+      "sumry": "품격있는 한국 전통예술의 모든 것! 국립국악원 '토요명품'",
+      "schdul_info_bgnde": "2026.01.03",
+      "schdul_info_endde": "2026.12.26",
+      "place": "국립국악원 우면당",
+      "creat_dt_text": "2026.11.27",
+      "updt_dt_text": "2026.11.30",
+      "tag": [
+        "국립국악원",
+        "서울공연",
+        "전통예술공연",
+        "국악"
+      ],
+      "extra": {
+        "cmmn_telno": "02-580-3300 ",
+        "cmmn_hmpg_url": "https://www.gugak.go.kr/site/program/performance/detail?menuid=001001001&performance_id_main=37051",
+        "cmmn_hmpg_lang": "한국어,영어",
+        "cmmn_use_time": "2026.1.3.(토)~12.26.(토) / 매주 토요일 오후 3시",
+        "cmmn_important": "관람등급 취학 아동 이상",
+        "trrsrt_use_chrge": "C",
+        "disabled_facility": [
+          "장애인 전용 주차장",
+          "접근가능",
+          "엘리베이터"
+        ],
+        "usage_fee": "A석 3만원, B석 2만원"
+      },
+      "traffic": {
+        "adres": "서울 서초구 서초동 740-4",
+        "new_zip_code": "06757",
+        "new_adres": "서울 서초구 남부순환로 2364 (서초동, 국립국악원)",
+        "map_position_x": "127.009818464555",
+        "map_position_y": "37.4777188083482",
+        "subway_info": "지하철 3호선 남부터미널역 5번출구, 950m"
+      },
+      "tourist": {
+        "guidance_service": "ul",
+        "safe_mng": "ul"
+      },
+      "post_desc": "국립국악원 토요명품 공연은 40 여년 간 이어온 국립국악원, 그리고 한국을 대표하는 전통예술 공연입니다. 음악, 무용, 노래까지 국악의 모든 장르를 한 무대에서 접할 수 있는 종합 구성 형태의 매주 다양한 프로그램을 선보이며, 최고의 연주력을 자랑하는 국립국악원 소속 4개 연주단(정악단, 민속악단, 무용단, 창작악단)이 함께 무대에 올라 한국 전통음악의 정수를 전합니다."
+    }
+  },
+  "KOPmmmuu3": {
+    "updtDtText": "2026.11.30",
+    "detail": {
+      "cid": "KOPmmmuu3",
+      "lang_code_id": "ko",
+      "com_ctgry_sn": "Cg1x6l1",
+      "cate_depth": " 문화관광  > 전시시설",
+      "multi_lang_list": "ko:KOPmmmuu3,en:ENPmmmuu3",
+      "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84552&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "relate_img": [
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84553&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84554&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84555&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84556&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84557&fileTy=MEDIA&fileNo=1&thumbTy=M"
+      ],
+      "post_sj": "2026 유니버설발레단 〈호두까기인형〉",
+      "sumry": "세기를 넘어 전세계를 매혹시킨 클래식 발레의 절대 명작! 세계적 명성에 빛나는 유니버설발레단의 명품 군무와 함께 눈을 뗄 수 없는 환상적인 무대",
+      "schdul_info_bgnde": "2026.12.17",
+      "schdul_info_endde": "2026.12.30",
+      "place": "세종문화회관 대극장",
+      "creat_dt_text": "2026.11.27",
+      "updt_dt_text": "2026.11.30",
+      "tag": [
+        "유니버설발레단",
+        "발레",
+        "무용"
+      ],
+      "extra": {
+        "cmmn_telno": "유니버설발레단 02-6949-1777",
+        "cmmn_hmpg_url": "https://www.universalballet.com/kr/",
+        "cmmn_hmpg_lang": "한국어,영어",
+        "cmmn_important": "4세이상 관람가능",
+        "trrsrt_use_chrge": "C",
+        "disabled_facility": [
+          "장애인화장실",
+          "접근가능",
+          "엘리베이터"
+        ],
+        "usage_fee": "VIP석 140,000원 / R석 120,000원 / S석 90,000원 / A석 60,000원 / B석 30,000원"
+      },
+      "traffic": {
+        "adres": "서울 종로구 세종로 81-3",
+        "new_zip_code": "03172",
+        "new_adres": "서울 종로구 세종대로 175 (세종로)",
+        "map_position_x": "126.976168275947",
+        "map_position_y": "37.5718478584908",
+        "subway_info": "지하철 5호선 광화문역 2번출구, 130m"
+      },
+      "tourist": {
+        "guidance_service": "ul",
+        "safe_mng": "ul"
+      },
+      "post_desc": "세기를 넘어 전세계를 매혹시킨 클래식 발레의 절대 명작! 세계적 명성에 빛나는 유니버설발레단의 명품 군무와 함께 눈을 뗄 수 없는 환상적인 무대가 펼쳐집니다! [시놉시스] 1막 하얀 눈이 내리는 크리스마스이브 저녁, 클라라의 집에서 즐거운 크리스마스 파티가 열립니다. 대부 드로셀마이어는 클라라에게 호두까기인형을 선물합니다. 모두가 잠든 밤, 갑자기 나타난 생쥐 군단이 크리스마스트리를 망가뜨리고, 집안을 난장판으로 만들자 호두까기인형과 병정들이 나타나 생쥐 왕과 결투를 벌입니다. 클라라는 위기에 처한 호두까기인형을 구하고 함께 힘을 합쳐 생쥐 군단을 물리칩니다. 왕자와 된 호두까기인형과 클라라는 아름다운 눈송이들의 축복을 받으며 사슴 썰매를 타고 환상의 나라로 여행을 떠납니다. 2막 환상의 나라에서 클라라와 호두까기 왕자를 위한 축제가 열립니다. 초콜릿, 커피, 차, 막대사탕 춤에 이어 양치기와 어린 양들의 춤, 아름다운 로즈 왈츠가 펼쳐집니다. 그리고 사탕요정이 된 클라라는 호두까기왕자와 사랑의 그랑 파드되를 선보입니다. 다음 날 아침, 환상적인 꿈에서 돌아온 클라라는 곁에 있는 호두까기인형을 꼭 껴안으며 행복한 크리스마스를 맞습니다."
+    }
+  },
+  "KOP2zqgxn": {
+    "updtDtText": "2026.11.30",
+    "detail": {
+      "cid": "KOP2zqgxn",
+      "lang_code_id": "ko",
+      "com_ctgry_sn": "Cg1x6l1",
+      "cate_depth": " 문화관광  > 전시시설",
+      "multi_lang_list": "ko:KOP2zqgxn,en:ENP2zqgxn,ja:JPP2zqgxn,zh-CN:CNP2zqgxn,zh-TW:TCP2zqgxn,ru:RUP2zqgxn",
+      "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84545&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84545&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84546&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84547&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84548&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84549&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
+      "relate_img": [
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84546&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84547&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84548&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84549&fileTy=MEDIA&fileNo=1&thumbTy=M"
+      ],
+      "post_sj": "세 대의 가야금, 하나의 장면(Three Gayageums, One Scene.)",
+      "sumry": "2016년, 세 대의 가야금으로 자신들만의 음악을 만들기 시작한 오드리. 열 번째, 다시. 그리고 그 다음으로 오드리의 가능성을 만나는 무대",
+      "schdul_info_bgnde": "2026.12.09",
+      "schdul_info_endde": "2026.12.09",
+      "place": "서울돈화문국악당 공연장",
+      "creat_dt_text": "2026.11.27",
+      "updt_dt_text": "2026.11.30",
+      "tag": [
+        "서울국악공연",
+        "서울돈화문국악당",
+        "국악콘서트",
+        "앙상블",
+        "가야금",
+        "기악"
+      ],
+      "extra": {
+        "cmmn_telno": "02-3210-7001",
+        "cmmn_hmpg_url": "https://sgtt.kr/",
+        "cmmn_hmpg_lang": "한국어,영어",
+        "cmmn_use_time": "19:30 러닝타임 약 80분",
+        "cmmn_important": "외국어 자막 없음",
+        "trrsrt_use_chrge": "C",
+        "disabled_facility": [
+          "장애인화장실",
+          "엘리베이터",
+          "장애인 안내(휠체어 대여 및 기타)"
+        ],
+        "usage_fee": "전석 3만원 (외국인 할인 30% 외 상세페이지에서 자세한 할인권종 확인 가능)"
+      },
+      "traffic": {
+        "adres": "서울 종로구 와룡동 12-2",
+        "new_zip_code": "03134",
+        "new_adres": "서울 종로구 율곡로 102 (와룡동, 서울 돈화문 국악당)",
+        "map_position_x": "126.990670774537",
+        "map_position_y": "37.577277847903",
+        "subway_info": "지하철 1호선/3호선/5호선 종로3가역 7번출구, 600m"
+      },
+      "tourist": {
+        "guidance_service": "ul",
+        "safe_mng": "ul"
+      },
+      "post_desc": "서로 다른 음색과 성격을 가진 세 대의 가야금. 각자의 선율과 리듬이 하나의 강렬한 에너지로 모입니다. 정교한 호흡과 단단한 앙상블을 바탕으로 자유롭게 펼쳐지는 세 연주자의 무대."
+    }
+  },
+  "KOPy965hs": {
+    "updtDtText": "2026.11.30",
+    "detail": {
+      "cid": "KOPy965hs",
+      "lang_code_id": "ko",
+      "com_ctgry_sn": "Cg1x6l1",
+      "cate_depth": " 문화관광  > 전시시설",
+      "multi_lang_list": "ko:KOPy965hs,en:ENPy965hs,ja:JPPy965hs,zh-CN:CNPy965hs,zh-TW:TCPy965hs,ru:RUPy965hs",
+      "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84541&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84541&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84542&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84543&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
+      "relate_img": [
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84542&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84543&fileTy=MEDIA&fileNo=1&thumbTy=M"
+      ],
+      "post_sj": "국립무용단 <향연>",
+      "sumry": "2015년 초연 이래 연일 매진! 사계절로 빚어낸 한국춤의 결정체! '한국춤 신드롬'을 불러일으킨 한국무용의 독보적인 브랜드, 국립무용단 <향연>",
+      "schdul_info_bgnde": "2026.12.19",
+      "schdul_info_endde": "2026.12.26",
+      "place": "국립극장 해오름",
+      "creat_dt_text": "2026.11.26",
+      "updt_dt_text": "2026.11.30",
+      "tag": [
+        "국립무용단",
+        "국립극장",
+        "공연추천",
+        "Must-see",
+        "K-Performance",
+        "K-Dance",
+        "NATIONALDANCECOMPANYOFKOREA",
+        "NDCK",
+        "NTOK"
+      ],
+      "extra": {
+        "cmmn_telno": "02-2280-4114",
+        "cmmn_hmpg_url": "https://www.ntok.go.kr/ntok/pm/prfmng/performanceDetail.do?mi=21008&perfId=267178",
+        "cmmn_hmpg_lang": "한국어,영어",
+        "cmmn_use_time": "화·수·목 19:30 금·토·일 15:00",
+        "cmmn_important": "관람연령: 초등학생 이상",
+        "trrsrt_use_chrge": "C",
+        "disabled_facility": [
+          "장애인화장실",
+          "장애인 전용 주차장",
+          "접근가능",
+          "엘리베이터",
+          "장애인 안내(휠체어 대여 및 기타)"
+        ],
+        "usage_fee": "VIP 70,000원, R 50,000원, S 30,000원, A 20,00원\r\n※ 상세 할인정보는 예매페이지 참고\r\n※ 경로(1961년 이전 출생자) 50% 할인, 외국인 할인(Foreigners Discount) 20%"
+      },
+      "traffic": {
+        "adres": "서울 중구 장충동2가 산 14-67",
+        "new_zip_code": "04621",
+        "new_adres": "서울 중구 장충단로 59 (장충동2가, 국립극장)",
+        "map_position_x": "126.999279232247",
+        "map_position_y": "37.5519824745923",
+        "subway_info": "지하철 3호선 동대입구역 6번출구, 870m"
+      },
+      "tourist": {
+        "guidance_service": "ul",
+        "safe_mng": "ul"
+      },
+      "post_desc": "2015년 초연 이래 연일 매진으로 ‘한국춤 신드롬’을 불러일으키며, 한국무용의 독보적인 브랜드가 된 <향연>. 한국춤의 정수를 오롯이 담은 구성과 전통을 현대적으로 해석한 미니멀한 미장센으로 언론과 동시대 관객들의 호응을 이끌어냈습니다. 한국춤의 대가들이 모여 종묘제례에서 추어진 궁중무용, 바라춤과 같은 종교의식무, 장구춤을 비롯한 민속춤 모음을 봄, 여름, 가을, 겨울의 사계절 변화로 풀어냅니다. 무대 위에 함축적으로 담아낸 한국적 미학과 50여 명의 무용수가 펼치는 압도적인 스케일이 관객의 마음을 사로잡습니다. 전통과 동시대 감각이 어우러진 다채로운 무대로 한국무용의 품격을 다시금 확인해보세요!"
+    }
+  },
+  "KOPpul9yj": {
+    "updtDtText": "2026.11.30",
+    "detail": {
+      "cid": "KOPpul9yj",
+      "lang_code_id": "ko",
+      "com_ctgry_sn": "Cg1x6l1",
+      "cate_depth": " 문화관광  > 전시시설",
+      "multi_lang_list": "ko:KOPpul9yj,en:ENPpul9yj,ja:JPPpul9yj,zh-CN:CNPpul9yj,zh-TW:TCPpul9yj,ru:RUPpul9yj",
+      "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84475&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84475&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84476&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84477&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84478&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84479&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84480&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
+      "relate_img": [
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84476&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84477&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84478&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84479&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84480&fileTy=MEDIA&fileNo=1&thumbTy=M"
+      ],
+      "post_sj": "The Dance of Karma : Weaving a New We",
+      "sumry": "본 전시는 인간과 비인간이 서로에게 남기는 흔적, 그리고 그 흔적이 시간속에 쌓여 새로운 관계와 세계를 형성하는 과정을, ‘업(業)’과 ‘공업(共業)’의 시선으로 조명",
+      "schdul_info_bgnde": "2026.11.06",
+      "schdul_info_endde": "2026.12.12",
+      "place": "아트센터 나비 ",
+      "creat_dt_text": "2026.11.26",
+      "updt_dt_text": "2026.11.30",
+      "tag": [
+        "전시",
+        "전시추천",
+        "전시회추천",
+        "아트센터나비",
+        "미디어아트",
+        "AI"
+      ],
+      "extra": {
+        "cmmn_telno": "02-6949-1021",
+        "cmmn_hmpg_url": "https://www.nabi.or.kr/page/board_view.php?brd_idx=1454&brd_id=project",
+        "cmmn_hmpg_lang": "한국어,영어",
+        "cmmn_use_time": "10:00–18:00",
+        "trrsrt_use_chrge": "F",
+        "disabled_facility": [],
+        "business_days": "화–토",
+        "closed_days": " 일·월 휴관"
+      },
+      "traffic": {
+        "adres": "서울 종로구 사간동 93",
+        "new_zip_code": "03062",
+        "new_adres": "서울 종로구 율곡로1길 37 (사간동)",
+        "map_position_x": "126.980489364782",
+        "map_position_y": "37.577583933367",
+        "subway_info": "지하철 3호선 안국역 1번출구, 510m"
+      },
+      "tourist": {
+        "guidance_service": "ul",
+        "safe_mng": "ul"
+      },
+      "post_desc": "‘2026 한중일 문화교류의 해’를 맞아 한국국제문화교류진흥원(KOFICE)과 아트센터 나비가 공동 주관한 전시 《The Dance of Karma: Weaving a New We》는 지능이 몸을 얻어 일상에 스며든 피지컬 AI 시대에, 인간과 비인간(로봇·기계)이 서로 감지하고 반응하며 짜 나가는 ‘새로운 우리’의 관계를 조명합니다. 서로의 행위와 데이터가 얽혀 공동의 세계를 만들어가는 과정을 불교의 ‘업(業)’과 ‘공업(共業)’, 그리고 주거니 받거니 이어지는 ‘춤’의 은유로 흥미롭게 풀어냈습니다. 데니스 원서 홍, 엑소네모, 가오 펑, 신교명, 쉬 야민 등 한·중·일 5인의 작가가 로봇공학부터 미디어·키네틱 아트까지 각기 다른 문화적 기억과 기술 언어로 해석한 작품을 선보이며, 관람객의 얼굴과 발걸음조차 흔적이 되어 작품의 일부로 쌓이는 전시장에서, 우리가 비인간 존재와 함께 엮어가는 미래의 풍경을 직접 마주해 보세요."
     }
   }
 }
