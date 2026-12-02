@@ -125099,7 +125099,7 @@
     }
   },
   "KOP9i4l1b": {
-    "updtDtText": "2026.12.01",
+    "updtDtText": "2026.12.02",
     "detail": {
       "cid": "KOP9i4l1b",
       "lang_code_id": "ko",
@@ -125107,6 +125107,24 @@
       "cate_depth": " 체험관광 > 기타체험",
       "multi_lang_list": "ko:KOP9i4l1b,en:ENP9i4l1b,ja:JPP9i4l1b,zh-CN:CNP9i4l1b,zh-TW:TCP9i4l1b,ru:RUP9i4l1b,ms:MLP9i4l1b",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83347&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83347&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83348&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83349&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83350&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83348&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=83349&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -125115,15 +125133,15 @@
       "post_sj": "ANA DANCE(아나 댄스) — 홍대 K-pop 댄스 원데이 클래스",
       "sumry": "홍대에서 외국인 여행객을 위해 영어로 진행하는 90분 K-pop 댄스 원데이 클래스",
       "creat_dt_text": "2026.10.26",
-      "updt_dt_text": "2026.12.01",
+      "updt_dt_text": "2026.12.02",
       "tag": [
-        "K-pop 댄스",
         "케이팝 댄스 클래스",
         "원데이 클래스",
         "홍대",
         "외국인 체험",
         "한류 체험",
         "K-pop dance class",
+        "K-pop 댄스",
         "Hongdae"
       ],
       "extra": {
@@ -125150,7 +125168,7 @@
         "guidance_service": "ul",
         "safe_mng": "ul"
       },
-      "post_desc": "ANA DANCE는 서울 홍대 인근 댄스 스튜디오(OC Studio, 지하 1층)에서 열리는 외국인 여행객 대상 K-pop 댄스 원데이 클래스입니다. 강사 아나는 aespa·ATEEZ·레드벨벳·BTS·BOYNEXTDOOR 등 K-pop 아티스트와 작업했고 Mnet '스트릿 월드 파이터 : 디렉터스 워'에 출연한 현직 댄서로, 한국과 미국 LA에서 6년 동안 가르쳤습니다. 수업은 영어로 진행되며 워밍업 15분, 안무 60분, 숏폼 영상 촬영 15분으로 구성됩니다. 춤을 처음 추는 사람도 참여할 수 있고, 수업이 끝나면 편집된 숏폼 댄스 영상을 받습니다. 최대 8명이 함께하는 조인인 클래스와, 원하는 곡을 골라 스튜디오를 단독으로 쓰는 프라이빗 클래스가 있습니다."
+      "post_desc": "ANA DANCE는 서울 홍대 인근 댄스 스튜디오(OC Studio, 지하 1층)에서 열리는 외국인 여행객 대상 K-pop 댄스 원데이 클래스입니다. 강사 아나는 aespa· IVE · RIIZE · ATEEZ·레드벨벳·BTS·BOYNEXTDOOR 등 K-pop 아티스트와 작업했고 Mnet '스트릿 월드 파이터 : 디렉터스 워'에 출연한 현직 댄서로, 한국과 미국 LA에서 6년 동안 가르쳤습니다. 수업은 영어로 진행되며 워밍업 15분, 안무 60분, 숏폼 영상 촬영 15분으로 구성됩니다. 춤을 처음 추는 사람도 참여할 수 있고, 수업이 끝나면 편집된 숏폼 댄스 영상을 받습니다. 최대 8명이 함께하는 조인인 클래스와, 원하는 곡을 골라 스튜디오를 단독으로 쓰는 프라이빗 클래스가 있습니다."
     }
   },
   "KOPgcq5pt": {
@@ -128536,6 +128554,317 @@
         "safe_mng": "ul"
       },
       "post_desc": "‘2026 한중일 문화교류의 해’를 맞아 한국국제문화교류진흥원(KOFICE)과 아트센터 나비가 공동 주관한 전시 《The Dance of Karma: Weaving a New We》는 지능이 몸을 얻어 일상에 스며든 피지컬 AI 시대에, 인간과 비인간(로봇·기계)이 서로 감지하고 반응하며 짜 나가는 ‘새로운 우리’의 관계를 조명합니다. 서로의 행위와 데이터가 얽혀 공동의 세계를 만들어가는 과정을 불교의 ‘업(業)’과 ‘공업(共業)’, 그리고 주거니 받거니 이어지는 ‘춤’의 은유로 흥미롭게 풀어냈습니다. 데니스 원서 홍, 엑소네모, 가오 펑, 신교명, 쉬 야민 등 한·중·일 5인의 작가가 로봇공학부터 미디어·키네틱 아트까지 각기 다른 문화적 기억과 기술 언어로 해석한 작품을 선보이며, 관람객의 얼굴과 발걸음조차 흔적이 되어 작품의 일부로 쌓이는 전시장에서, 우리가 비인간 존재와 함께 엮어가는 미래의 풍경을 직접 마주해 보세요."
+    }
+  },
+  "KOP2glr0u": {
+    "updtDtText": "2026.12.02",
+    "detail": {
+      "cid": "KOP2glr0u",
+      "lang_code_id": "ko",
+      "com_ctgry_sn": "Cl8f8q1",
+      "cate_depth": " 체험관광 > 기타체험",
+      "multi_lang_list": "ko:KOP2glr0u,en:ENP2glr0u,ja:JPP2glr0u,zh-CN:CNP2glr0u,zh-TW:TCP2glr0u,ru:RUP2glr0u,ms:MLP2glr0u",
+      "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84537&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "relate_img": [
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84538&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84539&fileTy=MEDIA&fileNo=1&thumbTy=M"
+      ],
+      "post_sj": "스웨이댄스트립 잠실 댄스 체험",
+      "sumry": "잠실 스튜디오에서 K-POP 안무를 배우고, 석촌호수를 스태프와 함께 걷는 체험",
+      "creat_dt_text": "2026.11.27",
+      "updt_dt_text": "2026.12.02",
+      "tag": [
+        "K-POP 댄스",
+        "잠실 원데이 클래스",
+        "석촌호수",
+        "송리단길"
+      ],
+      "extra": {
+        "cmmn_telno": "02-543-8979",
+        "cmmn_hmpg_url": "https://swaydancetrip.com/",
+        "cmmn_hmpg_lang": "한국어,영어,일어,중국어(간체),러시아어,태국어, 베트남어",
+        "cmmn_use_time": "09:00~23:00 사이 사전 예약제로 운영하며, 요일과 시간은 예약 시 조율합니다.",
+        "cmmn_important": "초보 참여 가능. 문의만으로 예약이 확정되거나 결제되지 않습니다.",
+        "trrsrt_use_chrge": "C",
+        "disabled_facility": [],
+        "usage_fee": "2인 기준 총 150,000원 (1인 참여 시에도 동일)"
+      },
+      "traffic": {
+        "adres": "서울 송파구 송파동 31-2",
+        "new_zip_code": "05623",
+        "new_adres": "서울 송파구 석촌호수로 284 (송파동, 현대레이크빌) 지하 1층",
+        "map_position_x": "127.106979413783",
+        "map_position_y": "37.5107286288439",
+        "subway_info": "지하철 9호선 송파나루역 1번출구, 547m"
+      },
+      "tourist": {
+        "guidance_service": "ul",
+        "safe_mng": "ul"
+      },
+      "post_desc": "좋아하는 K-POP 곡의 한 구간을 골라 스웨이댄스 잠실점에서 60분간 프라이빗 수업을 진행합니다. 처음 춤을 추는 분도 참여할 수 있습니다. 수업은 한국어로 진행하며, 동작 설명에 필요할 때만 간단한 영어를 사용합니다. 수업 뒤에는 스태프와 함께 석촌호수를 30분간 산책합니다. 원하면 산책 중 수업에서 배운 포즈나 간단한 동작을 참가자 본인의 휴대폰으로 사진이나 짧은 영상에 남길 수 있습니다. 편집·파일 전송, 식음료, 교통, 별도 입장권은 포함되지 않습니다. 체험 상세: https://swaydancetrip.com/ko/dance-packages/jamsil-kpop/"
+    }
+  },
+  "KOPmw5py6": {
+    "updtDtText": "2026.12.02",
+    "detail": {
+      "cid": "KOPmw5py6",
+      "lang_code_id": "ko",
+      "com_ctgry_sn": "Cf1y9k1",
+      "cate_depth": " 체험관광 > 웰니스관광",
+      "multi_lang_list": "ko:KOPmw5py6,en:ENPmw5py6,ja:JPPmw5py6,zh-CN:CNPmw5py6,zh-TW:TCPmw5py6,ru:RUPmw5py6,ms:MLPmw5py6",
+      "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84527&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "relate_img": [
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84528&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84529&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84530&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84531&fileTy=MEDIA&fileNo=1&thumbTy=M"
+      ],
+      "post_sj": "정려한 스파 (Jungryohan Spa)",
+      "sumry": "신사역에서 도보 3분 거리, 조용한 개인 관리실에서 받을 수 있는 바디 케어와 헤드스파",
+      "creat_dt_text": "2026.11.27",
+      "updt_dt_text": "2026.12.02",
+      "tag": [
+        "신사역 스파",
+        "강남 헤드스파",
+        "프라이빗 스파",
+        "바디 케어",
+        "Sinsa spa",
+        "Gangnam head spa",
+        "private spa Seoul"
+      ],
+      "extra": {
+        "cmmn_telno": "070-8890-4561",
+        "cmmn_hmpg_url": "https://www.jungryohanspa.com/",
+        "cmmn_hmpg_lang": "영어",
+        "cmmn_use_time": "11:00–21:00",
+        "cmmn_important": "사전 예약제. 예약 요청만으로는 확정되지 않으며, 가능한 일정을 조율한 뒤 매장에서 확정합니다.",
+        "trrsrt_use_chrge": "C",
+        "disabled_facility": [],
+        "business_days": "매일 (설날·추석 당일 제외, 사전 예약제)",
+        "closed_days": "설날 및 추석 당일",
+        "usage_fee": "1인 기준: 헤드스파 70분 159,000원\r\n바디 70분 + 헤드스파 30분 패키지 260,000원"
+      },
+      "traffic": {
+        "adres": "서울 강남구 논현동 21",
+        "new_zip_code": "06043",
+        "new_adres": "서울 강남구 강남대로146길 8 (논현동, 앤샵빌딩) 2층",
+        "map_position_x": "127.020774324011",
+        "map_position_y": "37.5146454196865",
+        "subway_info": "지하철 3호선/신분당역 신사역 3번출구, 176m"
+      },
+      "tourist": {
+        "guidance_service": "ul",
+        "safe_mng": "ul"
+      },
+      "post_desc": "정려한은 서울 강남에서 3년 넘게 자리를 지켜온 스파입니다. 평소 몸을 돌보고 잠시 쉬어가려는 한국 손님들이 주로 찾는 곳으로, 서울을 여행하는 분들도 현지 손님들이 일상에서 즐기는 휴식을 경험할 수 있습니다. 혼자 온 날엔 바디 케어를 받으며 조용히 쉴 수 있고, 둘이 온 날엔 커플 케어를 받을 수 있습니다. 친구나 가족과 함께라면 최대 4인까지 원하는 케어에 맞춰 일정을 조율해 드립니다. 기념일을 보내거나 부모님께 휴식을 선물하고 싶은 날에도 좋습니다. 케어가 끝나면 차와 작은 다과를 내어드립니다. 다음 일정으로 서둘러 나서기보다, 차 한 잔을 마시며 조금 더 쉬어가세요."
+    }
+  },
+  "KOPexhazs": {
+    "updtDtText": "2026.12.02",
+    "detail": {
+      "cid": "KOPexhazs",
+      "lang_code_id": "ko",
+      "com_ctgry_sn": "Cq3m6s6",
+      "cate_depth": " 체험관광 > 공예체험",
+      "multi_lang_list": "ko:KOPexhazs,en:ENPexhazs",
+      "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84466&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84466&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84467&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84468&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84469&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84470&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
+      "relate_img": [
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84467&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84468&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84469&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84470&fileTy=MEDIA&fileNo=1&thumbTy=M"
+      ],
+      "post_sj": "모스트데이즈 (Mostdays Atelier)",
+      "sumry": "안국역 인근 북촌에서 은점토 반지 또는 펜던트를 만드는 클래스",
+      "creat_dt_text": "2026.11.26",
+      "updt_dt_text": "2026.12.02",
+      "tag": [
+        "은점토",
+        "반지 만들기",
+        "펜던트 만들기",
+        "북촌",
+        "안국",
+        "서울 공방"
+      ],
+      "extra": {
+        "cmmn_telno": "0507-1394-8755",
+        "cmmn_hmpg_url": "https://mostdays-atelier.netlify.app/",
+        "cmmn_hmpg_lang": "한국어",
+        "cmmn_use_time": "클래스는 사전예약제로 운영합니다. 예약 시 선택한 시간에 방문해주세요.",
+        "cmmn_important": "언어 지원: 워크숍은 약간의 영어 구사, 영어 유인물, 번역 앱 지원을 통해 진행됩니다.\r\n상품별 제공 품목·포함사항·취소 조건은 선택한 예약 플랫폼의 안내를 확인해주세요.",
+        "trrsrt_use_chrge": "C",
+        "disabled_facility": [],
+        "business_days": "예약 가능한 날짜는 이용하시는 예약 플랫폼에서 확인해주세요.",
+        "closed_days": "예약 플랫폼의 운영일정을 확인해주세요.",
+        "usage_fee": "이용하시는 예약 플랫폼의 최신 요금·포함사항·선택 옵션을 확인해주세요. 플랫폼별 요금과 조건이 다를 수 있습니다."
+      },
+      "traffic": {
+        "adres": "서울 종로구 원서동 102-1",
+        "new_zip_code": "03057",
+        "new_adres": "서울 종로구 창덕궁3길 1 (원서동) 1층",
+        "map_position_x": "126.98917927462",
+        "map_position_y": "37.5812287594934",
+        "subway_info": "지하철 3호선 안국역 3번출구, 522m"
+      },
+      "tourist": {
+        "guidance_service": "ul",
+        "safe_mng": "ul"
+      },
+      "post_desc": "모스트데이즈는 서울 종로구 북촌, 안국역 인근의 실버 주얼리 공방입니다. 말랑한 은점토를 손으로 빚어 반지 또는 펜던트를 만드는 클래스를 운영합니다. 수업은 약 90~120분이며, 완성한 작품은 당일 가져가실 수 있습니다. 사전예약제로 운영하며 날짜·시간·제공 품목·포함사항은 선택한 예약 상품에서 확인해주세요. 외국인을 위한 워크숍은 약간의 영어 구사, 영어 유인물, 번역 앱 지원을 통해 진행됩니다. 필요한 언어 지원이 있다면 예약 전에 문의해주세요."
+    }
+  },
+  "KOPnxo2nc": {
+    "updtDtText": "2026.12.02",
+    "detail": {
+      "cid": "KOPnxo2nc",
+      "lang_code_id": "ko",
+      "com_ctgry_sn": "Cq3m6s6",
+      "cate_depth": " 체험관광 > 공예체험",
+      "multi_lang_list": "ko:KOPnxo2nc,en:ENPnxo2nc,ja:JPPnxo2nc,zh-CN:CNPnxo2nc,zh-TW:TCPnxo2nc,ru:RUPnxo2nc,ms:MLPnxo2nc",
+      "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84396&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "relate_img": [
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84397&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84398&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84399&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84400&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84401&fileTy=MEDIA&fileNo=1&thumbTy=M"
+      ],
+      "post_sj": "예사로이 캔들공방",
+      "sumry": "꽃 캔들과 석고 트레이 등 나만의 작품을 직접 만들어 당일 가져갈 수 있는 송정동의 작은 캔들 공방",
+      "creat_dt_text": "2026.11.24",
+      "updt_dt_text": "2026.12.02",
+      "tag": [
+        "성수원데이클래스",
+        "캔들공방",
+        "캔들만들기",
+        "송정동공방",
+        "서울체험",
+        "여행기념품"
+      ],
+      "extra": {
+        "cmmn_telno": "0507-1419-1449",
+        "cmmn_hmpg_url": "https://www.instagram.com/yesaroy_",
+        "cmmn_hmpg_lang": "한국어",
+        "cmmn_use_time": "11:00-19:00 (사전 예약제)",
+        "cmmn_important": "방문 약 1주일 전까지 인스타그램 DM 또는 네이버 예약으로 사전 예약 필수 / 한국어·영어 체험 가능 / 소요 시간 약 70~90분\r\n",
+        "trrsrt_use_chrge": "C",
+        "disabled_facility": [],
+        "business_days": "매일",
+        "closed_days": "부정기 휴무",
+        "usage_fee": "캔들·석고 트레이 원데이 클래스 (작품별 요금 상이)"
+      },
+      "traffic": {
+        "adres": "서울 성동구 송정동 67-16",
+        "new_zip_code": "04802",
+        "new_adres": "서울 성동구 광나루로 291 401호",
+        "map_position_x": "127.062238286604",
+        "map_position_y": "37.5483214455182",
+        "subway_info": "지하철 7호선 어린이대공원역 4번출구, 480m"
+      },
+      "tourist": {
+        "guidance_service": "ul",
+        "safe_mng": "ul"
+      },
+      "post_desc": "예사로이 캔들공방은 송정동에 자리한 작은 캔들 공방으로, 여행의 추억을 직접 만든 작품으로 남길 수 있는 원데이 클래스를 운영합니다. 꽃을 장식한 캔들을 비롯해 디저트와 곰 모양의 귀여운 캔들, 석고 트레이 등 다양한 작품을 만들어 볼 수 있습니다. 약 10가지 향 가운데 원하는 향을 고르고 색깔도 취향대로 조합해 세상에 하나뿐인 캔들을 완성합니다. 드라이플라워로 와인잔을 장식하고 투명한 젤 왁스로 마감하는 '젤 왁스 캔들 홀더' 만들기도 인기입니다. 간단한 영어로 친절하게 안내해 주어 처음이어도 부담 없이 참여할 수 있으며, 완성한 작품은 당일 가져갈 수 있습니다."
+    }
+  },
+  "KOPudtvmk": {
+    "updtDtText": "2026.12.02",
+    "detail": {
+      "cid": "KOPudtvmk",
+      "lang_code_id": "ko",
+      "com_ctgry_sn": "Cr6m1i5",
+      "cate_depth": " 역사관광 > 역사유적지 > 기타역사유적지",
+      "multi_lang_list": "ko:KOPudtvmk,en:ENPudtvmk,ja:JPPudtvmk,zh-CN:CNPudtvmk,zh-TW:TCPudtvmk,ru:RUPudtvmk,ms:MLPudtvmk",
+      "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84367&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84367&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84368&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84369&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84370&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84371&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84372&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
+      "relate_img": [
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84368&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84369&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84370&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84371&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84372&fileTy=MEDIA&fileNo=1&thumbTy=M"
+      ],
+      "post_sj": "망원정",
+      "sumry": "망원동이라는 이름이 유래한 조선 초기의 정자로, 계단을 올라 한강 일대의 풍경을 내려다볼 수 있는 쉼터",
+      "creat_dt_text": "2026.11.25",
+      "updt_dt_text": "2026.12.02",
+      "tag": [
+        "망원정",
+        "망원동가볼만한곳",
+        "한강정자",
+        "서울역사여행",
+        "망원한강공원",
+        "마포구가볼만한곳"
+      ],
+      "extra": {
+        "cmmn_telno": "02-3153-8350",
+        "cmmn_use_time": "08:00-18:00 (일몰 시간에 따라 변동)",
+        "cmmn_important": "정자에 올라 바라보는 한강 풍경 / 망원한강공원과 함께 둘러보기 좋음",
+        "trrsrt_use_chrge": "F",
+        "disabled_facility": [],
+        "business_days": "매일"
+      },
+      "traffic": {
+        "adres": "서울 마포구 합정동 457-1",
+        "new_zip_code": "04019",
+        "new_adres": "서울 마포구 동교로8안길 23 (합정동, 망원정)",
+        "map_position_x": "126.904549007072",
+        "map_position_y": "37.5498786285989",
+        "subway_info": "지하철 2호선/6호선 합정역 8번출구, 872m"
+      },
+      "tourist": {
+        "guidance_service": "ul",
+        "safe_mng": "ul"
+      },
+      "post_desc": "망원정은 1424년 효령대군이 한강 가에 지은 정자로, 망원동이라는 동네 이름이 바로 이곳에서 비롯되었습니다. 이듬해 세종이 이곳에 들렀을 때 오랜 가뭄 끝에 단비가 내려 '희우정'이라는 이름을 내렸고, 1484년 월산대군이 정자를 고쳐 지으며 멀리 경치를 바라본다는 뜻의 '망원정'으로 이름을 바꾸었습니다. 지금의 건물은 1989년에 복원한 것으로, 계단을 올라 정자에 앉으면 난간 너머로 한강 일대의 풍경이 펼쳐집니다. 망원시장과 주택가를 지나 망원한강공원으로 향하는 길목에 있어 함께 둘러보기 좋습니다."
     }
   }
 }

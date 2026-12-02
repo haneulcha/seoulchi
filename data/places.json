@@ -15026,6 +15026,124 @@
       }
     },
     {
+      "id": "vs-KOP2glr0u",
+      "source": "visit-seoul",
+      "title": "스웨이댄스트립 잠실 댄스 체험",
+      "summary": "잠실 스튜디오에서 K-POP 안무를 배우고, 석촌호수를 스태프와 함께 걷는 체험",
+      "category": "기타체험",
+      "place": "스웨이댄스트립 잠실 댄스 체험",
+      "address": "서울 송파구 석촌호수로 284 (송파동, 현대레이크빌) 지하 1층",
+      "lat": 37.5107286288439,
+      "lng": 127.106979413783,
+      "imageUrl": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84537&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "linkUrl": "https://swaydancetrip.com/",
+      "isFree": false,
+      "subwayInfo": "지하철 9호선 송파나루역 1번출구, 547m",
+      "tags": [
+        "K-POP 댄스",
+        "잠실 원데이 클래스",
+        "석촌호수",
+        "송리단길"
+      ],
+      "kind": "place",
+      "useTime": "09:00~23:00 사이 사전 예약제로 운영하며, 요일과 시간은 예약 시 조율합니다.",
+      "hours": {
+        "open": "09:00",
+        "close": "23:00",
+        "closedWeekdays": []
+      }
+    },
+    {
+      "id": "vs-KOPmw5py6",
+      "source": "visit-seoul",
+      "title": "정려한 스파 (Jungryohan Spa)",
+      "summary": "신사역에서 도보 3분 거리, 조용한 개인 관리실에서 받을 수 있는 바디 케어와 헤드스파",
+      "category": "웰니스관광",
+      "place": "정려한 스파 (Jungryohan Spa)",
+      "address": "서울 강남구 강남대로146길 8 (논현동, 앤샵빌딩) 2층",
+      "lat": 37.5146454196865,
+      "lng": 127.020774324011,
+      "imageUrl": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84527&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "linkUrl": "https://www.jungryohanspa.com/",
+      "isFree": false,
+      "subwayInfo": "지하철 3호선/신분당역 신사역 3번출구, 176m",
+      "tags": [
+        "신사역 스파",
+        "강남 헤드스파",
+        "프라이빗 스파",
+        "바디 케어",
+        "Sinsa spa",
+        "Gangnam head spa",
+        "private spa Seoul"
+      ],
+      "kind": "place",
+      "useTime": "11:00–21:00",
+      "closedDays": "설날 및 추석 당일",
+      "hours": {
+        "open": "11:00",
+        "close": "21:00",
+        "closedWeekdays": []
+      }
+    },
+    {
+      "id": "vs-KOPexhazs",
+      "source": "visit-seoul",
+      "title": "모스트데이즈 (Mostdays Atelier)",
+      "summary": "안국역 인근 북촌에서 은점토 반지 또는 펜던트를 만드는 클래스",
+      "category": "공예체험",
+      "place": "모스트데이즈 (Mostdays Atelier)",
+      "address": "서울 종로구 창덕궁3길 1 (원서동) 1층",
+      "lat": 37.5812287594934,
+      "lng": 126.98917927462,
+      "imageUrl": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84466&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "linkUrl": "https://mostdays-atelier.netlify.app/",
+      "isFree": false,
+      "subwayInfo": "지하철 3호선 안국역 3번출구, 522m",
+      "tags": [
+        "은점토",
+        "반지 만들기",
+        "펜던트 만들기",
+        "북촌",
+        "안국",
+        "서울 공방"
+      ],
+      "kind": "place",
+      "useTime": "클래스는 사전예약제로 운영합니다. 예약 시 선택한 시간에 방문해주세요.",
+      "closedDays": "예약 플랫폼의 운영일정을 확인해주세요.",
+      "hours": null
+    },
+    {
+      "id": "vs-KOPnxo2nc",
+      "source": "visit-seoul",
+      "title": "예사로이 캔들공방",
+      "summary": "꽃 캔들과 석고 트레이 등 나만의 작품을 직접 만들어 당일 가져갈 수 있는 송정동의 작은 캔들 공방",
+      "category": "공예체험",
+      "place": "예사로이 캔들공방",
+      "address": "서울 성동구 광나루로 291 401호",
+      "lat": 37.5483214455182,
+      "lng": 127.062238286604,
+      "imageUrl": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84396&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "linkUrl": "https://www.instagram.com/yesaroy_",
+      "isFree": false,
+      "subwayInfo": "지하철 7호선 어린이대공원역 4번출구, 480m",
+      "tags": [
+        "성수원데이클래스",
+        "캔들공방",
+        "캔들만들기",
+        "송정동공방",
+        "서울체험",
+        "여행기념품"
+      ],
+      "kind": "place",
+      "useTime": "11:00-19:00 (사전 예약제)",
+      "closedDays": "부정기 휴무",
+      "hours": {
+        "open": "11:00",
+        "close": "19:00",
+        "closedWeekdays": []
+      }
+    },
+    {
       "id": "vs-KOPd5s54q",
       "source": "visit-seoul",
       "title": "까사델아구아 (CASA DEL AGUA – Retreat Space & Tea House)",
@@ -15252,13 +15370,13 @@
       "isFree": false,
       "subwayInfo": "지하철 2호선/경의중앙/공항철도 홍대입구역 8번출구, 438m",
       "tags": [
-        "K-pop 댄스",
         "케이팝 댄스 클래스",
         "원데이 클래스",
         "홍대",
         "외국인 체험",
         "한류 체험",
         "K-pop dance class",
+        "K-pop 댄스",
         "Hongdae"
       ],
       "kind": "place",
@@ -19553,6 +19671,35 @@
       "useTime": "※교육별 수강시간이 상이하므로 홈페이지 참조",
       "closedDays": "일요일·공휴일 휴관",
       "hours": null
+    },
+    {
+      "id": "vs-KOPudtvmk",
+      "source": "visit-seoul",
+      "title": "망원정",
+      "summary": "망원동이라는 이름이 유래한 조선 초기의 정자로, 계단을 올라 한강 일대의 풍경을 내려다볼 수 있는 쉼터",
+      "category": "기타역사유적지",
+      "place": "망원정",
+      "address": "서울 마포구 동교로8안길 23 (합정동, 망원정)",
+      "lat": 37.5498786285989,
+      "lng": 126.904549007072,
+      "imageUrl": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84367&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "isFree": true,
+      "subwayInfo": "지하철 2호선/6호선 합정역 8번출구, 872m",
+      "tags": [
+        "망원정",
+        "망원동가볼만한곳",
+        "한강정자",
+        "서울역사여행",
+        "망원한강공원",
+        "마포구가볼만한곳"
+      ],
+      "kind": "place",
+      "useTime": "08:00-18:00 (일몰 시간에 따라 변동)",
+      "hours": {
+        "open": "08:00",
+        "close": "18:00",
+        "closedWeekdays": []
+      }
     },
     {
       "id": "vs-KOPxjv1zw",
