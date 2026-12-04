@@ -128204,7 +128204,7 @@
     }
   },
   "KOPv8fibt": {
-    "updtDtText": "2026.11.30",
+    "updtDtText": "2026.12.03",
     "detail": {
       "cid": "KOPv8fibt",
       "lang_code_id": "ko",
@@ -128212,6 +128212,32 @@
       "cate_depth": " 문화관광  > 전시시설",
       "multi_lang_list": "ko:KOPv8fibt,en:ENPv8fibt",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84569&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84569&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84570&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84571&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84572&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84573&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84574&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84570&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84571&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -128225,7 +128251,7 @@
       "schdul_info_endde": "2026.12.26",
       "place": "국립국악원 우면당",
       "creat_dt_text": "2026.11.27",
-      "updt_dt_text": "2026.11.30",
+      "updt_dt_text": "2026.12.03",
       "tag": [
         "국립국악원",
         "서울공연",
@@ -128262,7 +128288,7 @@
     }
   },
   "KOPmmmuu3": {
-    "updtDtText": "2026.11.30",
+    "updtDtText": "2026.12.03",
     "detail": {
       "cid": "KOPmmmuu3",
       "lang_code_id": "ko",
@@ -128270,6 +128296,32 @@
       "cate_depth": " 문화관광  > 전시시설",
       "multi_lang_list": "ko:KOPmmmuu3,en:ENPmmmuu3",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84552&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84552&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84553&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84554&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84555&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84556&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84557&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84553&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84554&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -128283,7 +128335,7 @@
       "schdul_info_endde": "2026.12.30",
       "place": "세종문화회관 대극장",
       "creat_dt_text": "2026.11.27",
-      "updt_dt_text": "2026.11.30",
+      "updt_dt_text": "2026.12.03",
       "tag": [
         "유니버설발레단",
         "발레",
@@ -128318,7 +128370,7 @@
     }
   },
   "KOP2zqgxn": {
-    "updtDtText": "2026.11.30",
+    "updtDtText": "2026.12.03",
     "detail": {
       "cid": "KOP2zqgxn",
       "lang_code_id": "ko",
@@ -128326,28 +128378,6 @@
       "cate_depth": " 문화관광  > 전시시설",
       "multi_lang_list": "ko:KOP2zqgxn,en:ENP2zqgxn,ja:JPP2zqgxn,zh-CN:CNP2zqgxn,zh-TW:TCP2zqgxn,ru:RUP2zqgxn",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84545&fileTy=MEDIA&fileNo=1&thumbTy=M",
-      "image_message": [
-        {
-          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84545&fileTy=MEDIA&fileNo=1&thumbTy=M",
-          "message": "내 단체만 사용가능"
-        },
-        {
-          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84546&fileTy=MEDIA&fileNo=1&thumbTy=M",
-          "message": "내 단체만 사용가능"
-        },
-        {
-          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84547&fileTy=MEDIA&fileNo=1&thumbTy=M",
-          "message": "내 단체만 사용가능"
-        },
-        {
-          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84548&fileTy=MEDIA&fileNo=1&thumbTy=M",
-          "message": "내 단체만 사용가능"
-        },
-        {
-          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84549&fileTy=MEDIA&fileNo=1&thumbTy=M",
-          "message": "내 단체만 사용가능"
-        }
-      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84546&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84547&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -128360,7 +128390,7 @@
       "schdul_info_endde": "2026.12.09",
       "place": "서울돈화문국악당 공연장",
       "creat_dt_text": "2026.11.27",
-      "updt_dt_text": "2026.11.30",
+      "updt_dt_text": "2026.12.03",
       "tag": [
         "서울국악공연",
         "서울돈화문국악당",
@@ -128399,7 +128429,7 @@
     }
   },
   "KOPy965hs": {
-    "updtDtText": "2026.11.30",
+    "updtDtText": "2026.12.03",
     "detail": {
       "cid": "KOPy965hs",
       "lang_code_id": "ko",
@@ -128407,20 +128437,6 @@
       "cate_depth": " 문화관광  > 전시시설",
       "multi_lang_list": "ko:KOPy965hs,en:ENPy965hs,ja:JPPy965hs,zh-CN:CNPy965hs,zh-TW:TCPy965hs,ru:RUPy965hs",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84541&fileTy=MEDIA&fileNo=1&thumbTy=M",
-      "image_message": [
-        {
-          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84541&fileTy=MEDIA&fileNo=1&thumbTy=M",
-          "message": "내 단체만 사용가능"
-        },
-        {
-          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84542&fileTy=MEDIA&fileNo=1&thumbTy=M",
-          "message": "내 단체만 사용가능"
-        },
-        {
-          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84543&fileTy=MEDIA&fileNo=1&thumbTy=M",
-          "message": "내 단체만 사용가능"
-        }
-      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84542&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84543&fileTy=MEDIA&fileNo=1&thumbTy=M"
@@ -128431,15 +128447,15 @@
       "schdul_info_endde": "2026.12.26",
       "place": "국립극장 해오름",
       "creat_dt_text": "2026.11.26",
-      "updt_dt_text": "2026.11.30",
+      "updt_dt_text": "2026.12.03",
       "tag": [
-        "국립무용단",
         "국립극장",
         "공연추천",
         "Must-see",
         "K-Performance",
         "K-Dance",
         "NATIONALDANCECOMPANYOFKOREA",
+        "국립무용단",
         "NDCK",
         "NTOK"
       ],
@@ -128475,7 +128491,7 @@
     }
   },
   "KOPpul9yj": {
-    "updtDtText": "2026.11.30",
+    "updtDtText": "2026.12.03",
     "detail": {
       "cid": "KOPpul9yj",
       "lang_code_id": "ko",
@@ -128522,7 +128538,7 @@
       "schdul_info_endde": "2026.12.12",
       "place": "아트센터 나비 ",
       "creat_dt_text": "2026.11.26",
-      "updt_dt_text": "2026.11.30",
+      "updt_dt_text": "2026.12.03",
       "tag": [
         "전시",
         "전시추천",
@@ -128605,7 +128621,7 @@
     }
   },
   "KOPmw5py6": {
-    "updtDtText": "2026.12.02",
+    "updtDtText": "2026.12.03",
     "detail": {
       "cid": "KOPmw5py6",
       "lang_code_id": "ko",
@@ -128613,6 +128629,28 @@
       "cate_depth": " 체험관광 > 웰니스관광",
       "multi_lang_list": "ko:KOPmw5py6,en:ENPmw5py6,ja:JPPmw5py6,zh-CN:CNPmw5py6,zh-TW:TCPmw5py6,ru:RUPmw5py6,ms:MLPmw5py6",
       "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84527&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84527&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84528&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84529&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84530&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84531&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
       "relate_img": [
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84528&fileTy=MEDIA&fileNo=1&thumbTy=M",
         "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84529&fileTy=MEDIA&fileNo=1&thumbTy=M",
@@ -128622,7 +128660,7 @@
       "post_sj": "정려한 스파 (Jungryohan Spa)",
       "sumry": "신사역에서 도보 3분 거리, 조용한 개인 관리실에서 받을 수 있는 바디 케어와 헤드스파",
       "creat_dt_text": "2026.11.27",
-      "updt_dt_text": "2026.12.02",
+      "updt_dt_text": "2026.12.03",
       "tag": [
         "신사역 스파",
         "강남 헤드스파",
@@ -128636,7 +128674,7 @@
         "cmmn_telno": "070-8890-4561",
         "cmmn_hmpg_url": "https://www.jungryohanspa.com/",
         "cmmn_hmpg_lang": "영어",
-        "cmmn_use_time": "11:00–21:00",
+        "cmmn_use_time": "11:00–22:00",
         "cmmn_important": "사전 예약제. 예약 요청만으로는 확정되지 않으며, 가능한 일정을 조율한 뒤 매장에서 확정합니다.",
         "trrsrt_use_chrge": "C",
         "disabled_facility": [],
@@ -128660,7 +128698,7 @@
     }
   },
   "KOPexhazs": {
-    "updtDtText": "2026.12.02",
+    "updtDtText": "2026.12.03",
     "detail": {
       "cid": "KOPexhazs",
       "lang_code_id": "ko",
@@ -128699,7 +128737,7 @@
       "post_sj": "모스트데이즈 (Mostdays Atelier)",
       "sumry": "안국역 인근 북촌에서 은점토 반지 또는 펜던트를 만드는 클래스",
       "creat_dt_text": "2026.11.26",
-      "updt_dt_text": "2026.12.02",
+      "updt_dt_text": "2026.12.03",
       "tag": [
         "은점토",
         "반지 만들기",
@@ -128736,7 +128774,7 @@
     }
   },
   "KOPnxo2nc": {
-    "updtDtText": "2026.12.02",
+    "updtDtText": "2026.12.03",
     "detail": {
       "cid": "KOPnxo2nc",
       "lang_code_id": "ko",
@@ -128754,7 +128792,7 @@
       "post_sj": "예사로이 캔들공방",
       "sumry": "꽃 캔들과 석고 트레이 등 나만의 작품을 직접 만들어 당일 가져갈 수 있는 송정동의 작은 캔들 공방",
       "creat_dt_text": "2026.11.24",
-      "updt_dt_text": "2026.12.02",
+      "updt_dt_text": "2026.12.03",
       "tag": [
         "성수원데이클래스",
         "캔들공방",
@@ -128791,7 +128829,7 @@
     }
   },
   "KOPudtvmk": {
-    "updtDtText": "2026.12.02",
+    "updtDtText": "2026.12.03",
     "detail": {
       "cid": "KOPudtvmk",
       "lang_code_id": "ko",
@@ -128835,7 +128873,7 @@
       "post_sj": "망원정",
       "sumry": "망원동이라는 이름이 유래한 조선 초기의 정자로, 계단을 올라 한강 일대의 풍경을 내려다볼 수 있는 쉼터",
       "creat_dt_text": "2026.11.25",
-      "updt_dt_text": "2026.12.02",
+      "updt_dt_text": "2026.12.03",
       "tag": [
         "망원정",
         "망원동가볼만한곳",
@@ -128865,6 +128903,741 @@
         "safe_mng": "ul"
       },
       "post_desc": "망원정은 1424년 효령대군이 한강 가에 지은 정자로, 망원동이라는 동네 이름이 바로 이곳에서 비롯되었습니다. 이듬해 세종이 이곳에 들렀을 때 오랜 가뭄 끝에 단비가 내려 '희우정'이라는 이름을 내렸고, 1484년 월산대군이 정자를 고쳐 지으며 멀리 경치를 바라본다는 뜻의 '망원정'으로 이름을 바꾸었습니다. 지금의 건물은 1989년에 복원한 것으로, 계단을 올라 정자에 앉으면 난간 너머로 한강 일대의 풍경이 펼쳐집니다. 망원시장과 주택가를 지나 망원한강공원으로 향하는 길목에 있어 함께 둘러보기 좋습니다."
+    }
+  },
+  "KOPgq7ezz": {
+    "updtDtText": "2026.12.03",
+    "detail": {
+      "cid": "KOPgq7ezz",
+      "lang_code_id": "ko",
+      "com_ctgry_sn": "Cv7s8m5",
+      "cate_depth": " 축제/공연/행사",
+      "multi_lang_list": "ko:KOPgq7ezz,en:ENPgq7ezz,ja:JPPgq7ezz,zh-CN:CNPgq7ezz,zh-TW:TCPgq7ezz,ru:RUPgq7ezz",
+      "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84772&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84772&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84773&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84774&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84775&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84776&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84777&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
+      "relate_img": [
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84773&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84774&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84775&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84776&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84777&fileTy=MEDIA&fileNo=1&thumbTy=M"
+      ],
+      "post_sj": "'26~'27 서울 온 아이스(서울광장 스케이트장)",
+      "sumry": "해치가 반겨주는 서울광장에서 도심 스케이팅과 문화공연, 겨울 먹거리를 함께 즐기는 겨울 축제",
+      "schdul_info_bgnde": "2026.12.18",
+      "schdul_info_endde": "2027.02.09",
+      "place": "서울광장",
+      "creat_dt_text": "2026.12.03",
+      "updt_dt_text": "2026.12.03",
+      "tag": [
+        "서울광장스케이트장",
+        "서울광장",
+        "야외스케이트장",
+        "겨울축제",
+        "스케이트",
+        "해치",
+        "시청역",
+        "서울겨울여행",
+        "서울온아이스"
+      ],
+      "extra": {
+        "cmmn_telno": "02-120",
+        "cmmn_hmpg_url": "https://www.instagram.com/seoul_on_ice/",
+        "cmmn_hmpg_lang": "한국어",
+        "cmmn_use_time": "일~목 10:00~21:30 / 금·토 10:00~00:30\r\n※ 성탄전야(12.24.)·송년제야(12.31.) 10:00~01:00",
+        "cmmn_important": "한 회차는 1시간이며 스케이트화와 헬멧 대여가 이용요금에 포함되어 있습니다. 기상 상황 및 대기질 등에 따라 스케이트장 운영이 일시 중단되거나 프로그램 일정이 변경될 수 있으니 방문 전 공식 인스타그램에서 운영 여부를 확인하세요.",
+        "trrsrt_use_chrge": "C",
+        "disabled_facility": [],
+        "usage_fee": "1회(1시간) 1,000원(스케이트화·헬멧 대여 포함)\r\n※ 단체(20인 이상) 30% 할인"
+      },
+      "traffic": {
+        "adres": "서울 중구 태평로1가 31",
+        "new_zip_code": "04524",
+        "new_adres": "서울 중구 세종대로 110 (태평로1가, 서울특별시청)",
+        "map_position_x": "126.977918351844",
+        "map_position_y": "37.566370776634",
+        "subway_info": "지하철 1호선/2호선 시청역 5번출구, 89m"
+      },
+      "post_desc": "올겨울 서울의 중심 서울광장이 설렘 가득한 겨울 축제의 공간으로 변신합니다. 서울(SEOUL)과 빙판 위(ON ICE)의 만남에 \"SEOUL, O! NICE!\"라는 기분 좋은 감탄을 더한 '서울 온 아이스'는 낮에는 신나는 스케이팅으로 겨울의 활기를, 밤에는 반짝이는 도심의 불빛과 함께 겨울의 낭만을 선사합니다. 올해 서울광장은 서울시 캐릭터 해치가 두 팔 벌려 시민을 따뜻하게 맞이하는 'HECHI HUG' 콘셉트로 꾸며집니다. 남녀노소 누구나 즐길 수 있는 스케이트장에는 어린이를 위한 별도 링크와 초보자를 위한 강습 프로그램이 마련되고, 해치 포토존과 해치 타임 등 해치와 함께하는 다양한 이벤트도 열립니다. 빙판 밖에서도 즐길 거리가 가득합니다. 신나는 음악과 다채로운 문화공연, 크리스마스와 연말연시를 풍성하게 채워 줄 시즌별 프로그램이 이어지고, 따뜻한 간식과 음료로 몸을 녹일 수 있는 매점·카페, 달콤한 겨울 딸기를 만날 수 있는 '서로장터', 서울의 매력을 담은 '해치 굿즈숍'도 운영됩니다."
+    }
+  },
+  "KOPuvuink": {
+    "updtDtText": "2026.12.03",
+    "detail": {
+      "cid": "KOPuvuink",
+      "lang_code_id": "ko",
+      "com_ctgry_sn": "Cg1x6l1",
+      "cate_depth": " 문화관광  > 전시시설",
+      "multi_lang_list": "ko:KOPuvuink,en:ENPuvuink",
+      "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84758&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "relate_img": [
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84759&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84760&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84761&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84762&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84763&fileTy=MEDIA&fileNo=1&thumbTy=M"
+      ],
+      "post_sj": "구정아: 우스모스",
+      "sumry": "30여 년 작업 세계를 현재의 시점에서 새롭게 펼쳐 보이는 구정아 : 우스모스",
+      "schdul_info_bgnde": "2026.09.05",
+      "schdul_info_endde": "2026.12.27",
+      "place": "리움미술관",
+      "creat_dt_text": "2026.12.03",
+      "updt_dt_text": "2026.12.03",
+      "tag": [
+        "리움미술관",
+        "리움",
+        "구정아",
+        "Leeum",
+        "우스모스"
+      ],
+      "extra": {
+        "cmmn_telno": "02-2014-6900",
+        "cmmn_hmpg_url": "https://www.leeumhoam.org/leeum",
+        "cmmn_hmpg_lang": "한국어,영어",
+        "cmmn_use_time": "10:00~18:00 ",
+        "cmmn_important": "전시 설명을 위한 디지털가이드는 무료로 대여하실 수 있습니다.",
+        "trrsrt_use_chrge": "C",
+        "disabled_facility": [],
+        "closed_days": "매주 월 휴무",
+        "usage_fee": "통합권 : 25,000원 / 구정아전 단일권 : 18,000원\r\n상시무료 : M1\r\n*상세요금은 홈페이지 참고"
+      },
+      "traffic": {
+        "adres": "서울 용산구 한남동 742-1",
+        "new_zip_code": "04348",
+        "new_adres": "서울 용산구 이태원로55길 60-16 (한남동, 리움미술관)",
+        "map_position_x": "126.999294071613",
+        "map_position_y": "37.5384612696435",
+        "subway_info": "지하철 6호선 한강진역 1번출구, 400m"
+      },
+      "tourist": {
+        "guidance_service": "ul",
+        "safe_mng": "ul"
+      },
+      "post_desc": "《우스모스》는 구정아의 30여 년 작업 세계를 현재의 시점에서 새롭게 펼쳐 보입니다. 국내에서 열리는 최대 규모 개인전으로, 1990년대 초기작부터 이번 전시를 위해 제작한 대형 신작까지 주요 작품 35점을 선보입니다. 작품들은 미술관 로비와 M2 전시실, M1 고미술 상설전시실, 외부 곳곳에 흩어져 중력과 자력, 냄새와 사운드, 빛과 어둠, 거대함과 미세함, 서로 다른 시간이 교차하며 미술관 전체를 하나의 유기적인 장으로 만듭니다. 전시 제목 ‘우스모스(OUSSSMOS)’는 작가가 1990년대 중반부터 발전시켜 온 고유한 개념 ‘우스(OUSSS)’와 우주를 뜻하는 ‘코스모스(COSMOS)’를 결합한 단어입니다. 하나의 의미로 고정되지 않은 채 끊임없이 다른 상태에 접속하는 ‘우스’처럼, 전시에도 정해진 중심이나 하나의 관람 경로는 없습니다. 관람객은 작품 사이를 거닐고 머물며, 때로는 무심히 지나치면서 흩어진 감각의 단서들을 각자의 방식으로 연결합니다. 여기서 중요한 것은 무엇을 발견했는가만이 아니라 무엇을 지나쳤는가, 그리고 그렇게 지나친 무언가가 언제 다시 기억과 감각 속으로 돌아오는가입니다. ‘우스모스’는 보는 순간보다, 미처 보지 못했던 것이 다시 감각되는 순간에 비로소 모습을 드러냅니다."
+    }
+  },
+  "KOPschk0x": {
+    "updtDtText": "2026.12.04",
+    "detail": {
+      "cid": "KOPschk0x",
+      "lang_code_id": "ko",
+      "com_ctgry_sn": "Cg1x6l1",
+      "cate_depth": " 문화관광  > 전시시설",
+      "multi_lang_list": "ko:KOPschk0x,en:ENPschk0x,ja:JPPschk0x,zh-CN:CNPschk0x,zh-TW:TCPschk0x,ru:RUPschk0x",
+      "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84765&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "relate_img": [
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84766&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84767&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84768&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84769&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84770&fileTy=MEDIA&fileNo=1&thumbTy=M"
+      ],
+      "post_sj": "함신익과 심포니 송 마스터즈 시리즈 VIII <송년음악회 \"합창교향곡\">",
+      "sumry": "예술의전당, 롯데콘서트홀 등 국내외 대규모 공연장에서 창단 시 연 4회에서 시작하여 현재 연 8회 펼쳐지는 마스터즈 시리즈",
+      "schdul_info_bgnde": "2026.12.29",
+      "schdul_info_endde": "2026.12.29",
+      "place": "예술의전당 콘서트홀",
+      "creat_dt_text": "2026.12.03",
+      "updt_dt_text": "2026.12.04",
+      "tag": [
+        "예술의전당",
+        "합창교향곡",
+        "오미선",
+        "김선정",
+        "연주회",
+        "음악회",
+        "이명현",
+        "양준모",
+        "오케스트라",
+        "함신익",
+        "베토벤",
+        "연주",
+        "송년음악회"
+      ],
+      "extra": {
+        "cmmn_telno": "예술의전당 콘서트홀 : 1668-1352",
+        "cmmn_hmpg_url": "https://www.symphonysong.com/sites/symphonysong/index.do",
+        "cmmn_hmpg_lang": "한국어",
+        "cmmn_use_time": "공연별 상이 (서비스플라자 09:00~20:00, 월요일 휴무)",
+        "cmmn_important": "초등학생 이상 입장 (미취학아동 입장불가)",
+        "trrsrt_use_chrge": "C",
+        "disabled_facility": [
+          "장애인화장실",
+          "장애인 전용 주차장",
+          "접근가능",
+          "엘리베이터",
+          "장애인 안내(휠체어 대여 및 기타)"
+        ],
+        "usage_fee": "R석 10만원, S석 7만원, A석 5만원, B석 3만원, C석 2만원"
+      },
+      "traffic": {
+        "adres": "서울 서초구 서초동 700",
+        "new_zip_code": "06757",
+        "new_adres": "서울 서초구 남부순환로 2406 예술의전당 콘서트홀",
+        "map_position_x": "127.014215239186",
+        "map_position_y": "37.4802401962069",
+        "subway_info": "지하철 3호선 남부터미널역 4-2번출구, 605m\r\n지하철 2호선 서초역 3번출구, 11번 마을버스 이용"
+      },
+      "tourist": {
+        "guidance_service": "ul",
+        "safe_mng": "ul"
+      },
+      "post_desc": "공연 : 송년음악회 \"합창교향곡\" 일시 : 2026/12/29 화요일 오후 7시 30분 장소 : 예술의전당 콘서트홀 프로그램 : Ludwig van Beethoven | Symphony No. 9 in D minor, Op. 125 ‘Choral’ 베토벤 | 교향곡 제9번 라단조, 작품번호 125 '합창' [출연] 지휘 함신익 Shinik Hahm, Conductor 소프라노 오미선 Miseon Oh, Soprano 메조소프라노 김선정 Sun-Jung Kim, Mezzo Soprano 테너 이명현 Konstantin Lee, Tenor 바리톤 양준모 Junmo Yang, Baritone 국립합창단 The National Chorus of Korea 미취학아동 입장불가(초등학생 이상 입장 가능) 베토벤의 ‘Symphony No. 9’은 인류의 희망과 화합을 담은 위대한 걸작입니다. 고통과 절망을 넘어 승리와 환희에 이르는 이 장대한 여정은 깊은 감동을 선사합니다. 특히 마지막 악장에서 솔리스트와 합창단의 장엄한 선율은 인류애와 평화를 향한 강렬한 메시지를 전달합니다. 베토벤은 \"모든 인간은 형제가 된다\"라는 이상을 노래하며 희망의 길을 제시합니다. 이번 공연은 클래식 음악을 넘어 예술이 전하는 희망과 연대의 힘을 체험하는 순간이 되며, 역사상 가장 위대한 교향곡이 선사하는 압도적인 감동을 경험하게 될 것입니다. * 본 프로그램 및 출연진은 상황에 따라 사전 예고없이 변경될 수 있습니다."
+    }
+  },
+  "KOPyoz69m": {
+    "updtDtText": "2026.12.03",
+    "detail": {
+      "cid": "KOPyoz69m",
+      "lang_code_id": "ko",
+      "com_ctgry_sn": "Cg1x6l1",
+      "cate_depth": " 문화관광  > 전시시설",
+      "multi_lang_list": "ko:KOPyoz69m,en:ENPyoz69m,ja:JPPyoz69m,zh-CN:CNPyoz69m,zh-TW:TCPyoz69m,ru:RUPyoz69m",
+      "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84751&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84751&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84752&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84753&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84754&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84755&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84756&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
+      "relate_img": [
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84752&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84753&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84754&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84755&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84756&fileTy=MEDIA&fileNo=1&thumbTy=M"
+      ],
+      "post_sj": "서울 아세안홀 상설전 「겯다: Modern Heritage Canvas」",
+      "sumry": "한국과 아세안 11개국의 다채로운 문화예술과 유산을 디지털 체험형 콘텐츠를 통해 소개하는 상설전시",
+      "schdul_info_bgnde": "2026.11.13",
+      "schdul_info_endde": "2026.12.31",
+      "place": "한국 프레스센터 1층 ",
+      "creat_dt_text": "2026.12.02",
+      "updt_dt_text": "2026.12.03",
+      "tag": [
+        "한아세안센터",
+        "아세안홀",
+        "서울아세안홀",
+        "겯다"
+      ],
+      "extra": {
+        "cmmn_telno": "akcAH@aseankorea.org",
+        "cmmn_hmpg_url": "https://www.aseankorea.org/eng/aseanhall/aseanhall_list.do",
+        "cmmn_hmpg_lang": "한국어,영어",
+        "cmmn_use_time": "09:00~18:00",
+        "trrsrt_use_chrge": "F",
+        "disabled_facility": [
+          "접근가능",
+          "엘리베이터"
+        ],
+        "business_days": "평일",
+        "closed_days": " 주말 및 공휴일 휴관"
+      },
+      "traffic": {
+        "adres": "서울 중구 태평로1가 25",
+        "new_zip_code": "04520",
+        "new_adres": "서울 중구 세종대로 124 (태평로1가, 한국프레스센터)",
+        "map_position_x": "126.977873671097",
+        "map_position_y": "37.5674198878673",
+        "subway_info": "지하철 1호선/2호선 시청역 4번출구, 52m"
+      },
+      "tourist": {
+        "guidance_service": "ul",
+        "safe_mng": "ul"
+      },
+      "post_desc": "서울 아세안홀은 한국과 아세안 간의 문화·관광·경제 협력을 촉진하고 상호 이해를 넓히기 위해 조성된 다목적 상설 전시 공간입니다. 본 전시는 한국과 아세안 11개국의 다채로운 문화예술과 유산을 디지털 체험형 콘텐츠를 통해 소개합니다. 각국의 전통 공예와 문화적 상징은 물론, 자연과 예술에서 영감을 받은 향과 사운드 등 다양한 감각적 콘텐츠를 통해 동남아시아의 풍부한 문화유산을 경험하고 한국과 아세안이 공유하는 문화적 가치를 발견할 수 있습니다."
+    }
+  },
+  "KOPfjn4by": {
+    "updtDtText": "2026.12.03",
+    "detail": {
+      "cid": "KOPfjn4by",
+      "lang_code_id": "ko",
+      "com_ctgry_sn": "Cg1x6l1",
+      "cate_depth": " 문화관광  > 전시시설",
+      "multi_lang_list": "ko:KOPfjn4by,en:ENPfjn4by,ja:JPPfjn4by,zh-CN:CNPfjn4by,zh-TW:TCPfjn4by,ru:RUPfjn4by",
+      "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84743&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84743&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84744&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84746&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84747&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84748&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84749&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
+      "relate_img": [
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84744&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84746&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84747&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84748&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84749&fileTy=MEDIA&fileNo=1&thumbTy=M"
+      ],
+      "post_sj": "명가월륜: 만월",
+      "sumry": "크리스마스이브, 서울에서 만나는 한국 전통춤의 아름다움. 한국 전통춤과 라이브 국악 연주, 현대적인 무대 연출이 어우러진 특별한 연말 공연",
+      "schdul_info_bgnde": "2026.12.24",
+      "schdul_info_endde": "2026.12.24",
+      "place": "서울남산국악당",
+      "creat_dt_text": "2026.12.02",
+      "updt_dt_text": "2026.12.03",
+      "tag": [
+        "서울여행",
+        "서울공연",
+        "크리스마스",
+        "크리스마스이브",
+        "서울크리스마스",
+        "연말공연",
+        "서울데이트",
+        "한국전통문화",
+        "한국전통춤",
+        "한국무용",
+        "국악공연",
+        "서울예술상",
+        "서울남산국악당",
+        "남산골한옥마을",
+        "명가월륜",
+        "외국인추천공연",
+        "서울문화체험",
+        "서울겨울여행",
+        "K컬처",
+        "서울가볼만한곳"
+      ],
+      "extra": {
+        "cmmn_telno": "010-2987-4980",
+        "cmmn_hmpg_url": "https://sgdance.imweb.me/Community_Notice/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=175867672&t=board",
+        "cmmn_hmpg_lang": "한국어",
+        "cmmn_use_time": "12월 24일(목) 16시 / 19시",
+        "cmmn_important": "한국 전통춤과 라이브 국악 연주가 어우러진 비언어 중심의 공연으로, 언어의 장벽 없이 내외국인 누구나 즐길 수 있습니다. 공연 전 남산골한옥마을을 둘러보며 한국의 전통문화와 서울의 겨울 정취를 함께 느껴보는 것을 추천합니다.\r\n※ 5세 이상 관람 가능.",
+        "trrsrt_use_chrge": "C",
+        "disabled_facility": [],
+        "usage_fee": "R석 70,000원 / S석 50,000원\r\n- 조기예매 할인 20% (11월 27일~12월 3일)\r\n- 단체관람 할인 20% (동일 회차 10인 이상)\r\n- 티켓 오픈: 2026년 11월 27일 오후 2시\r\n- 예매처: NOL 티켓, NOL World"
+      },
+      "traffic": {
+        "adres": "서울 중구 필동2가 84-1",
+        "new_zip_code": "04626",
+        "new_adres": "서울 중구 퇴계로34길 28 서울남산골한옥마을 내 서울남산국악당",
+        "map_position_x": "126.994738735334",
+        "map_position_y": "37.5595422700067",
+        "subway_info": "지하철 3호선/4호선 충무로역 3번출구, 300m"
+      },
+      "tourist": {
+        "guidance_service": "ul",
+        "safe_mng": "ul"
+      },
+      "post_desc": "오는 12월 24일 크리스마스이브, 서울남산국악당에서 2026년 제4회 서울예술상 포르쉐 프런티어상 수상작 윤종현의 〈명가월륜: 만월〉이 펼쳐집니다. 한국 전통춤의 거장 조흥동의 예술세계를 달의 변화에 빗대어 풀어낸 작품으로, 한국 전통춤의 깊이와 아름다움을 현대적인 무대미학으로 선보입니다. 한량무, 부채춤, 장고춤, 진쇠춤 등 한국을 대표하는 전통춤과 라이브 국악 연주, 감각적인 영상 및 조명 연출이 어우러져 관객들에게 특별한 몰입의 경험을 선사합니다. 서울의 전통문화 공간인 남산골한옥마을에서 한국의 멋과 정서를 만끽하며, 소중한 사람과 함께 잊지 못할 크리스마스이브를 보내보세요."
+    }
+  },
+  "KOP0kiboy": {
+    "updtDtText": "2026.12.03",
+    "detail": {
+      "cid": "KOP0kiboy",
+      "lang_code_id": "ko",
+      "com_ctgry_sn": "Cg1x6l1",
+      "cate_depth": " 문화관광  > 전시시설",
+      "multi_lang_list": "ko:KOP0kiboy,en:ENP0kiboy,ja:JPP0kiboy,zh-CN:CNP0kiboy,zh-TW:TCP0kiboy,ru:RUP0kiboy",
+      "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84588&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84588&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84589&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84590&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84591&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84592&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84593&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
+      "relate_img": [
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84589&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84590&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84591&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84592&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84593&fileTy=MEDIA&fileNo=1&thumbTy=M"
+      ],
+      "post_sj": "성태진, 미미, 진환민 3인전 《FAMILIAR, UNFAMILIAR: 익숙하지만 낯선》",
+      "sumry": "이미 주어진 이미지가 작가의 개입을 거치며 다른 의미와 경험으로 전환되는 과정을 보여주는 전시",
+      "schdul_info_bgnde": "2026.11.12",
+      "schdul_info_endde": "2026.12.31",
+      "place": "아트큐브 투알투 갤러리",
+      "creat_dt_text": "2026.12.02",
+      "updt_dt_text": "2026.12.03",
+      "tag": [
+        "전시",
+        "갤러리",
+        "조각",
+        "회화",
+        "달항아리",
+        "미디어아트",
+        "nft",
+        "exhibition"
+      ],
+      "extra": {
+        "cmmn_telno": "010-8407-5165",
+        "cmmn_hmpg_url": "https://www.artcube2r2.com/",
+        "cmmn_hmpg_lang": "한국어,영어",
+        "cmmn_use_time": "11:00 -18:00",
+        "cmmn_important": "도슨트 가능, 미디어아트, 작가 굿즈 판매",
+        "trrsrt_use_chrge": "F",
+        "disabled_facility": [
+          "접근가능",
+          "엘리베이터"
+        ],
+        "business_days": "화~토",
+        "closed_days": " 월, 일, 공휴일 휴무"
+      },
+      "traffic": {
+        "adres": "서울 강남구 역삼동 683-13",
+        "new_zip_code": "06145",
+        "new_adres": "서울 강남구 선릉로 563 (역삼동) 1층",
+        "map_position_x": "127.044212516797",
+        "map_position_y": "37.5088515512806",
+        "subway_info": "지하철 9호선/수인분당선 선정릉역 4번출구, 176m"
+      },
+      "tourist": {
+        "guidance_service": "ul",
+        "safe_mng": "ul"
+      },
+      "post_desc": "익숙하다는 것은 이미 안다고 믿는 상태입니다. 태권브이를 보면 영웅이 떠오르고, 달항아리 앞에서는 희고 둥근 형태가 먼저 읽히며, 캐릭터 앞에서는 귀엽다는 인상이 앞섭니다. [FAMILIAR, UNFAMILIAR :익숙하지만 낯선]은 이렇게 이미 주어진 이미지가 작가의 개입을 거치며 다른 의미와 경험으로 전환되는 과정을 보여주는 전시입니다. 한 해의 끝에서 지나온 시간은 기억 속에 쌓여 어느새 익숙해지고, 다가올 새해는 아직 경험하지 못한 시간으로 낯설게 다가옵니다. 지나온 것과 다가올 것이 교차하는 이 시점은, 이미 알고 있다고 믿었던 대상을 새롭게 해석하는 세 작가의 작업과도 맞닿아 있습니다."
+    }
+  },
+  "KOPtqgizv": {
+    "updtDtText": "2026.12.04",
+    "detail": {
+      "cid": "KOPtqgizv",
+      "lang_code_id": "ko",
+      "com_ctgry_sn": "Co0g3x0",
+      "cate_depth": " 문화관광  > 레저스포츠시설",
+      "multi_lang_list": "ko:KOPtqgizv,en:ENPtqgizv",
+      "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84581&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "relate_img": [
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84582&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84583&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84584&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84585&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84586&fileTy=MEDIA&fileNo=1&thumbTy=M"
+      ],
+      "post_sj": "JD 테니스클럽",
+      "sumry": "9호선 염창역 인근, 비가 와도 매일 새벽 6시부터 새벽 2시까지 실내 코트 9면에서 테니스를 즐기고 라켓 무료 대여·샤워·짐 보관까지 가능해 여행 중 빈손으로 들르기 좋은 실내 테니스장",
+      "creat_dt_text": "2026.12.01",
+      "updt_dt_text": "2026.12.04",
+      "tag": [
+        "테니스",
+        "실내테니스",
+        "테니스장",
+        "테니스레슨",
+        "스포츠",
+        "액티비티",
+        "실내스포츠",
+        "강서구",
+        "염창역",
+        "김포공항"
+      ],
+      "extra": {
+        "cmmn_telno": "010-4748-6186",
+        "cmmn_hmpg_url": "https://www.jdtennisclub.com",
+        "cmmn_hmpg_lang": "한국어",
+        "cmmn_use_time": "06:00-02:00 (마지막 예약 01:00)",
+        "cmmn_important": "영어 레슨 가능 / 라켓 무료 대여·샤워실·짐 보관 / 전 코트 AI 스마트 코트(제니스) 설치",
+        "trrsrt_use_chrge": "C",
+        "disabled_facility": [
+          "엘리베이터"
+        ],
+        "business_days": "매일",
+        "usage_fee": "코트 대관(1면, 1시간): 평일 60,000원 / 주말 80,000원\r\n레슨(20분): 개인(1:1) 50,000원 / 세미 개인(2:1) 2인 70,000원\r\n랠리 파트너(1시간, 1인): 50,000원"
+      },
+      "traffic": {
+        "adres": "서울 강서구 염창동 254",
+        "new_zip_code": "07538",
+        "new_adres": "서울 강서구 양천로75길 24 3층 (내비게이션: 염창동 284-50 주차장 입구)",
+        "map_position_x": "126.875606978287",
+        "map_position_y": "37.5508979245047",
+        "subway_info": "지하철 9호선 염창역 1번출구, 754m"
+      },
+      "tourist": {
+        "guidance_service": "ul",
+        "safe_mng": "ul"
+      },
+      "post_desc": "JD 테니스클럽은 한강과 가까운 강서구 염창동에 자리한 실내 테니스장입니다. 냉난방을 갖춘 실내 코트 9면에서 비나 눈, 미세먼지와 관계없이 사계절 내내 테니스를 즐길 수 있습니다. 모든 코트에는 자동 라인 판정과 경기 기록, 영상 녹화를 제공하는 AI 스마트 코트 시스템 '제니스(Zenniz)'가 설치되어 있습니다. 레슨은 전원 대학 테니스 선수 출신 코치진이 진행하며, 영어 레슨과 랠리 파트너 서비스도 이용할 수 있습니다. 라켓 무료 대여와 샤워실, 짐 보관 서비스를 갖추고 있어 김포공항을 오가는 출장객과 여행객도 부담 없이 들르기 좋습니다."
+    }
+  },
+  "KOPwlsimm": {
+    "updtDtText": "2026.12.03",
+    "detail": {
+      "cid": "KOPwlsimm",
+      "lang_code_id": "ko",
+      "com_ctgry_sn": "Cg1x6l1",
+      "cate_depth": " 문화관광  > 전시시설",
+      "multi_lang_list": "ko:KOPwlsimm,en:ENPwlsimm,ja:JPPwlsimm,zh-CN:CNPwlsimm,zh-TW:TCPwlsimm,ru:RUPwlsimm",
+      "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84576&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84576&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84577&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84578&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84579&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84580&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
+      "relate_img": [
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84577&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84578&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84579&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84580&fileTy=MEDIA&fileNo=1&thumbTy=M"
+      ],
+      "post_sj": " 1159X FUTURE BEAUTY LAB",
+      "sumry": "미래의 뷰티를 직접 경험하는 특별한 시간, 1159X FUTURE BEAUTY LAB. DDP 비더비에서 기술과 아름다움이 만나는 새로운 K-뷰티 경험",
+      "schdul_info_bgnde": "2026.11.16",
+      "schdul_info_endde": "2026.12.20",
+      "place": " 서울특별시 중구 을지로 281, DDP 마켓 지하 2층 B the B DOWNTOWN",
+      "creat_dt_text": "2026.12.01",
+      "updt_dt_text": "2026.12.03",
+      "tag": [
+        "DDP",
+        "동대문역사문화공원역",
+        "서울전시",
+        "서울볼거리",
+        "서울여행"
+      ],
+      "extra": {
+        "cmmn_telno": "02-2153-0770",
+        "cmmn_hmpg_url": "https://btheb.sba.kr/",
+        "cmmn_hmpg_lang": "한국어,영어",
+        "cmmn_use_time": "12:00 ~ 20:00, 매일",
+        "cmmn_important": "전시 안내 도슨트 운영, 외국어 해설 가능(영어, 중국어)",
+        "trrsrt_use_chrge": "F",
+        "disabled_facility": [
+          "장애인화장실",
+          "장애인 전용 주차장",
+          "엘리베이터",
+          "장애인 안내(휠체어 대여 및 기타)"
+        ]
+      },
+      "traffic": {
+        "adres": "서울 중구 을지로7가 143",
+        "new_zip_code": "04566",
+        "new_adres": "서울 중구 을지로 281 (을지로7가)",
+        "map_position_x": "127.010890355484",
+        "map_position_y": "37.5680445876689",
+        "subway_info": "지하철 2호선/4호선/5호선 동대문역사문화공원역 1번출구, 50m"
+      },
+      "tourist": {
+        "guidance_service": "ul",
+        "safe_mng": "ul"
+      },
+      "post_desc": "1159X FUTURE BEAUTY LAB — 미래의 뷰티를 직접 경험하는 시간 뷰티와 기술이 만나 만들어가는 새로운 아름다움의 가능성. DDP B the B DOWNTOWN에서 뷰티 브랜드 1159X(일일오구)와 함께 미래형 뷰티 연구소를 콘셉트로 한 체험형 전시를 선보입니다. 메디컬 뷰티에서 영감을 받은 공간 연출과 함께 최신 뷰티 디바이스, 스킨케어 제품 등 기술과 아름다움이 결합된 다양한 K-뷰티 콘텐츠를 만나볼 수 있습니다. 바늘 없는 에어인젝션 기술과 고주파(RF), EP 흡수 케어 기술을 적용한 뷰티 디바이스 '볼레아샷'을 비롯해 다양한 뷰티 디바이스를 살펴보고 직접 체험하며 미래의 피부 관리 방식을 경험할 수 있습니다. 전시 공간을 탐험하며 메타버스 앱 속 미션을 수행하는 디지털 체험 프로그램도 마련되어 있습니다. 모든 미션을 완료하면 경품 추첨 이벤트에 참여할 수 있으며, SNS 인증 이벤트를 통해 전시의 특별한 순간을 기록하고 선물도 받을 수 있습니다. 미래의 연구소를 연상시키는 신비로운 공간부터 연말 분위기를 담은 크리스마스 트리까지, 색다른 볼거리와 즐길 거리가 함께하는 전시입니다. DDP B the B DOWNTOWN에서 기술과 아름다움이 만나는 새로운 K-뷰티를 직접 경험해 보세요."
+    }
+  },
+  "KOPsfav0r": {
+    "updtDtText": "2026.12.03",
+    "detail": {
+      "cid": "KOPsfav0r",
+      "lang_code_id": "ko",
+      "com_ctgry_sn": "Cg1x6l1",
+      "cate_depth": " 문화관광  > 전시시설",
+      "multi_lang_list": "ko:KOPsfav0r,en:ENPsfav0r,ja:JPPsfav0r,zh-CN:CNPsfav0r,zh-TW:TCPsfav0r,ru:RUPsfav0r",
+      "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84559&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "image_message": [
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84559&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        },
+        {
+          "url": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84560&fileTy=MEDIA&fileNo=1&thumbTy=M",
+          "message": "내 단체만 사용가능"
+        }
+      ],
+      "relate_img": [
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84560&fileTy=MEDIA&fileNo=1&thumbTy=M"
+      ],
+      "post_sj": "2026년 딜쿠샤 개관 5주년 기념 작은전시 '딜쿠샤 앳 홈' 전시",
+      "sumry": "딜쿠샤 개관 5주년 기념, 테일러 가족이 기증한 유물과 사진을 통해 딜쿠샤 안팎에서 펼쳐진 사교 문화를 소개하는 전시",
+      "schdul_info_bgnde": "2026.12.01",
+      "schdul_info_endde": "2027.06.27",
+      "place": "딜쿠샤 2층 기획전시실",
+      "creat_dt_text": "2026.12.01",
+      "updt_dt_text": "2026.12.03",
+      "tag": [
+        "딜쿠샤",
+        "서울역사박물관",
+        "딜쿠샤앳홈",
+        "서울역사박물관전시"
+      ],
+      "extra": {
+        "cmmn_telno": "02-724-0278",
+        "cmmn_hmpg_url": "https://museum.seoul.go.kr/www/board/NR_boardView.do?sortName=&q_listType=THUMBNAIL&searchVal=&bbsCd=1002&endDt=&searchKey=TITLE___1002&sso=ok&regPwd=N&museumCd=&pageType=&sortOrder=&q_exhSttus=next&startDt=&currentPage=&seq=20261120192459446&ctgCd=&showSummaryYn=N",
+        "cmmn_hmpg_lang": "한국어",
+        "cmmn_use_time": " 오전 9시~오후 6시 개관(입장마감 오후 5시 반)",
+        "trrsrt_use_chrge": "F",
+        "disabled_facility": [
+          "장애인화장실",
+          "장애인 안내(휠체어 대여 및 기타)"
+        ]
+      },
+      "traffic": {
+        "adres": "서울 종로구 행촌동 1-89",
+        "new_zip_code": "03026",
+        "new_adres": "서울 종로구 사직로2길 17 (행촌동) 딜쿠샤",
+        "map_position_x": "126.963476480113",
+        "map_position_y": "37.5730423068152",
+        "subway_info": "지하철 3호선 독립문역 3번출구, 513m"
+      },
+      "tourist": {
+        "guidance_service": "ul",
+        "safe_mng": "ul"
+      },
+      "post_desc": "딜쿠샤 개관 5주년을 기념하는 특별한 전시가 열립니다. 100여 년 전, 앨버트와 메리 테일러가 살았던 딜쿠샤에는 차를 마시고. 이야기를 나누기 위해 찾아온 손님들의 발길이 이어졌습니다. 이번 전시에서는 테일러 가족이 기증한 유물과 사진을 통해 딜쿠샤 안팎에서 펼쳐진 사교 문화를 소개합니다. 전시기간 동안 유물을 순차적으로 교체하여 테일러 가족의 다양한 소장품을 선보이고, 그 안에 담긴 이야기를 전합니다. 이제 여러분이 딜쿠샤의 손님이 될 차례입니다. 딜쿠샤의 문을 열고 100여 년 전의 특별한 만남과 이야기를 함께 만나보세요."
+    }
+  },
+  "KOP1dyge8": {
+    "updtDtText": "2026.12.03",
+    "detail": {
+      "cid": "KOP1dyge8",
+      "lang_code_id": "ko",
+      "com_ctgry_sn": "Cg1x6l1",
+      "cate_depth": " 문화관광  > 전시시설",
+      "multi_lang_list": "ko:KOP1dyge8,en:ENP1dyge8,ja:JPP1dyge8,zh-CN:CNP1dyge8,zh-TW:TCP1dyge8,ru:RUP1dyge8",
+      "main_img": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84562&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "relate_img": [
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84563&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84564&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84565&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84566&fileTy=MEDIA&fileNo=1&thumbTy=M",
+        "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84567&fileTy=MEDIA&fileNo=1&thumbTy=M"
+      ],
+      "post_sj": "요모조모 이슬기",
+      "sumry": "프랑스를 기반으로 활동하며 일상의 오브제와 언어, 감각, 문화를 유희적으로 연결해 온 현대미술가 이슬기(1972년생)의 개인전",
+      "schdul_info_bgnde": "2026.11.26",
+      "schdul_info_endde": "2027.02.28",
+      "place": "서울시립미술관 서소문 본관 1층",
+      "creat_dt_text": "2026.12.01",
+      "updt_dt_text": "2026.12.03",
+      "tag": [
+        "이슬기개인전",
+        "요모조모 이슬기",
+        "SeulgiLee",
+        "YOMOJOMOSeulgiLee",
+        "SeoulMuseumofArt",
+        "SeMA",
+        "서울시립미술관"
+      ],
+      "extra": {
+        "cmmn_telno": "전시담당 02-2124-8935 관람안내(안내데스크) 02-2124-8868",
+        "cmmn_hmpg_url": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1596752",
+        "cmmn_hmpg_lang": "한국어,영어,일어,중국어(간체),중국어(번체),러시아어,말레이어",
+        "cmmn_use_time": " 평일(화-목) 10:00-20:00 / 금 10:00-21:00\r\n주말 및 공휴일: 10:00-18:00 / ※ 공휴일 제외 월요일 휴관",
+        "trrsrt_use_chrge": "F",
+        "disabled_facility": [
+          "장애인화장실",
+          "장애인 전용 주차장",
+          "접근가능",
+          "엘리베이터",
+          "장애인 안내(휠체어 대여 및 기타)"
+        ]
+      },
+      "traffic": {
+        "adres": "서울 중구 서소문동 37",
+        "new_zip_code": "04515",
+        "new_adres": "서울 중구 덕수궁길 61 (서소문동, 서울시립미술관)",
+        "map_position_x": "126.973699316136",
+        "map_position_y": "37.5641060692766",
+        "subway_info": "지하철 1호선/2호선 시청역 10번출구, 264m"
+      },
+      "tourist": {
+        "guidance_service": "ul",
+        "safe_mng": "ul"
+      },
+      "post_desc": "이슬기(1972년생)는 인류학적 시선으로 일상의 오브제와 언어, 감각, 경험, 문화를 유희적으로 연결하며 기존 인식의 견고한 틀을 비트는 현대미술가입니다. 1992년부터 프랑스를 기반으로 한국, 모로코, 멕시코, 부르키나파소. 일본을 오가며 다양한 문화를 접해 온 그는, 익숙한 대상이 사회적, 문화적 맥락에 따라 낯설게 다가오는 경험을 바탕으로 동시대 예술의 가능성을 탐색해 왔습니다. 작가는 일상의 사물과 언어, 개인의 경험, 공동체 문화, 자연에 대한 관심을 독창적인 시각으로 해석하여 이를 조형적으로 구현해 왔습니다. 특히, 세계 각지의 문화에서 영감을 얻고, 공예 장인들과 협업을 통해 작업을 확장해 왔습니다.전통의 지식과 기술을 엮어 동시대의 예술로 새롭게 풀어내는 이러한 작업은 서울시립미술관의 2026년 기관 의제 ‘창작’과 전시 의제 ‘기술’과 연결됩니다. 전시 제목《요모조모》는 “곰곰이 생각해 보자. 요모조모 들으며 살펴보면 이미 답은 거기에 다 나와 있다.”라는 작가의 말에서 출발합니다. 사물의 여러 면이나 모양을 가리키는 ‘요모조모’는 일상의 대상을 다각도로 살피며 무관해 보이는 요소들 사이들을 연결하는 이슬기 작가의 방법론을 함축합니다. 이번 전시는 이러한 시선을 바탕으로 익숙한 사물에 담긴 뜻밖의 관계와 의미를 조명하고, 일상과 세계의 다양한 모습을 새롭게 발견하도록 이끕니다. 《요모조모 이슬기》는 1990년대 말부터 이어진 작가의 대표적인 작업과 이번 전시를 위해 특별히 제작한 신작을 포함한 60여 점이 넘는 작품을 선보입니다. 이슬기의 작품은 사물을 매개로 언어와 공예, 개인의 경험과 문화적 기억이 교차하는 ‘열린 시공간’을 이룹니다. 작가는 서로 다른 요소가 만나고 하나의 상태가 다른 상태로 변화하는 ‘사이’를 형태로 구현합니다. 그렇게 만들어진 낯선 형상은 특정한 의미에 머물지 않고, 놓이는 장소와 시간, 관객의 경험에 따라 새로운 관계와 해석을 만들어 냅니다. 이슬기 개인전 《요모조모 이슬기》 전시 전경, 서울시립미술관 서소문본관, 2026. Seulgi Lee © ADAGP, Paris, 2026. [사진: 홍철기, 서울시립미술관 제공]"
     }
   }
 }

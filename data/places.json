@@ -1239,6 +1239,40 @@
       }
     },
     {
+      "id": "vs-KOPtqgizv",
+      "source": "visit-seoul",
+      "title": "JD 테니스클럽",
+      "summary": "9호선 염창역 인근, 비가 와도 매일 새벽 6시부터 새벽 2시까지 실내 코트 9면에서 테니스를 즐기고 라켓 무료 대여·샤워·짐 보관까지 가능해 여행 중 빈손으로 들르기 좋은 실내 테니스장",
+      "category": "레저스포츠시설",
+      "place": "JD 테니스클럽",
+      "address": "서울 강서구 양천로75길 24 3층 (내비게이션: 염창동 284-50 주차장 입구)",
+      "lat": 37.5508979245047,
+      "lng": 126.875606978287,
+      "imageUrl": "https://api.visitseoul.net/comm/getImage?srvcId=MEDIA&parentSn=84581&fileTy=MEDIA&fileNo=1&thumbTy=M",
+      "linkUrl": "https://www.jdtennisclub.com",
+      "isFree": false,
+      "subwayInfo": "지하철 9호선 염창역 1번출구, 754m",
+      "tags": [
+        "테니스",
+        "실내테니스",
+        "테니스장",
+        "테니스레슨",
+        "스포츠",
+        "액티비티",
+        "실내스포츠",
+        "강서구",
+        "염창역",
+        "김포공항"
+      ],
+      "kind": "place",
+      "useTime": "06:00-02:00 (마지막 예약 01:00)",
+      "hours": {
+        "open": "06:00",
+        "close": "02:00",
+        "closedWeekdays": []
+      }
+    },
+    {
       "id": "vs-KOPgc0sr3",
       "source": "visit-seoul",
       "title": "앰배서더박물관 의종관",
@@ -15077,11 +15111,11 @@
         "private spa Seoul"
       ],
       "kind": "place",
-      "useTime": "11:00–21:00",
+      "useTime": "11:00–22:00",
       "closedDays": "설날 및 추석 당일",
       "hours": {
         "open": "11:00",
-        "close": "21:00",
+        "close": "22:00",
         "closedWeekdays": []
       }
     },
