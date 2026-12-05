@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-04T11:00:11.554Z",
+  "updatedAt": "2026-12-05T03:00:11.711Z",
   "sourceCounts": {
-    "seoul-culture": 19800,
+    "seoul-culture": 19825,
     "visit-seoul": 2372,
-    "kopis": 1224
+    "kopis": 1194
   },
   "weekKey": "2026-W49",
   "counts": {
-    "events": 512,
+    "events": 491,
     "places": 768
   },
   "anomalies": 3,
@@ -15,9 +15,9 @@
     "독주/독창회"
   ],
   "kopis": {
-    "listed": 1309,
-    "fetched": 486,
-    "missing": 85,
+    "listed": 1283,
+    "fetched": 259,
+    "missing": 89,
     "blocked": true
   }
 }

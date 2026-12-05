@@ -40523,6 +40523,22 @@
       "relateurls": [
         "https://booking.naver.com/booking/5/bizes/1751266"
       ]
+    },
+    "PF308095": {
+      "mt20id": "PF308095",
+      "prfnm": "소리나무숲합창단 창단연주회",
+      "prfpdfrom": "2027.01.04",
+      "prfpdto": "2027.01.04",
+      "fcltynm": "롯데콘서트홀 (롯데콘서트홀)",
+      "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308095_261203_113227.jpg",
+      "genrenm": "서양음악(클래식)",
+      "openrun": false,
+      "mt10id": "FC001513",
+      "pcseguidance": "R석 80,000원, S석 60,000원, A석 30,000원",
+      "dtguidance": "월요일(19:30)",
+      "relateurls": [
+        "https://www.lotteconcerthall.com/product/performance/261306"
+      ]
     }
   },
   "venues": {
